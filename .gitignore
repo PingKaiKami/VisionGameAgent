@@ -1,0 +1,14 @@
+# Large artifacts: re-download / regenerate (see HANDOFF.md)
+models/
+data/
+checkpoints/
+third_party/
+
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+wandb/
+runs/
+*.log.tmp

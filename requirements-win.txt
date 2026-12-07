@@ -1,0 +1,24 @@
+# Windows inference / evaluation environment for ShowUI (Python 3.11, RTX 4070)
+# PyTorch is installed separately from the CUDA 12.4 index:
+#   uv pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124
+# transformers is pinned to 4.47.x because third_party/ShowUI/model/showui/*.py is a fork of
+# the Qwen2-VL modeling code from that release and imports its internals.
+transformers==4.47.1
+accelerate==0.30.1
+peft==0.14.0
+bitsandbytes==0.45.0
+qwen-vl-utils==0.0.8
+huggingface_hub[cli]
+datasets
+pillow
+numpy<2.2
+opencv-python
+scikit-image
+scikit-learn
+matplotlib
+Levenshtein
+tqdm
+pytest
+# VisionChessAgent-derived screen capture / input
+mss
+PyAutoGUI

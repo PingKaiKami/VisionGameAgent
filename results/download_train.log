@@ -1,0 +1,479 @@
+Fetching 149 files:   0%|          | 0/149 [00:00<?, ?it/s]Still waiting to acquire lock on data\ShowUI-desktop-raw\.cache\huggingface\.gitignore.lock (elapsed: 0.1 seconds)
+Downloading 'data/train-00005-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\KjPW-zyOkNS5U8nQhNGRwKLyEIg=.bd34f8d3abec589ecc4830d316f77d952efb3e493694b82c43c6b2cdab708b0a.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00004-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\c9OZ1MZ4QaAMQhRjZNrVGW-30lE=.b30789673b2a5b06918fc0f0607530b38c168756fc668f6f58389b47e5c4d75b.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00000-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\ur0zJVVhcjIDDitbeG0uP6ewyV8=.2105c165aa986a94d41e3ee64b07bed93fd9359ed03281f364674ec96b8af05c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00003-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\XvC4EqyK3ThsN8B94APxbJo6FuU=.7fda09836e5f212751e70d2f2c3f9ad5b9799a6d92c1b0a6a1db4bfcb1e999d7.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00001-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\FEZhlNtPLkAzCwcqk8pqxolfG9Y=.0b998d85903a4dc16764e561aac2f6230c575919d04aa14426def2b27eb6b61f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00002-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\Tv0S20uiZOw6bHwfzkg8nHPzl3c=.5113bc9265c7b47b9cce1374f3d9be4deb58e163c156a3e8250881298e632487.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'README.md' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.d0b3959e6665eec7035ae84d55d10b5f590ec5cf.incomplete'
+Downloading '.gitattributes' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\wPaCkH-WbT7GsmxMKKrNZTV4nSM=.6d7cf9ad49aab07a6a5bb94009a3c58b77d5e54a.incomplete'
+Download complete. Moving file to data\ShowUI-desktop-raw\README.md
+Download complete. Moving file to data\ShowUI-desktop-raw\.gitattributes
+Downloading 'data/train-00006-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\7nejDHLVxf2IIrVYPK-HFgeiUL0=.755c3e2653960c51b36cb9fa9d35036e427efafa7260a03140dd3d675b14ae67.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00007-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\UYbeg6vUqWGat8ReVldj-NWxHPU=.e35d1aa10e32a184addb4bea372e26a8efabd1d6b70f2db56d50110d19c6ab06.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00005-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00004-of-00034.parquet
+Downloading 'data/train-00008-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\NyecfqU_OgRZT2dlO54AeA-icEg=.1576fb4c096ba729cb6089ad23914faff60b09f2cee2b0e78ea25844f90f932a.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00009-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\EJWRy5gKvB7A6m9sgFhz7144ASc=.2e464888feb01dded57ee12c13d1bc937f14553ac80a6e849539e8df8302d93c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00000-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00001-of-00034.parquet
+Downloading 'data/train-00010-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\0uh4zgYzHRaLiO0DHAl9ccuyYkY=.11e659098beb0c0d77bc036754cb9fd7cddc7a7da3c0668b8a1df751f542da66.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00009-of-00034.parquet
+Downloading 'data/train-00011-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\rdcgfLaCpoDp_bxGzi8W0Bf-J5U=.cbe29f8aa628d2297a613eba8cf8fcd4158e878b513e0cdefbcd1bd28a36ccb8.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00006-of-00034.parquet
+Fetching 149 files:   5%|▌         | 8/149 [00:01<00:29,  4.75it/s]Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00007-of-00034.parquet
+Downloading 'data/train-00012-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\vySPsZTJVg3ebJQvWpWmplMqt-g=.468384daa69834f4a15bf7f7fe9a316c28caa1eb089b401228d5b0c06bda087c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00003-of-00034.parquet
+Downloading 'data/train-00013-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\7Pz8t9V99pMFvU-5s9sNdXckGlg=.399a9e17aa469f9478facdf1d93a88e51101ef2d38a783edf47d599504e8349e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00014-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\vvw5NP5AqTH-f8GW3NNV8OjMvvE=.89f5e80243cb176e01b05cfc298ad760124a5abd74f089803b1379dfa5bd4f03.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00010-of-00034.parquet
+Downloading 'data/train-00015-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\A8HujRUoBjL_00Mzm8yf4mMxfO4=.a0e360157eecc64ff53c22b0a10cfd84dfbf0bc6903449b65fe4091c12c239a2.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00016-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\_mRKhOqeW_mNxVQFyUx5pefOUAs=.4ab26c0bc58c7ee6cb531b64f6915f179ee3b509c09041a4736121644deab1d2.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00014-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00002-of-00034.parquet
+Downloading 'data/train-00017-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\HRlKrOboWi7NSC8Uj7tH9hc6WVo=.c63f04ebee90b655d7c24710ce76f3ebbbe33a65bfdf5ae57b6bd48266bdf017.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00018-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\quqJOO9DDRD28_-PYtsFc8cY_3g=.3d62d87f1b1a38995f352353c0faeceff9f4c5d66f0cf02a4dcb43e40276c0e6.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00015-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00008-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00013-of-00034.parquet
+Fetching 149 files:  11%|█         | 16/149 [00:02<00:21,  6.13it/s]Downloading 'data/train-00020-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\uaBC3B8cs-3f3ht_5sOgeqrbqIU=.a924e4816ae5ed9acf5b6852dfcaa42993d78081e7463234cfefc67748dd33b4.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00021-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\nZ7buqXEW8jGJ4zliYIM2ALTa5k=.9abeec9a48eaa5451e906209d91d2d2a887902d445f8af0268802ae0f5c5d741.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00019-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\J6ORmpe9crWcViHidhbZ_BYQ9o0=.bf96de2abc116908c112a8e5075b83c66d2d7636abdf48100a46b237309c2c63.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00017-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00011-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00012-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00020-of-00034.parquet
+Downloading 'data/train-00022-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\D72jXCINzUfxTctnD80xkmWyLSE=.df42433cfc333de009d02d41350e8fc97cc94d13cf5724da504ccf4703c6b132.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00016-of-00034.parquet
+Downloading 'data/train-00023-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\2My0QdWUolLAsEl4PYes9sG33uA=.d2eb57dd0c59bc8af8902ac046e838e7547e50d60b81f1358ec2b08cad4cbe4e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00024-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\vNrg5JbMm0AfYj4gvRbyuq2HmOc=.0a76c615dce00b901253130f127e0a32c0a2b10666d7f9666af227a932bee2cb.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00025-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\Meqcj2Nv8eQ7lM5i0rC0zgCUFmE=.34c3540c0cc331b720b9e9ae87ff87d1e1c35f46def5a707b386e9e1151bea25.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00026-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\Sd9lmfJA9JrBj3z8hKZypu2qf4o=.3f578c0d39b6b523a7b7ded0603a173e9232156dbff472f159570cc105d9e592.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00023-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00018-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00024-of-00034.parquet
+Fetching 149 files:  16%|█▌        | 24/149 [00:03<00:19,  6.40it/s]Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00021-of-00034.parquet
+Downloading 'data/train-00028-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\5Ta7VMRxYeitpTi5YgPcH-URSXA=.aac43bd6a4c23b217c64e9a3700fee1e330d588d8716ff56922ac955e8041d74.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00025-of-00034.parquet
+Downloading 'data/train-00029-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\nhtPmpaWDG-hJBmUvp18sBiMQnA=.0e10a85b11276a56d6a7d45886324392633e8929632ee412208d92c65af4cd65.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00030-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\twXoFEtSNFDnnrqm9MSHGD9-9RQ=.92698dbde4cda0e50a71afb4421ff803c719244a338a29683514ebe7459dc39c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00022-of-00034.parquet
+Downloading 'data/train-00027-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\04pu6ob1wtTLG1tREyEP6JeGsoA=.f351cadba4ae300d8ccc4a094f0f45bbb2165bfb9d4efa4bd9441bb32ba3368a.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00019-of-00034.parquet
+Downloading 'data/train-00031-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\6HKyFMAJMh7_tL5XRzwPLzAGJF4=.1d6e969caab954c0deadf18811b6707d93b762fad38529da34a1ef32b3d41326.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00032-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\ex90fo5ivjzo-rNnkGp1Ka5W7FU=.841160b0b163e7505f100ab06440e01c56228fdf9509b4ccb984af575a24bcb3.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'data/train-00033-of-00034.parquet' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\data\lNqtOg3GgWL95QRAsF1atRKWVCE=.56547fbb1dd06cd1f9ed5692348f1311860890a1de2571b18c5f3be847cc6516.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00026-of-00034.parquet
+Downloading 'images/app_store/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\app_store\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.fff88a22942295756120684cf7c54c47b02e612c528d81cfc8666a59beb39305.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00028-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\images\app_store\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00030-of-00034.parquet
+Downloading 'images/app_store/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\app_store\rAmqVz6YBM5muepwZ1jH5rox_WA=.d16e1968f91754743e5050090140c222b010a82393a5d33e1fd5f5c16759d389.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Fetching 149 files:  21%|██▏       | 32/149 [00:05<00:21,  5.45it/s]Downloading 'images/audible/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\audible\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.7d485b47ea62b3bda7198316fc7b2b87807042a309dd2986ff00f73502ed495d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00029-of-00034.parquet
+Downloading 'images/audible/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\audible\rAmqVz6YBM5muepwZ1jH5rox_WA=.645f0ecd6b12bd004fff78569ce52127ada3fbbcb34d202e84627dfbce279d79.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00032-of-00034.parquet
+Downloading 'images/calculator/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\calculator\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.86735f88d34959c6932ecdd7d0ca6e5679cdb1a1c0ab39c07d2724b38bcb24ae.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\audible\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\app_store\screen_2.png
+Downloading 'images/calendar/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\calendar\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.0bc0066756754c06997a8ae45c8bc8beea2e1e764472342b28add17adc12f9c5.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/calendar/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\calendar\rAmqVz6YBM5muepwZ1jH5rox_WA=.78d95ba678b83a7506abb7a8e74060f17b541af871d67782d857e553b676f852.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/calendar/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\calendar\0sjonYSk--7JlgTvAc2gW27z5fw=.d7b99125800a307ba5463f9a339a262d3425dbfda5ec3eba6d3f74166a4d9b4c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\calendar\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\calculator\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00027-of-00034.parquet
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00031-of-00034.parquet
+Fetching 149 files:  27%|██▋       | 40/149 [00:06<00:18,  5.87it/s]Downloading 'images/calendar/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\calendar\nHoh4D85i_sN0jX551FzqayX_Ok=.97cd85c70f7c4c00c1b9d45b8b366da53dc403ad850a63dccde23e86ffb67370.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/calendar/screen_5.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\calendar\uOy03URKOBzvy08IXqr8kXco6cE=.6ba161974f9b08f61ed0783949097e4684b5857dc18255a8ff22da56b327595a.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\audible\screen_2.png
+Downloading 'images/camera/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\camera\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.7e2e93fca0f044aa588b3f4937d68f77e39cb1226ecc511dcff06252608d764f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/camera/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\camera\rAmqVz6YBM5muepwZ1jH5rox_WA=.13e6d0a7b1abc12dcd7320b636b315533867f2c98d9e97d4a007a2f13f633cc5.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/clock/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\clock\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.7b3dcb26e00c2fa7bd3f3ab48e2d2dbf48802dcdb73d62aaa4c8fd50979bfd2d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\calendar\screen_4.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\calendar\screen_5.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\calendar\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\camera\screen_1.png
+Downloading 'images/clock/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\clock\rAmqVz6YBM5muepwZ1jH5rox_WA=.97eb8b3b13a7e36cb8307e8f1bb13a8c7c34fce40e48e6a2eda9e5005edb5467.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\calendar\screen_3.png
+Downloading 'images/clock/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\clock\0sjonYSk--7JlgTvAc2gW27z5fw=.e85dd9a290e9fe54517eaec4698e99a3c64318a3e6645977b5b54e08d2493b87.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/clock/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\clock\nHoh4D85i_sN0jX551FzqayX_Ok=.e8db6b61f7db5d4d2f8f74022da575710564d33d03c206f022922c723b3757f4.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/clock/screen_5.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\clock\uOy03URKOBzvy08IXqr8kXco6cE=.7f7dfd0ca28dae86d6e9ef97e8ed3d298203b34aa4a958f4e5de2ddae308dc64.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\data\train-00033-of-00034.parquet
+Downloading 'images/expedia/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\expedia\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.0dd0c1c4788ab788fe6c885f2c6b36210122077503a311c612bc03ea1206b61e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\clock\screen_2.png
+Fetching 149 files:  32%|███▏      | 48/149 [00:07<00:16,  6.30it/s]Download complete. Moving file to data\ShowUI-desktop-raw\images\clock\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\clock\screen_4.png
+Downloading 'images/expedia/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\expedia\rAmqVz6YBM5muepwZ1jH5rox_WA=.875231c87218475e09561bffd5bf0ee0f838674c33cbaaaa510247d0cddfdb1e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/expedia/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\expedia\0sjonYSk--7JlgTvAc2gW27z5fw=.10d6855fbb7f438dd6bf1ceadd0f9a3c0ae13bc8a1d383852615ff8e87b82888.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\clock\screen_1.png
+Downloading 'images/expedia/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\expedia\nHoh4D85i_sN0jX551FzqayX_Ok=.53752b4c5c9bb66027d4ae33a0a3a9ab1a2501630a207b1c97d02f6e9dd14526.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/expedia/screen_5.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\expedia\uOy03URKOBzvy08IXqr8kXco6cE=.2f2f76724103aa956d09b18b39aec1cd60591ac9b461801bda75886f6ad52d1e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\camera\screen_2.png
+Downloading 'images/finder/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\finder\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.1b242ffeb9b5e394ffca35c3a119689a5b4b36c005ffe5749e70f1757e2752c8.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/finder/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\finder\rAmqVz6YBM5muepwZ1jH5rox_WA=.d600970d8164edc40c3fa01dd6cb9c5709ce2f9799f087d485a935a94fd7f8d7.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\expedia\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\expedia\screen_4.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\clock\screen_5.png
+Downloading 'images/finder/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\finder\0sjonYSk--7JlgTvAc2gW27z5fw=.3ba2d0450f79ed9716e5029ca30931041e48647a53740b6dd4ceb6c5c74fbe53.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/finder/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\finder\nHoh4D85i_sN0jX551FzqayX_Ok=.68bf36e7035ae639feab1cd41ec637327ef1e3843fd0980d1d8f92e1b59a1e1b.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\expedia\screen_1.png
+Fetching 149 files:  38%|███▊      | 56/149 [00:08<00:13,  6.64it/s]Download complete. Moving file to data\ShowUI-desktop-raw\images\expedia\screen_2.png
+Downloading 'images/grammarly/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\grammarly\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.c65031a8458ccdc3243500692ce12cd23566dcbf70490ffb9dd8a6e498a510b1.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\finder\screen_3.png
+Downloading 'images/grammarly/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\grammarly\rAmqVz6YBM5muepwZ1jH5rox_WA=.dd8c7bb0786c6243ecc53d322c333fec5c78761459a7587bfcce3a522de3c0b6.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\finder\screen_4.png
+Downloading 'images/grammarly/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\grammarly\0sjonYSk--7JlgTvAc2gW27z5fw=.fc586a485c5043639f36135346e7944b45c1401c2393d413b8b85c522c761a31.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/ibooks/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\ibooks\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.2d1fc2b75941dc3ac0ddb4f7b22ce6372c1515de1a98619755c0bcc702622909.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\grammarly\screen_1.png
+Downloading 'images/ibooks/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\ibooks\rAmqVz6YBM5muepwZ1jH5rox_WA=.cbb62555dab9df0b32bc232ee9fb89a0c88ebf6b8c2cd6a126cdd2fa40c76bae.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\expedia\screen_5.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\finder\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\finder\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\grammarly\screen_2.png
+Fetching 149 files:  43%|████▎     | 64/149 [00:08<00:11,  7.18it/s]Downloading 'images/ibooks/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\ibooks\0sjonYSk--7JlgTvAc2gW27z5fw=.a10c58b4e9e84fa4bfff7e2709907f9be49e8b2adb53637d70f06ff9d824100f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/ibooks/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\ibooks\nHoh4D85i_sN0jX551FzqayX_Ok=.7f42f467d7195d44153c63cdecb588a9629b888909326f78ca8e29c42868177d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/ibooks/screen_5.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\ibooks\uOy03URKOBzvy08IXqr8kXco6cE=.a9011e33fdb846b169dab84840c90aea54b4270f832a9bb263164c2baeee72e1.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/linux_desktop/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_desktop\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.76870f100d58c63f479e9a4446f4f4066d4c32c0d68d0bf5f8548a769067afd0.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/linux_desktop/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_desktop\rAmqVz6YBM5muepwZ1jH5rox_WA=.b43840c3882f9679d637cfb1b93cc80b9e45f56e80d2dbb093a0bd83551dadfb.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\ibooks\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\ibooks\screen_4.png
+Downloading 'images/linux_desktop/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_desktop\0sjonYSk--7JlgTvAc2gW27z5fw=.14cc9a3eec98f2fe83e8363bf29420d5b9ee61a1acf0175ca65dc5b5c140d97c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\grammarly\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_desktop\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\ibooks\screen_5.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\ibooks\screen_1.png
+Downloading 'images/linux_files/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_files\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.a4963be1b691b989ad1bdb31d7690225b951868803a835d6aba57ed93e2356c1.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_desktop\screen_1.png
+Downloading 'images/linux_files/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_files\rAmqVz6YBM5muepwZ1jH5rox_WA=.d4640af7455db64691b00ce899a2c3291b12871a9123de14dd5912fd15c04572.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/linux_settings/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_settings\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.f8309b2257bdba14f23c4db5273f1ed4ab89503b5e986d58042a652231d73380.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/linux_settings/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_settings\rAmqVz6YBM5muepwZ1jH5rox_WA=.a1bf84aa20f908536f3e1e1da72f350805622d754584a953cc3a83fbfd54954f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_desktop\screen_3.png
+Fetching 149 files:  48%|████▊     | 72/149 [00:09<00:10,  7.38it/s]Downloading 'images/linux_todo/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_todo\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.3d080e75e4c558f6a64d235b0ff91d936fbc4eceeb66c2698dea8955ad3320c6.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/linux_todo/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\linux_todo\rAmqVz6YBM5muepwZ1jH5rox_WA=.22677aa666425fb8db1dbf1c65779f92bdc4d127655abc0ab31e2f412d08beb0.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_files\screen_1.png
+Downloading 'images/mail/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\mail\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.9a53118747beb4559fe87c70653bd3824c3ec30d70bd8e1279a5c439cd0b7b83.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_settings\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_files\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\ibooks\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_settings\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_todo\screen_1.png
+Downloading 'images/mail/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\mail\rAmqVz6YBM5muepwZ1jH5rox_WA=.bc473a7f51ed9bba2d7e679137f80beb543af5b65dc736b6c86cdd997ac0ba4a.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\linux_todo\screen_2.png
+Downloading 'images/maps/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\maps\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.8f6a56a8e5765cb81e10584919fbedc40039fd3f26c29b67cc4f101b29cd8984.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/maps/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\maps\rAmqVz6YBM5muepwZ1jH5rox_WA=.4d4642201801ea5012099b5131c1339d8214b7fd7bf48805f49b045dc31d4474.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/maps/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\maps\0sjonYSk--7JlgTvAc2gW27z5fw=.d289658146dfb78cfd15a12b9c9a5408bd1fa71a2b0283b5959d8924efcac509.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/message/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\message\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.fdc3146f9af3b88678e9b38f6c1c9141d57c0e6e6de40f9c209d5bacba4aec18.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\mail\screen_1.png
+Fetching 149 files:  54%|█████▎    | 80/149 [00:10<00:08,  7.81it/s]Downloading 'images/music/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\music\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.fcea7614932353b38493acb5b3678c7313b366001e22750c059700ae65ac0479.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/music/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\music\rAmqVz6YBM5muepwZ1jH5rox_WA=.6c11f23ecbe5cafb6da47a934658043ab45b2ecd166ca49dec099822f7917ab8.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/music/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\music\0sjonYSk--7JlgTvAc2gW27z5fw=.05dd0cdea9eb410efc5f078763f5c98939ff0b7ed3ff387bba7243f70a6bf85f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\music\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\maps\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\maps\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\music\screen_3.png
+Downloading 'images/music/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\music\nHoh4D85i_sN0jX551FzqayX_Ok=.eeb50118ac690c0406cbd9eba7203d3f854d88b7f89b9018282c3300fa7e37b9.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\music\screen_2.png
+Downloading 'images/music/screen_5.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\music\uOy03URKOBzvy08IXqr8kXco6cE=.c6b809e55b2a51154e8cadc70783af87eab44108faa5214dbb8854ac9440faea.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\mail\screen_2.png
+Downloading 'images/news/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\news\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.0fdfc838954af2e1f40207802eb9379c2dcaf5ecba4e4b21a399a20ae1d4ada5.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/news/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\news\rAmqVz6YBM5muepwZ1jH5rox_WA=.da9233271b074c38696e935737e6d53de701414f2f4f77aa8a84f474aa342fca.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\message\screen_1.png
+Downloading 'images/outlook/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\outlook\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.1847b29a54e3b0f27715fa8204f880b2778d1c78e1d1733b0118a487a6c06832.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/outlook/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\outlook\rAmqVz6YBM5muepwZ1jH5rox_WA=.1545e799ca289138e76fd217415a917264f592313e1892fd6a3f1354e5d6ea82.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/outlook/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\outlook\0sjonYSk--7JlgTvAc2gW27z5fw=.a97ea739be79b5be1dab1936d841d804410a2d9d2adb18fbc12c3aa53b5a160d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\maps\screen_1.png
+Fetching 149 files:  59%|█████▉    | 88/149 [00:11<00:07,  7.82it/s]Download complete. Moving file to data\ShowUI-desktop-raw\images\news\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\music\screen_5.png
+Downloading 'images/photos/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\photos\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.451594c425c2051ff3b7b9872fe2cf51743dceea8268c9e9730f3e978d848655.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\outlook\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\news\screen_1.png
+Downloading 'images/photos/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\photos\rAmqVz6YBM5muepwZ1jH5rox_WA=.d2f9348c617961f9f6e9dcf6775da4cac64a134521eb93e7c562de80eecfb32f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\music\screen_4.png
+Downloading 'images/photos/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\photos\0sjonYSk--7JlgTvAc2gW27z5fw=.afe98fdb2983908a3f14d8b66eb3f338ef8c16a94c9b756103cf4c5c0ddbf1f8.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/preview/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\preview\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.065d9ab7f00d2c9e7880822e2ca93f66b9c33d970eedaeb8d184f38b32d414a6.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/preview/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\preview\rAmqVz6YBM5muepwZ1jH5rox_WA=.829b47c31889497f5fdc672215436146703074a5729b6f494ac6e7fb3a68920e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/prime/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.260aa1c30a65b22647343eccb61eaf0c19ef33cd07cec34073104da241f01986.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\outlook\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\outlook\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_1.png
+Fetching 149 files:  64%|██████▍   | 96/149 [00:12<00:06,  7.97it/s]Download complete. Moving file to data\ShowUI-desktop-raw\images\photos\screen_1.png
+Downloading 'images/prime/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\rAmqVz6YBM5muepwZ1jH5rox_WA=.da327cac0c786c9f3a920d451b3f9e20f23d29e02518c7431a3c693fda6b02c0.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/prime/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\0sjonYSk--7JlgTvAc2gW27z5fw=.f543bf4972f0cedf3fb48176c89fd2a7492eb32cbd71397055771905aea9772b.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/prime/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\nHoh4D85i_sN0jX551FzqayX_Ok=.b6c593feb52802ce63041083ca4c3cd001425df74c7051fd11258d19ce886152.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/prime/screen_5.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\uOy03URKOBzvy08IXqr8kXco6cE=.50040abd1c240a8df879432e7c47e6b3449d2f85e90bbca89d901e51bab42aa9.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\preview\screen_1.png
+Downloading 'images/prime/screen_6.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\OcGgxo6Sxpp-Hq7-UFE5pNcbTXE=.beefffa13e2eaf7617b7ee5d7bdcddfe00d3574dc61cd8c93617ca4b2cd4451d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\preview\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_4.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_5.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\photos\screen_3.png
+Fetching 149 files:  70%|██████▉   | 104/149 [00:12<00:05,  8.07it/s]Download complete. Moving file to data\ShowUI-desktop-raw\images\photos\screen_2.png
+Downloading 'images/prime/screen_7.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\7eI1rUVqb4LyiRv7_Y0sfj3S0pg=.68ad93ba022aeb7725eb5758fdf06e0a8a5f08fcf6e276426477aa7d6d60e94e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/prime/screen_8.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\8csazAiHs3gnN2zQV8c3rBhQ4vY=.2bb156bc236ae61a491ddfaf0e5d77dcac5ce4c79906bdee2d5b13769605efc2.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_6.png
+Downloading 'images/prime/screen_9.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\prime\-TI6DvuVTh20P_j_-WVKakxciCo=.c3d029f436ab0d24eee927d9f5695a06776aac5e7cc925550e3eff94746b7ce6.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/reminder/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\reminder\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.488bb928b4025a48fce126452eadf54ad323487e8e85dbe7c0961e60f03468e1.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/reminder/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\reminder\rAmqVz6YBM5muepwZ1jH5rox_WA=.f4600a88f25b5909b7fb48f9eb092f2499ae27f684b479ced7bd59c6dc21ca2e.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/spotify/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\spotify\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.0fd463f863cebe5107d4a069aa8a614a5fa417e838583e19a205c363c9e4c6cd.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/spotify/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\spotify\rAmqVz6YBM5muepwZ1jH5rox_WA=.ca8ed6c38f4010ff2f94da7db8946f9f980ba23a04c1d911913032a106d4a42b.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/spotify/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\spotify\0sjonYSk--7JlgTvAc2gW27z5fw=.743d242bef02394ecf6553cc0cbdd7af78c0ff6c132610609825b581895cb21d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_8.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_7.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\reminder\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\spotify\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\spotify\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\prime\screen_9.png
+Fetching 149 files:  75%|███████▌  | 112/149 [00:13<00:04,  8.30it/s]Downloading 'images/stocks/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\stocks\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.e39a9bc67af93b57f7f660e1a2d37221e23684b3c10612e5b409f96eeb13e351.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/stocks/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\stocks\rAmqVz6YBM5muepwZ1jH5rox_WA=.b5caf49c5d94279b7a13125b31cd28629991484772f8d34bb776453ba4edf44c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/stocks/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\stocks\0sjonYSk--7JlgTvAc2gW27z5fw=.8adfc45952dcf1e5b86cf9d940d54014003bcce30773dce9a2624f6a77c40942.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\spotify\screen_3.png
+Downloading 'images/stocks/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\stocks\nHoh4D85i_sN0jX551FzqayX_Ok=.3bc4b764a759a92d0fb42349f7d25fd6942cc3cb22807d0e95fd9c94243eaaca.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/system_preferences/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\system_preferences\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.c965f515bd357418d42d6e9e83aaa0c73bda33d4f8306d01ea2c05d91e091be9.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/system_preferences/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\system_preferences\rAmqVz6YBM5muepwZ1jH5rox_WA=.ce4867afca04902a59e51527bd6cae58a1273568122db08c41ab3721f7d0a767.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\reminder\screen_1.png
+Downloading 'images/system_preferences/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\system_preferences\0sjonYSk--7JlgTvAc2gW27z5fw=.4617b1a0f191a77cd7f6b6f992cbf94868123e1290a1055b67cb054dc8823c82.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\stocks\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\stocks\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\stocks\screen_4.png
+Downloading 'images/terminal/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\terminal\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.af15a8401227c0a40584178f6756248a74e94ff2ab38a4611261e891587e2278.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/terminal/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\terminal\rAmqVz6YBM5muepwZ1jH5rox_WA=.33b31d89e39869ab41f72392d100a0957fa75df280e477476ea99494d2bd9a7f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/text_editor/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\text_editor\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.b78b10810dc75b4da90e365fab369e5d3116e9a6b798c624035701f506e40399.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/text_editor/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\text_editor\rAmqVz6YBM5muepwZ1jH5rox_WA=.f228617aedcb1cee1fb79514d88b9793bbdb0c68f41cd6192445cbe20c4f15dd.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\system_preferences\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\system_preferences\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\terminal\screen_1.png
+Fetching 149 files:  81%|████████  | 120/149 [00:14<00:03,  8.43it/s]Download complete. Moving file to data\ShowUI-desktop-raw\images\terminal\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\system_preferences\screen_2.png
+Downloading 'images/text_editor/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\text_editor\0sjonYSk--7JlgTvAc2gW27z5fw=.c21e61029627d457b58bfb20e0485c345b07bb739076ea65c2e1b31222f32e2f.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\text_editor\screen_1.png
+Downloading 'images/vlc/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\vlc\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.d1939b0105b4a8946079d5f824117c141f0f8503623b4169488e29c7364963ff.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/vlc/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\vlc\rAmqVz6YBM5muepwZ1jH5rox_WA=.c95746abc7bcddd536056eaffb89fd52627e82491477b5a1ef9c9eb898694259.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\stocks\screen_2.png
+Downloading 'images/weather/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\weather\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.46be4e9da46fe773c67109b23905f03baebb7e5447732bd6f44b144734d17d7d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/weather/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\weather\rAmqVz6YBM5muepwZ1jH5rox_WA=.12e4ffcadbdef7d8ba2a6c80bd6f62818cbf94a0026a2a02beef73545d7c4d32.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/weather/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\weather\0sjonYSk--7JlgTvAc2gW27z5fw=.598fe9dd2085cb6859536827e0fd4c2b0aeea24f85b14b0567896149cf7ca8e3.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/weather/screen_4.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\weather\nHoh4D85i_sN0jX551FzqayX_Ok=.9a3d85731188cf97d69b4c98bc277a889a35e6c2942223c724982ab4522cf857.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\vlc\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\vlc\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\weather\screen_1.png
+Downloading 'images/wechat/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\wechat\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.99d7c84610fc5ddfc3afa8aab2da18ee437693cf5ea6af0a4db8285c950c8391.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\text_editor\screen_2.png
+Fetching 149 files:  86%|████████▌ | 128/149 [00:14<00:02,  8.57it/s]Downloading 'images/wechat/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\wechat\rAmqVz6YBM5muepwZ1jH5rox_WA=.6c30f6d9de37382dd7b343baefa285f79c763921defa7510a1438e53663b70ee.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\weather\screen_3.png
+Downloading 'images/windows_calendar/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_calendar\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.50effef053e9f0ccdf983d684ce4e2b7d1651c8f26e6930e2db8b441bf740f36.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\text_editor\screen_3.png
+Downloading 'images/windows_calendar/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_calendar\rAmqVz6YBM5muepwZ1jH5rox_WA=.6058b3d6b0dec19bcd154ba066d9a7b3c5020b87f7b918576d152588f3d27faa.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/windows_calendar/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_calendar\0sjonYSk--7JlgTvAc2gW27z5fw=.dc98c97677d10bfaea9837e9d8b22262d22bafe89c895bb48395fd0158c8e8bc.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/windows_files/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_files\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.1a235618db05d713a5a426acaba85736f711e27de50627cc4c7f568943bf01df.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_calendar\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\weather\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_files\screen_1.png
+Downloading 'images/windows_files/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_files\rAmqVz6YBM5muepwZ1jH5rox_WA=.cbff02a0deff3380868eb687a51acfc6c754f288c59e068fdc17d02bff36e64c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\weather\screen_4.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\wechat\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\wechat\screen_1.png
+Fetching 149 files:  91%|█████████▏| 136/149 [00:15<00:01,  8.66it/s]Downloading 'images/windows_settings/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_settings\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.cb8f8e419b1d4396088d31f4b08e4209d5f3459f5d5226ef162891f3fa4fc966.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/windows_settings/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_settings\rAmqVz6YBM5muepwZ1jH5rox_WA=.a55c20d723d9563680c355e4a96f149268d125c1fd38ce35b7f69ba84059118c.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/windows_settings/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_settings\0sjonYSk--7JlgTvAc2gW27z5fw=.7e631913319672730224445cfedd9f4a91a16bc7676c0ceb671ca5bd83515477.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_calendar\screen_1.png
+Downloading 'images/windows_store/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_store\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.9f9f1e589b3078db24aa0243ea6ae57920f8987a509fbec0c63c2dc8f3f1cceb.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_files\screen_2.png
+Downloading 'images/windows_store/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_store\rAmqVz6YBM5muepwZ1jH5rox_WA=.81e7eca0be5ad55fdc3c8ac86e9f2015a56f5342bf8e5475b33883392efa6b30.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_calendar\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_settings\screen_1.png
+Downloading 'images/windows_store/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\windows_store\0sjonYSk--7JlgTvAc2gW27z5fw=.c3ad991a5bea2938c216930d969dc14d3013fd8b5c7623ddbdefd2a34b1bcb04.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_settings\screen_2.png
+Downloading 'images/zoom/screen_1.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\zoom\3jJ_hVM4nY1fxC21BvPpMiY-gIs=.c6811fdac0cd60f23e7d3ecd208077b3b1af73914542f146c11db82b609343a1.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'images/zoom/screen_2.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\zoom\rAmqVz6YBM5muepwZ1jH5rox_WA=.694eebd68c444a306e23a55e76617fe6eb22366832146b7ceb194c3adbc6cb3d.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_settings\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_store\screen_1.png
+Downloading 'images/zoom/screen_3.png' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\images\zoom\0sjonYSk--7JlgTvAc2gW27z5fw=.6257a9ea1d4e21de3ea85062cdae042648f3ee1307bc28e84bdb0d258b54fb49.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_store\screen_3.png
+Fetching 149 files:  97%|█████████▋| 144/149 [00:16<00:00,  8.81it/s]Downloading 'metadata/hf_train.json' to 'data\ShowUI-desktop-raw\.cache\huggingface\download\metadata\PaadabjTrOLdNdqSyC1k_P5Zn_s=.5edbccf27adfde684e940ac5a605b0a07e2f6359.incomplete'
+Download complete. Moving file to data\ShowUI-desktop-raw\images\zoom\screen_3.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\windows_store\screen_2.png
+Download complete. Moving file to data\ShowUI-desktop-raw\metadata\hf_train.json
+Download complete. Moving file to data\ShowUI-desktop-raw\images\zoom\screen_1.png
+Download complete. Moving file to data\ShowUI-desktop-raw\images\zoom\screen_2.png
+Fetching 149 files: 100%|██████████| 149/149 [00:16<00:00,  8.79it/s]
+D:\VisionGameAgent\data\ShowUI-desktop-raw
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Downloading 'model-00001-of-00002.safetensors' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\aoe4E07IMh7reFyUkVoVk040mQk=.994ac2b03f97de8bc647d0fe5eba2e4b632b3e28dc03574c29bdfc36cf47e1b9.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'LICENSE' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\DhCjcNQuMpl4FL346qr3tvNUCgY=.6634c8cc3133b3848ec74b9f275acaaa1ea618ab.incomplete'
+Downloading 'merges.txt' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\PtHk0z_I45atnj23IIRhTExwT3w=.20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0.incomplete'
+Downloading 'chat_template.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\BqEbVjUtvDkrcHAfaoo906xJg7Y=.732bd68bc5427d1fb6c06a59b3bf2456b2155d24.incomplete'
+Downloading 'README.md' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.261db1c879d37d51ba3c0c8f39e0fba0b8acecaf.incomplete'
+Downloading 'generation_config.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\3EVKVggOldJcKSsGjSdoUCN1AyQ=.896384ee102f9a2696e2f6eb02ba5a143f198fac.incomplete'
+Downloading 'config.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\8_PA_wEVGiVa2goH2H4KQOQpvVY=.8e922d54443e7d2ad46c01baea1b772ecbc6228e.incomplete'
+Downloading '.gitattributes' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\README.md
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\LICENSE
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\chat_template.json
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\config.json
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\generation_config.json
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\merges.txt
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\.gitattributes
+Downloading 'model-00002-of-00002.safetensors' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\Dr_lZJDwE1cnGAQMwA77jJEQIk8=.92540d8353c8d226a589a3b179bdb33851c970ee2cc2ac7ba035f79425e7b833.incomplete'
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Downloading 'tokenizer_config.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\vzaExXFZNBay89bvlQv-ZcI6BTg=.ecbc13d75ff851c4f1e57990064f81303b2494f6.incomplete'
+Downloading 'model.safetensors.index.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\yVzAsSxRSINSz-tQbpx-TLpfkLU=.293d54cd8408e82d1bdd2eabd07d9311eb406b52.incomplete'
+Downloading 'preprocessor_config.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\PYH5dHjks7Ei0Yd3X0Z8xIwsCNQ=.c8bf52bdaee98b049e28da3ef94119f896b03a8d.incomplete'
+Downloading 'tokenizer.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\HgM_lKo9sdSCfRtVg7MMFS7EKqo=.f5195cf97e3c90290b670d48a7c46fef5f145ebc.incomplete'
+Downloading 'vocab.json' to 'models\Qwen2-VL-2B-Instruct\.cache\huggingface\download\j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\preprocessor_config.json
+Fetching 14 files:  57%|█████▋    | 8/14 [00:01<00:00,  7.50it/s]Download complete. Moving file to models\Qwen2-VL-2B-Instruct\tokenizer_config.json
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\model.safetensors.index.json
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\vocab.json
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\tokenizer.json
+Download complete. Moving file to models\Qwen2-VL-2B-Instruct\model-00002-of-00002.safetensors
+Fetching 14 files:  93%|█████████▎| 13/14 [00:20<00:01,  1.54s/it]Download complete. Moving file to models\Qwen2-VL-2B-Instruct\model-00001-of-00002.safetensors
+Fetching 14 files: 100%|██████████| 14/14 [01:01<00:00,  4.41s/it]Fetching 14 files: 100%|██████████| 14/14 [01:01<00:00,  4.41s/it]
+D:\VisionGameAgent\models\Qwen2-VL-2B-Instruct

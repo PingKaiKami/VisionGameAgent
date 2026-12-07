@@ -1,0 +1,12 @@
+[project]
+name = "showui-game"
+version = "0.1.0"
+description = "ShowUI reproduction and extension to screen-based game agents (DL final project)"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
