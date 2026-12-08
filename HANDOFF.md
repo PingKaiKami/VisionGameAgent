@@ -18,7 +18,7 @@
 | 研究問題 | 狀態 |
 |---|---|
 | RQ1 ScreenSpot 零樣本重現 | ✅ 完成：Avg 74.6（論文 75.1） |
-| RQ2 Token selection 消融 | 🟡 管線已驗證（訓練→合併→評估），**正式訓練尚未跑** |
+| RQ2 Token selection 消融 | 🟡 小規模訓練與評估完成（[docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)）：token −30.5%、ui 比 off 快 1.42×；**未完成**：訓練顯存需改用 `torch.cuda.max_memory_allocated()` 量、單一種子 |
 | RQ3 踩地雷：零樣本 vs LoRA vs 規則 | ⬜ 未開始 |
 | RQ4 真實螢幕部署＋安全層 | ⬜ 未開始 |
 

@@ -20,6 +20,25 @@
 | ui | 19:04 | 19:51 | 46.9 min | 1.42× 快 |
 | rand | 19:51 | 20:24 | 33.4 min | 1.99× 快 |
 
+## Visual token 減少（`scripts/measure_token_selection.py` → `results/rq2_token_counts.json`）
+ShowUI-desktop 全部 112 張截圖，處理器設定與訓練相同（uigraph_diff=1、uimask_ratio=0.5、256–1344 tokens），未套用裁切增強。
+| | 平均 visual tokens | 平均保留 | 減少 |
+|---|---|---|---|
+| off | 1290.9 | 1290.9 | 0% |
+| ui / rand（rand 與 ui 同數量） | 1290.9 | 896.5 | **30.5%** |
+
+平均每張 540 個 UI 元件。論文宣稱約 33%，我們 30.5%。
+
+## 訓練顯存（`scripts/measure_train_vram.ps1` → `results/rq2_train_vram.csv`）
+各組 20 步、ACCUM=1，每秒取樣 nvidia-smi：
+| 組別 | 峰值（MiB） |
+|---|---|
+| off | 15,854 |
+| ui | 15,853 |
+| rand | 15,888 |
+
+**此量法無法區分各組**：nvidia-smi 顯示的是 PyTorch 快取配置器保留的記憶體，三組都會把 16GB 卡佔滿。要比較實際用量需在訓練迴圈內記錄 `torch.cuda.max_memory_allocated()`（尚未做）。
+
 ## 初步觀察
 - ui 相較 off 約 1.4 倍加速，與論文宣稱的約 1.4 倍一致。
 - 有篩選的兩組（ui、rand）準確率都高於 off 與 step 0；但 ui 與 rand 幾乎相同（14.0 vs 14.1），在這個規模下看不出 UI 引導勝過隨機。
