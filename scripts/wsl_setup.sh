@@ -5,6 +5,11 @@
 # code, weights and data stay on D: and are read through /mnt/d.
 set -euo pipefail
 export PATH="$HOME/.local/bin:$PATH"
+# torch>=2.7 bundles triton, which DeepSpeed's installer initialises; triton needs a C compiler.
+if ! command -v gcc >/dev/null; then
+  if [ "$(id -u)" = 0 ]; then DEBIAN_FRONTEND=noninteractive apt-get update -qq && apt-get install -y -qq build-essential
+  else echo "gcc not found: install build-essential (needs root)" >&2; exit 1; fi
+fi
 command -v uv >/dev/null || curl -LsSf https://astral.sh/uv/install.sh | sh
 
 ENV_DIR="$HOME/showui-train"
@@ -12,10 +17,14 @@ PY="$ENV_DIR/.venv/bin/python"
 mkdir -p "$ENV_DIR"
 [ -x "$PY" ] || uv venv --python 3.11 "$ENV_DIR/.venv"
 
-uv pip install --python "$PY" torch==2.5.1 torchvision==0.20.1 \
-    --index-url https://download.pytorch.org/whl/cu124
+# Blackwell GPUs (sm_120, e.g. RTX 50xx) need CUDA 12.8 wheels; torch 2.5.1+cu124 has no sm_120 kernels.
+TORCH_VERSION="${TORCH_VERSION:-2.7.1}"
+TORCHVISION_VERSION="${TORCHVISION_VERSION:-0.22.1}"
+TORCH_CUDA="${TORCH_CUDA:-cu128}"
+uv pip install --python "$PY" "torch==$TORCH_VERSION" "torchvision==$TORCHVISION_VERSION" \
+    --index-url "https://download.pytorch.org/whl/$TORCH_CUDA"
 uv pip install --python "$PY" transformers==4.47.1 accelerate==0.30.1 peft==0.14.0 \
-    bitsandbytes==0.45.0 qwen-vl-utils==0.0.8 datasets pillow 'numpy<2.2' \
+    "bitsandbytes==${BNB_VERSION:-0.46.1}" qwen-vl-utils==0.0.8 datasets pillow 'numpy<2.2' \
     opencv-python-headless scikit-image scikit-learn matplotlib Levenshtein tqdm pytest \
     tensorboard ninja packaging psutil py-cpuinfo pydantic hjson wandb \
     'jax[cpu]' ipython
@@ -25,10 +34,11 @@ uv pip install --python "$PY" transformers==4.47.1 accelerate==0.30.1 peft==0.14
 # DeepSpeed op is JIT-compiled later either -- if one ever is, the stub makes it fail loudly.
 STUB="$ENV_DIR/cuda-stub"
 mkdir -p "$STUB/bin"
-cat > "$STUB/bin/nvcc" <<'NVCC'
+CUDA_REL="$("$PY" -c 'import torch; print(torch.version.cuda)')"
+cat > "$STUB/bin/nvcc" <<NVCC
 #!/usr/bin/env bash
-if [ "${1:-}" = "-V" ] || [ "${1:-}" = "--version" ]; then
-  echo "Cuda compilation tools, release 12.4, V12.4.131 (stub: version query only)"; exit 0
+if [ "\${1:-}" = "-V" ] || [ "\${1:-}" = "--version" ]; then
+  echo "Cuda compilation tools, release $CUDA_REL, V$CUDA_REL.0 (stub: version query only)"; exit 0
 fi
 echo "cuda-stub nvcc: compilation is not available in this environment" >&2; exit 1
 NVCC
