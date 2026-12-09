@@ -1,0 +1,6 @@
+stop at 15:52:56
+=== s98 rand start 2026-12-09T15:51:42+08:00 from step 0/18 
+=== s98 rand exit 0 2026-12-09T15:53:36+08:00 at step 6/18
+--- second call (resume)
+=== s98 rand start 2026-12-09T15:53:36+08:00 from step 6/18 (resume /home/kami/showui-train/runs/rq2p_s98_rand/2026-12-09_15-51-50/ckpt_model)
+=== s98 rand exit 0 2026-12-09T15:59:47+08:00 at step 18/18

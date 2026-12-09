@@ -1,0 +1,7 @@
+stop at 15:50:48
+=== s99 ui start 2026-12-09T15:45:48+08:00 from step 0/18 
+=== s99 ui exit 0 2026-12-09T15:51:28+08:00 at step 18/18
+--- second call (resume)
+=== s99 ui done (18/18)
+--- third call (should skip)
+=== s99 ui done (18/18)

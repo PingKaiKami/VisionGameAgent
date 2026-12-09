@@ -18,7 +18,7 @@
 | 研究問題 | 狀態 |
 |---|---|
 | RQ1 ScreenSpot 零樣本重現 | ✅ 完成：Avg 74.6（論文 75.1） |
-| RQ2 Token selection 消融 | 🟡 小規模訓練與評估完成（[docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)）：token −30.5%、ui 比 off 快 1.42×；**未完成**：訓練顯存需改用 `torch.cuda.max_memory_allocated()` 量、單一種子 |
+| RQ2 Token selection 消融 | 🟡 **v2 照論文設定重跑中**（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)，執行說明 [docs/rq2_paper_runbook.md](docs/rq2_paper_runbook.md)）：論文的資料組合與 LoRA 設定、每組 7,000 micro-step、種子 1 在 4070、種子 2 在 5070 Ti。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8。v1（300 步、只有桌面資料）見 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)，設定與論文差太多，僅供參考 |
 | RQ3 踩地雷：零樣本 vs LoRA vs 規則 | ⬜ 未開始 |
 | RQ4 真實螢幕部署＋安全層 | ⬜ 未開始 |
 
@@ -75,7 +75,9 @@ wsl -e bash /mnt/d/VisionGameAgent/scripts/wsl_setup.sh
 | `src/showui_game/selection.py` | RQ2 隨機對照組（同數量隨機 token） |
 | `src/showui_game/train_launcher.py` | 不改官方 `train.py`，執行期套上 6 個修正後呼叫它 |
 | `scripts/eval_screenspot.py` | RQ1/RQ2 評估；可續跑、`--limit`、`--model-dir`、`--summary-only` |
-| `scripts/train_rq2.sh` | RQ2 訓練：`bash scripts/train_rq2.sh <off\|ui\|rand>`，環境變數 `EPOCHS`、`STEPS`、`ACCUM` |
+| `scripts/train_rq2.sh` | RQ2 v1 訓練（舊設定） |
+| `scripts/train_rq2_paper.sh` / `run_rq2_paper.sh` / `merge_rq2_paper.sh` | RQ2 v2：論文設定訓練；可定時停止、自動接續（`SEED`、`STOP_AT`） |
+| `scripts/download_rq2_data.sh` / `extract_split_zip.py` / `prepare_rq2_metadata.py` | 下載 ShowUI-web 與 AMEX、解開 AMEX 分割壓縮檔、轉成 ShowUI metadata |
 | `scripts/merge_lora.py` | 把 DeepSpeed checkpoint 的 LoRA 合併成可推論的 HF 模型 |
 | `scripts/check_lora_ckpt.py` | 檢查 LoRA 是否真的被更新 |
 | `scripts/wsl_setup.sh` / `wsl_py.sh` / `wsl_smoke_train.sh` | WSL 環境建置、在 WSL 跑 Python、冒煙訓練 |

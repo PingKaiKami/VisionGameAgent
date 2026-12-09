@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -36,6 +37,14 @@ def main(argv: list[str] | None = None) -> None:
                         help="keep torch's mem-efficient/flash SDPA kernels on (train.py turns them off)")
     parser.add_argument("--random_select", action="store_true",
                         help="RQ2 control: budget-matched random token selection (see selection.py)")
+    parser.add_argument("--step_log", type=Path, default=None,
+                        help="CSV with one row per micro-step: wall time, peak allocated memory, sequence length")
+    parser.add_argument("--seed", type=int, default=None,
+                        help="seed python/numpy/torch RNGs (train.py sets none: data sampling, crops, LoRA init)")
+    parser.add_argument("--stop_at", type=float, default=0,
+                        help="unix time; do not start a new epoch after it (checkpoint of the last epoch is kept)")
+    parser.add_argument("--keep_last_ckpt", action="store_true",
+                        help="after each checkpoint save, delete older global_step* folders (8.4GB each)")
     opts = parser.parse_args(ours)
     init_weights = str(opts.init_weights.resolve())
 
@@ -108,9 +117,95 @@ def main(argv: list[str] | None = None) -> None:
             torch.cuda.empty_cache()
         dist.barrier = barrier
 
+    from deepspeed.runtime.engine import DeepSpeedEngine
+
+    # 6. per-micro-step measurements (nvidia-smi only sees the caching allocator's reservation, which fills
+    # the card for every arm; max_memory_allocated is what the model actually needed)
+    if opts.step_log is not None:
+        opts.step_log.parent.mkdir(parents=True, exist_ok=True)
+        log = opts.step_log.open("a", encoding="utf-8")
+        if log.tell() == 0:
+            log.write("micro_step,unix_time,seconds,peak_alloc_mib,seq_len,visual_tokens,kept_visual_tokens\n")
+        state = {"n": 0, "t": None, "seq": 0, "vis": 0, "kept": 0}
+        # the processor always builds a select_mask; the model only uses it when some layer has selection on
+        skip_arg = next((a for a in train_args if a.startswith("--lm_skip_layer")), "")
+        selection_on = ",1]" in skip_arg.replace(" ", "")
+        original_forward = DeepSpeedEngine.forward
+        original_step = DeepSpeedEngine.step
+
+        def forward(self, *args, **kwargs):
+            if state["t"] is None:
+                torch.cuda.synchronize()
+                state["t"] = time.perf_counter()
+                torch.cuda.reset_peak_memory_stats()
+            ids, pos, sel = kwargs.get("input_ids"), kwargs.get("patch_pos"), kwargs.get("select_mask")
+            state["seq"] = int(ids.shape[-1]) if ids is not None else 0
+            if pos is not None:
+                vis = pos[0] != -1
+                state["vis"] = int(vis.sum())
+                state["kept"] = (int((sel[0].bool() & vis).sum()) if sel is not None and selection_on
+                                 else state["vis"])
+            return original_forward(self, *args, **kwargs)
+
+        def step(self, *args, **kwargs):
+            out = original_step(self, *args, **kwargs)
+            torch.cuda.synchronize()
+            now = time.perf_counter()
+            state["n"] += 1
+            log.write(f"{state['n']},{time.time():.1f},{now - state['t']:.3f},"
+                      f"{torch.cuda.max_memory_allocated() / 2**20:.0f},{state['seq']},{state['vis']},{state['kept']}\n")
+            log.flush()
+            state["t"] = now
+            torch.cuda.reset_peak_memory_stats()
+            return out
+
+        DeepSpeedEngine.forward = forward
+        DeepSpeedEngine.step = step
+
+    # 7. keep only the newest checkpoint
+    if opts.keep_last_ckpt:
+        import shutil
+        original_save = DeepSpeedEngine.save_checkpoint
+
+        def save_checkpoint(self, save_dir, *args, **kwargs):
+            result = original_save(self, save_dir, *args, **kwargs)
+            steps = sorted(Path(save_dir).glob("global_step*"), key=lambda p: int(p.name[len("global_step"):]))
+            for old in steps[:-1]:
+                shutil.rmtree(old, ignore_errors=True)
+                print(f"[launcher] removed old checkpoint {old.name}", flush=True)
+            return result
+
+        DeepSpeedEngine.save_checkpoint = save_checkpoint
+
     print(f"[launcher] transformers {transformers.__version__}, deepspeed {deepspeed.__version__}, "
           f"torch {torch.__version__}", flush=True)
+    import random
+    import numpy as np
+    if opts.seed is not None:
+        random.seed(opts.seed)
+        np.random.seed(opts.seed)
+        torch.manual_seed(opts.seed)  # LoRA init
+        print(f"[launcher] seed {opts.seed}", flush=True)
     import train  # third_party/ShowUI/train.py
+
+    # 8. interruptible runs: train.py resumes from a DeepSpeed checkpoint at an epoch boundary (--resume DIR).
+    # Data sampling is re-seeded per epoch so a resumed run sees the same samples as an uninterrupted one,
+    # and --stop_at ends the run cleanly before starting an epoch after that time (the last epoch is saved).
+    original_train_epoch = train.train
+
+    def train_epoch(train_loader, model_engine, epoch, *args, **kwargs):
+        if opts.stop_at and time.time() >= opts.stop_at:
+            print(f"[launcher] stop_at reached before epoch {epoch}; exiting (resume with --resume)", flush=True)
+            sys.stdout.flush()
+            os._exit(0)
+        if opts.seed is not None:
+            s = opts.seed * 100003 + epoch
+            random.seed(s)
+            np.random.seed(s % 2**32)
+            torch.manual_seed(s)
+        return original_train_epoch(train_loader, model_engine, epoch, *args, **kwargs)
+
+    train.train = train_epoch
     train.main(train_args)
 
 

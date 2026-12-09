@@ -84,6 +84,12 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=0, help="evaluate only the first N samples (0 = all)")
     parser.add_argument("--summary-only", action="store_true")
     parser.add_argument("--model-dir", type=Path, default=MODEL_DIR)
+    parser.add_argument("--select", choices=("off", "ui", "rand"), default="off",
+                        help="test-time visual-token selection (paper Tab. g 'Test-time'): off = plain "
+                             "Qwen2-VL forward; ui = UI-graph selection; rand = same budget, random tokens")
+    parser.add_argument("--ratio", type=float, default=0.5, help="fraction of tokens skipped per UI component")
+    parser.add_argument("--layers", choices=("cross", "all"), default="cross",
+                        help="decoder layers that apply selection: cross = every other layer (paper), all = 28")
     args = parser.parse_args()
 
     samples = json.loads((DATA_DIR / "metadata" / "hf_test_full.json").read_text("utf-8"))
@@ -112,11 +118,36 @@ def main() -> None:
 
         patch_qwen2vl_vision_sdpa()
         torch.manual_seed(0)
-        model = Qwen2VLForConditionalGeneration.from_pretrained(
-            args.model_dir, torch_dtype=torch.bfloat16, device_map="cuda", attn_implementation="sdpa"
-        ).eval()
-        processor = AutoProcessor.from_pretrained(args.model_dir, min_pixels=MIN_PIXELS, max_pixels=MAX_PIXELS)
-        print(f"model: {args.model_dir}", flush=True)
+        rand_gen = None
+        if args.select == "off":
+            model = Qwen2VLForConditionalGeneration.from_pretrained(
+                args.model_dir, torch_dtype=torch.bfloat16, device_map="cuda", attn_implementation="sdpa"
+            ).eval()
+            processor = AutoProcessor.from_pretrained(args.model_dir, min_pixels=MIN_PIXELS, max_pixels=MAX_PIXELS)
+        else:
+            # ShowUI's own model/processor: the processor builds the UI graph and a select_mask, the model's
+            # selected decoder layers run only on the kept tokens during prefill (see modeling_showui.py).
+            sys.path.insert(0, str(ROOT / "third_party" / "ShowUI"))
+            from model.showui.modeling_showui import ShowUIForConditionalGeneration
+            from model.showui.processing_showui import ShowUIProcessor
+            from model.utils import parse_layer_type
+            from showui_game.patches import patch_showui_vision_attention
+            from showui_game.selection import ALL_LAYERS, CROSS_LAYERS
+
+            patch_showui_vision_attention()
+            layers = CROSS_LAYERS if args.layers == "cross" else ALL_LAYERS
+            model = ShowUIForConditionalGeneration.from_pretrained(
+                args.model_dir, torch_dtype=torch.bfloat16, device_map="cuda", attn_implementation="sdpa",
+                lm_skip_layer=parse_layer_type(layers, 28), lm_skip_ratio=args.ratio,
+            ).eval()
+            processor = ShowUIProcessor.from_pretrained(
+                args.model_dir, min_pixels=MIN_PIXELS, max_pixels=MAX_PIXELS,
+                uigraph_train=True, uigraph_test=True, uigraph_diff=1, uimask_pre=True, uimask_ratio=args.ratio,
+            )
+            if args.select == "rand":
+                from showui_game.selection import random_budget_mask
+                rand_gen = torch.Generator().manual_seed(0)
+        print(f"model: {args.model_dir}  select={args.select} ratio={args.ratio} layers={args.layers}", flush=True)
         torch.cuda.reset_peak_memory_stats()
 
         started = time.perf_counter()
@@ -131,8 +162,15 @@ def main() -> None:
                 ]}]
                 text = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
                 image_inputs, _ = process_vision_info(messages)
-                inputs = processor(text=[text], images=image_inputs, padding=True,
-                                   return_tensors="pt").to("cuda")
+                inputs = processor(text=[text], images=image_inputs, padding=True, return_tensors="pt")
+                kept = None
+                if "select_mask" in inputs:
+                    if rand_gen is not None:
+                        inputs["select_mask"] = random_budget_mask(
+                            inputs["select_mask"][0], inputs["patch_pos"][0], rand_gen).unsqueeze(0)
+                    vis = inputs["patch_pos"][0] != -1
+                    kept = int((inputs["select_mask"][0].bool() & vis).sum())
+                inputs = inputs.to("cuda")
 
                 torch.cuda.synchronize()
                 t0 = time.perf_counter()
@@ -151,6 +189,8 @@ def main() -> None:
                     "latency_s": round(latency, 4),
                     "visual_tokens": int(inputs.image_grid_thw.prod()) // 4,
                 }
+                if kept is not None:
+                    row["kept_visual_tokens"] = kept
                 fh.write(json.dumps(row, ensure_ascii=False) + "\n")
                 fh.flush()
                 done[key(sample)] = row

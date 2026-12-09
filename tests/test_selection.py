@@ -75,3 +75,16 @@ def test_random_budget_mask_matches_budget():
         rnd = random_budget_mask(ui_mask, pos, torch.Generator().manual_seed(seed))
         assert rnd[pos == -1].all()
         assert int(rnd[pos != -1].sum()) == int(ui_mask[pos != -1].sum())
+
+
+def test_cross_layers_select_every_other_layer():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "third_party" / "ShowUI"))
+    from model.utils import parse_layer_type
+    from showui_game.selection import ALL_LAYERS, CROSS_LAYERS, NO_LAYERS
+
+    cross = parse_layer_type(CROSS_LAYERS, 28)
+    assert cross == [1, 0] * 14 and sum(cross) == 14  # paper: cross-layer insertion, 14 layers
+    assert parse_layer_type(ALL_LAYERS, 28) == [1] * 28
+    assert parse_layer_type(NO_LAYERS, 28) == [0] * 28

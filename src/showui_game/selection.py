@@ -9,6 +9,12 @@ from __future__ import annotations
 
 import torch
 
+# Paper (App. B.1, Tab. h): "cross-layer insertion", i.e. token selection in every other decoder layer,
+# 14 of Qwen2-VL-2B's 28. Written in ShowUI's `--lm_skip_layer` syntax ([start, end, on], 1-indexed).
+CROSS_LAYERS = ",".join(f"[{i},{i},1]" for i in range(1, 29, 2))
+ALL_LAYERS = "[1,28,1]"
+NO_LAYERS = "[1,28,0]"
+
 
 def random_budget_mask(select_mask: torch.Tensor, patch_pos: torch.Tensor,
                        generator: torch.Generator | None = None) -> torch.Tensor:

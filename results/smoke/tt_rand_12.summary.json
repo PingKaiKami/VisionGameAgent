@@ -1,0 +1,15 @@
+{
+  "n": 12,
+  "per_group": {
+    "mobile/text": 0.6666666666666666,
+    "mobile/icon": 1.0,
+    "desktop/text": 1.0,
+    "desktop/icon": 0.6666666666666666,
+    "web/text": 0.5,
+    "web/icon": 0.5
+  },
+  "avg_of_groups": 0.7222222222222222,
+  "micro_acc": 0.6666666666666666,
+  "parse_failures": 0,
+  "mean_latency_s": 1.395475
+}
