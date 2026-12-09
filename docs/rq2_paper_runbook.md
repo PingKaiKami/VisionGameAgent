@@ -6,7 +6,7 @@
 
 ## 固定參數（不要改）
 ```text
-EPOCHS=35   STEPS=100   （每個 epoch STEPS 個優化步、每步 2 個 micro-step）
+EPOCHS=35   STEPS=200   （每個 epoch STEPS 個優化步、每步 2 個 micro-step）
 ```
 
 ## 第一次（週四）準備
@@ -36,9 +36,9 @@ EPOCHS=35   STEPS=100   （每個 epoch STEPS 個優化步、每步 2 個 micro-
 
 ## 每天執行（週四、週五各一次）
 ```powershell
-wsl -e bash -lc "cd /mnt/d/VisionGameAgent && SEED=2 EPOCHS=35 STEPS=100 STOP_AT=22:50 bash scripts/run_rq2_paper.sh"
+wsl -e bash -lc "cd /mnt/d/VisionGameAgent && SEED=2 EPOCHS=35 STEPS=200 STOP_AT=22:50 bash scripts/run_rq2_paper.sh"
 ```
-- 22:50 之後不會再開始新的 epoch，跑完當前 epoch 並存檔後自動結束（每個 epoch 200 個 micro-step，5070 Ti 上預估約 10 分鐘）。
+- 22:50 之後不會再開始新的 epoch，跑完當前 epoch 並存檔後自動結束（每個 epoch 400 個 micro-step，5070 Ti 上預估約 10–15 分鐘）。
 - 隔天同一行指令再跑一次：已完成的組別跳過，未完成的從最後 checkpoint 接續（模型、優化器、學習率排程都會恢復；資料抽樣每個 epoch 依種子重設，所以接續與不中斷看到的資料相同）。
 - 不要在訓練中重開機。若被強制中斷，最多損失一個 epoch，照常再跑同一行即可。
 

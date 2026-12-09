@@ -16,7 +16,7 @@
 | 篩選層 | 交錯插入，14 層 | 每隔一層，第 1,3,…,27 層 | Tab. h |
 | 隨機對照 | 「隨機選一部分 visual token」，細節未說明 | 與 UI 引導同數量、完全隨機（`src/showui_game/selection.py`） | Tab. g |
 | 其他 | 未說明 | 官方 TRAIN.md / train.py 預設：最多 1344 visual tokens、num_turn 100、裁切 0.5–1.5、warmup 100、WarmupDecayLR | — |
-| **訓練長度** | 32×V100 約 2 天（含 navigation 資料） | **3,500 個優化步（7,000 個 micro-step）／組**，單卡 | 算力限制，唯一刻意的縮減 |
+| **訓練長度** | 32×V100 約 2 天（含 navigation 資料） | **7,000 個優化步（14,000 個 micro-step）／組**，單卡 | 算力限制，唯一刻意的縮減 |
 | 重複 | 未說明 | 種子 1（RTX 4070）、種子 2（RTX 5070 Ti） | — |
 
 ## 2. 推論時套用篩選（官方 ShowUI-2B 權重，不訓練）

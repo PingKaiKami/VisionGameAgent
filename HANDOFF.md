@@ -18,7 +18,7 @@
 | 研究問題 | 狀態 |
 |---|---|
 | RQ1 ScreenSpot 零樣本重現 | ✅ 完成：Avg 74.6（論文 75.1） |
-| RQ2 Token selection 消融 | 🟡 **v2 照論文設定重跑中**（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)，執行說明 [docs/rq2_paper_runbook.md](docs/rq2_paper_runbook.md)）：論文的資料組合與 LoRA 設定、每組 7,000 micro-step、種子 1 在 4070、種子 2 在 5070 Ti。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8。v1（300 步、只有桌面資料）見 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)，設定與論文差太多，僅供參考 |
+| RQ2 Token selection 消融 | 🟡 **v2 照論文設定重跑中**（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)，執行說明 [docs/rq2_paper_runbook.md](docs/rq2_paper_runbook.md)）：論文的資料組合與 LoRA 設定、每組 14,000 micro-step、種子 1 在 4070、種子 2 在 5070 Ti。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8。v1（300 步、只有桌面資料）見 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)，設定與論文差太多，僅供參考 |
 | RQ3 踩地雷：零樣本 vs LoRA vs 規則 | ⬜ 未開始 |
 | RQ4 真實螢幕部署＋安全層 | ⬜ 未開始 |
 
