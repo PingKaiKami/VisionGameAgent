@@ -21,6 +21,8 @@ if [ -n "${STOP_AT:-}" ]; then export STOP_TS="$(date -d "$STOP_AT" +%s)"; else 
 latest_ckpt() {  # prints "<global_step> <ckpt_model dir>" of the most advanced checkpoint of an arm, if any
   for d in "$RUN_DIR/rq2p_s${SEED}_$1"/*/ckpt_model; do
     [ -f "$d/latest" ] || continue
+    # only resume runs with the same schedule (the LR scheduler state stores the total step count)
+    grep -q "\"epochs\": $EPOCHS," "$d/../args.json" && grep -q "\"steps_per_epoch\": $STEPS," "$d/../args.json"       || { echo "skip $d (different EPOCHS/STEPS)" >&2; continue; }
     echo "$(sed 's/global_step//' "$d/latest") $d"
   done | sort -n | tail -1
 }
