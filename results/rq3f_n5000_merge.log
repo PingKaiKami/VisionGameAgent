@@ -1,0 +1,4 @@
+checkpoint: /home/kami/showui-train/runs/rq3f_n5000/2026-12-15_22-28-14/ckpt_model/global_step7500/mp_rank_00_model_states.pt
+merged 197 LoRA layers (scale 2.0)
+[2026-12-16 00:05:31,328] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq3f_n5000

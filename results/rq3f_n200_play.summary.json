@@ -1,0 +1,44 @@
+{
+  "task": "play",
+  "n": 300,
+  "default/easy": {
+    "games": 50,
+    "win_rate": 0.98,
+    "mean_found": 4.96,
+    "click_accuracy": 0.9880478087649402
+  },
+  "default/medium": {
+    "games": 50,
+    "win_rate": 0.5,
+    "mean_found": 3.32,
+    "click_accuracy": 0.6831275720164609
+  },
+  "default/hard": {
+    "games": 50,
+    "win_rate": 0.22,
+    "mean_found": 2.22,
+    "click_accuracy": 0.4805194805194805
+  },
+  "alt/easy": {
+    "games": 50,
+    "win_rate": 1,
+    "mean_found": 5,
+    "click_accuracy": 1.0
+  },
+  "alt/medium": {
+    "games": 50,
+    "win_rate": 0.56,
+    "mean_found": 3.44,
+    "click_accuracy": 0.7136929460580913
+  },
+  "alt/hard": {
+    "games": 50,
+    "win_rate": 0.06,
+    "mean_found": 1.42,
+    "click_accuracy": 0.33490566037735847
+  },
+  "mean_step_latency_s": 0.9236336834733894,
+  "agent": "showui",
+  "states": null,
+  "model_dir": "checkpoints\\rq3f_n200"
+}

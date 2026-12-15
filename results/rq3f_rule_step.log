@@ -1,0 +1,27 @@
+600 states, 600 to run
+  100/600 {"task": "step", "n": 100, "mean_latency_s": 0.085446, "outcomes": {"hit": 1.0, "same_shape": 0.0, "same_color": 0.0, "other_object": 0.0, "background": 0.0, "unparseable": 0.0}, "hit_rate": 1.0, "hit_rate_easy": 1, "hit_rate_medium": 1, "hit_rate_hard": 1}
+  200/600 {"task": "step", "n": 200, "mean_latency_s": 0.0855035, "outcomes": {"hit": 1.0, "same_shape": 0.0, "same_color": 0.0, "other_object": 0.0, "background": 0.0, "unparseable": 0.0}, "hit_rate": 1.0, "hit_rate_easy": 1, "hit_rate_medium": 1, "hit_rate_hard": 1}
+  300/600 {"task": "step", "n": 300, "mean_latency_s": 0.085389, "outcomes": {"hit": 1.0, "same_shape": 0.0, "same_color": 0.0, "other_object": 0.0, "background": 0.0, "unparseable": 0.0}, "hit_rate": 1.0, "hit_rate_easy": 1, "hit_rate_medium": 1, "hit_rate_hard": 1}
+  400/600 {"task": "step", "n": 400, "mean_latency_s": 0.08293875, "outcomes": {"hit": 1.0, "same_shape": 0.0, "same_color": 0.0, "other_object": 0.0, "background": 0.0, "unparseable": 0.0}, "hit_rate": 1.0, "hit_rate_easy": 1, "hit_rate_medium": 1, "hit_rate_hard": 1}
+  500/600 {"task": "step", "n": 500, "mean_latency_s": 0.0818106, "outcomes": {"hit": 0.998, "same_shape": 0.0, "same_color": 0.0, "other_object": 0.002, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.998, "hit_rate_easy": 0.9940119760479041, "hit_rate_medium": 1, "hit_rate_hard": 1}
+  600/600 {"task": "step", "n": 600, "mean_latency_s": 0.08216633333333333, "outcomes": {"hit": 0.9966666666666667, "same_shape": 0.0, "same_color": 0.0, "other_object": 0.0033333333333333335, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.9966666666666667, "hit_rate_easy": 0.99, "hit_rate_medium": 1, 
+{
+  "task": "step",
+  "n": 600,
+  "mean_latency_s": 0.08216633333333333,
+  "outcomes": {
+    "hit": 0.9966666666666667,
+    "same_shape": 0.0,
+    "same_color": 0.0,
+    "other_object": 0.0033333333333333335,
+    "background": 0.0,
+    "unparseable": 0.0
+  },
+  "hit_rate": 0.9966666666666667,
+  "hit_rate_easy": 0.99,
+  "hit_rate_medium": 1,
+  "hit_rate_hard": 1,
+  "agent": "rule",
+  "states": "test_states.json",
+  "model_dir": null
+}

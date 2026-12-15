@@ -1,0 +1,20 @@
+{
+  "task": "step",
+  "n": 600,
+  "mean_latency_s": 0.04548,
+  "outcomes": {
+    "hit": 0.6283333333333333,
+    "same_shape": 0.0,
+    "same_color": 0.0016666666666666668,
+    "other_object": 0.0,
+    "background": 0.0,
+    "unparseable": 0.37
+  },
+  "hit_rate": 0.6283333333333333,
+  "hit_rate_easy": 0.62,
+  "hit_rate_medium": 0.625,
+  "hit_rate_hard": 0.64,
+  "agent": "rule",
+  "states": "test_alt_states.json",
+  "model_dir": null
+}

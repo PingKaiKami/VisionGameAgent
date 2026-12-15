@@ -140,6 +140,8 @@ def main() -> None:
     p.add_argument("--model-dir", type=Path, default=ROOT / "models" / "ShowUI-2B")
     p.add_argument("--games", type=int, default=100, help="games per preset for --task play")
     p.add_argument("--limit", type=int, default=0)
+    p.add_argument("--states", default="test_states.json",
+                   help="state file in data/Minesweeper/metadata (train_states.json = fit on training data)")
     p.add_argument("--out", type=Path, required=True)
     args = p.parse_args()
 
@@ -168,7 +170,7 @@ def main() -> None:
     from PIL import Image
 
     if args.task in ("step", "ground"):
-        states = json.loads((DATA / "metadata" / "test_states.json").read_text("utf-8"))
+        states = json.loads((DATA / "metadata" / args.states).read_text("utf-8"))
         if args.limit:
             states = states[: args.limit]
         todo = [s for s in states if s["id"] not in done]

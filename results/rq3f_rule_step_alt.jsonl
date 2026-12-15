@@ -1,0 +1,600 @@
+{"id": "test_alt_easy_1500000", "preset": "easy", "style": "alt", "target": "orange diamond", "pred": [0.610625, 0.49333333333333335], "output": "", "latency_s": 0.7359, "outcome": "hit"}
+{"id": "test_alt_medium_1500001", "preset": "medium", "style": "alt", "target": "pink square", "pred": [0.2875, 0.7716666666666666], "output": "", "latency_s": 0.1042, "outcome": "hit"}
+{"id": "test_alt_hard_1500002", "preset": "hard", "style": "alt", "target": "orange cross", "pred": [0.49375, 0.33166666666666667], "output": "", "latency_s": 0.1203, "outcome": "hit"}
+{"id": "test_alt_easy_1500003", "preset": "easy", "style": "alt", "target": "red moon", "pred": [0.76375, 0.8625], "output": "", "latency_s": 0.068, "outcome": "hit"}
+{"id": "test_alt_medium_1500004", "preset": "medium", "style": "alt", "target": "green heart", "pred": null, "output": "", "latency_s": 0.0191, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500005", "preset": "hard", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.0192, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500006", "preset": "easy", "style": "alt", "target": "purple arrow", "pred": [0.106875, 0.48083333333333333], "output": "", "latency_s": 0.0324, "outcome": "hit"}
+{"id": "test_alt_medium_1500007", "preset": "medium", "style": "alt", "target": "blue hexagon", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500008", "preset": "hard", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.015, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500009", "preset": "easy", "style": "alt", "target": "green moon", "pred": null, "output": "", "latency_s": 0.0139, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500010", "preset": "medium", "style": "alt", "target": "pink moon", "pred": [0.20625, 0.6866666666666666], "output": "", "latency_s": 0.1164, "outcome": "hit"}
+{"id": "test_alt_hard_1500011", "preset": "hard", "style": "alt", "target": "pink moon", "pred": [0.190625, 0.5675], "output": "", "latency_s": 0.1444, "outcome": "hit"}
+{"id": "test_alt_easy_1500012", "preset": "easy", "style": "alt", "target": "red heart", "pred": [0.395625, 0.5008333333333334], "output": "", "latency_s": 0.037, "outcome": "hit"}
+{"id": "test_alt_medium_1500013", "preset": "medium", "style": "alt", "target": "orange cross", "pred": [0.889375, 0.1575], "output": "", "latency_s": 0.0877, "outcome": "hit"}
+{"id": "test_alt_hard_1500014", "preset": "hard", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0233, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500015", "preset": "easy", "style": "alt", "target": "yellow circle", "pred": null, "output": "", "latency_s": 0.0189, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500016", "preset": "medium", "style": "alt", "target": "orange star", "pred": [0.965625, 0.73], "output": "", "latency_s": 0.0508, "outcome": "hit"}
+{"id": "test_alt_hard_1500017", "preset": "hard", "style": "alt", "target": "red circle", "pred": [0.260625, 0.6158333333333333], "output": "", "latency_s": 0.1493, "outcome": "hit"}
+{"id": "test_alt_easy_1500018", "preset": "easy", "style": "alt", "target": "pink arrow", "pred": [0.391875, 0.38666666666666666], "output": "", "latency_s": 0.0451, "outcome": "hit"}
+{"id": "test_alt_medium_1500019", "preset": "medium", "style": "alt", "target": "brown triangle", "pred": [0.296875, 0.165], "output": "", "latency_s": 0.0627, "outcome": "hit"}
+{"id": "test_alt_hard_1500020", "preset": "hard", "style": "alt", "target": "purple hexagon", "pred": [0.74625, 0.6716666666666666], "output": "", "latency_s": 0.0994, "outcome": "hit"}
+{"id": "test_alt_easy_1500021", "preset": "easy", "style": "alt", "target": "purple star", "pred": [0.914375, 0.15666666666666668], "output": "", "latency_s": 0.0174, "outcome": "hit"}
+{"id": "test_alt_medium_1500022", "preset": "medium", "style": "alt", "target": "orange square", "pred": [0.4725, 0.6916666666666667], "output": "", "latency_s": 0.0765, "outcome": "hit"}
+{"id": "test_alt_hard_1500023", "preset": "hard", "style": "alt", "target": "brown triangle", "pred": [0.950625, 0.3025], "output": "", "latency_s": 0.1208, "outcome": "hit"}
+{"id": "test_alt_easy_1500024", "preset": "easy", "style": "alt", "target": "orange square", "pred": [0.065625, 0.8841666666666667], "output": "", "latency_s": 0.0599, "outcome": "hit"}
+{"id": "test_alt_medium_1500025", "preset": "medium", "style": "alt", "target": "green circle", "pred": null, "output": "", "latency_s": 0.0139, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500026", "preset": "hard", "style": "alt", "target": "pink cross", "pred": [0.57875, 0.41333333333333333], "output": "", "latency_s": 0.116, "outcome": "hit"}
+{"id": "test_alt_easy_1500027", "preset": "easy", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0116, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500028", "preset": "medium", "style": "alt", "target": "purple arrow", "pred": [0.701875, 0.3575], "output": "", "latency_s": 0.0645, "outcome": "hit"}
+{"id": "test_alt_hard_1500029", "preset": "hard", "style": "alt", "target": "pink square", "pred": [0.315, 0.75], "output": "", "latency_s": 0.1041, "outcome": "hit"}
+{"id": "test_alt_easy_1500030", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.586875, 0.8291666666666667], "output": "", "latency_s": 0.0365, "outcome": "hit"}
+{"id": "test_alt_medium_1500031", "preset": "medium", "style": "alt", "target": "yellow diamond", "pred": null, "output": "", "latency_s": 0.0187, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500032", "preset": "hard", "style": "alt", "target": "brown star", "pred": [0.358125, 0.82], "output": "", "latency_s": 0.1024, "outcome": "hit"}
+{"id": "test_alt_easy_1500033", "preset": "easy", "style": "alt", "target": "pink hexagon", "pred": [0.168125, 0.8125], "output": "", "latency_s": 0.0693, "outcome": "hit"}
+{"id": "test_alt_medium_1500034", "preset": "medium", "style": "alt", "target": "purple moon", "pred": [0.15375, 0.9241666666666667], "output": "", "latency_s": 0.0991, "outcome": "hit"}
+{"id": "test_alt_hard_1500035", "preset": "hard", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500036", "preset": "easy", "style": "alt", "target": "yellow triangle", "pred": null, "output": "", "latency_s": 0.0132, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500037", "preset": "medium", "style": "alt", "target": "brown heart", "pred": [0.556875, 0.9341666666666667], "output": "", "latency_s": 0.0499, "outcome": "hit"}
+{"id": "test_alt_hard_1500038", "preset": "hard", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0201, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500039", "preset": "easy", "style": "alt", "target": "orange diamond", "pred": [0.7875, 0.15666666666666668], "output": "", "latency_s": 0.0471, "outcome": "hit"}
+{"id": "test_alt_medium_1500040", "preset": "medium", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500041", "preset": "hard", "style": "alt", "target": "blue moon", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500042", "preset": "easy", "style": "alt", "target": "yellow cross", "pred": null, "output": "", "latency_s": 0.0181, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500043", "preset": "medium", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0136, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500044", "preset": "hard", "style": "alt", "target": "pink moon", "pred": [0.69, 0.8291666666666667], "output": "", "latency_s": 0.0615, "outcome": "hit"}
+{"id": "test_alt_easy_1500045", "preset": "easy", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500046", "preset": "medium", "style": "alt", "target": "yellow square", "pred": null, "output": "", "latency_s": 0.0176, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500047", "preset": "hard", "style": "alt", "target": "pink moon", "pred": [0.670625, 0.4925], "output": "", "latency_s": 0.0648, "outcome": "hit"}
+{"id": "test_alt_easy_1500048", "preset": "easy", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0164, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500049", "preset": "medium", "style": "alt", "target": "orange triangle", "pred": [0.855625, 0.1425], "output": "", "latency_s": 0.1258, "outcome": "hit"}
+{"id": "test_alt_hard_1500050", "preset": "hard", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0185, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500051", "preset": "easy", "style": "alt", "target": "brown triangle", "pred": [0.40875, 0.5016666666666667], "output": "", "latency_s": 0.041, "outcome": "hit"}
+{"id": "test_alt_medium_1500052", "preset": "medium", "style": "alt", "target": "green moon", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500053", "preset": "hard", "style": "alt", "target": "pink triangle", "pred": [0.5, 0.7108333333333333], "output": "", "latency_s": 0.0935, "outcome": "hit"}
+{"id": "test_alt_easy_1500054", "preset": "easy", "style": "alt", "target": "red cross", "pred": [0.425, 0.19], "output": "", "latency_s": 0.0693, "outcome": "hit"}
+{"id": "test_alt_medium_1500055", "preset": "medium", "style": "alt", "target": "orange moon", "pred": [0.50375, 0.13416666666666666], "output": "", "latency_s": 0.0603, "outcome": "hit"}
+{"id": "test_alt_hard_1500056", "preset": "hard", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0189, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500057", "preset": "easy", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0111, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500058", "preset": "medium", "style": "alt", "target": "blue heart", "pred": null, "output": "", "latency_s": 0.0139, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500059", "preset": "hard", "style": "alt", "target": "pink square", "pred": [0.07125, 0.6608333333333334], "output": "", "latency_s": 0.0971, "outcome": "hit"}
+{"id": "test_alt_easy_1500060", "preset": "easy", "style": "alt", "target": "pink triangle", "pred": [0.57125, 0.755], "output": "", "latency_s": 0.0535, "outcome": "hit"}
+{"id": "test_alt_medium_1500061", "preset": "medium", "style": "alt", "target": "orange cross", "pred": [0.07625, 0.40166666666666667], "output": "", "latency_s": 0.0634, "outcome": "hit"}
+{"id": "test_alt_hard_1500062", "preset": "hard", "style": "alt", "target": "brown cross", "pred": [0.28, 0.6883333333333334], "output": "", "latency_s": 0.1039, "outcome": "hit"}
+{"id": "test_alt_easy_1500063", "preset": "easy", "style": "alt", "target": "orange heart", "pred": [0.1775, 0.2941666666666667], "output": "", "latency_s": 0.0797, "outcome": "hit"}
+{"id": "test_alt_medium_1500064", "preset": "medium", "style": "alt", "target": "orange hexagon", "pred": [0.92, 0.3458333333333333], "output": "", "latency_s": 0.0927, "outcome": "hit"}
+{"id": "test_alt_hard_1500065", "preset": "hard", "style": "alt", "target": "purple hexagon", "pred": [0.628125, 0.85], "output": "", "latency_s": 0.0856, "outcome": "hit"}
+{"id": "test_alt_easy_1500066", "preset": "easy", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0175, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500067", "preset": "medium", "style": "alt", "target": "purple triangle", "pred": [0.594375, 0.5591666666666667], "output": "", "latency_s": 0.1012, "outcome": "hit"}
+{"id": "test_alt_hard_1500068", "preset": "hard", "style": "alt", "target": "orange hexagon", "pred": [0.12375, 0.37166666666666665], "output": "", "latency_s": 0.1039, "outcome": "hit"}
+{"id": "test_alt_easy_1500069", "preset": "easy", "style": "alt", "target": "orange square", "pred": [0.259375, 0.37416666666666665], "output": "", "latency_s": 0.0694, "outcome": "hit"}
+{"id": "test_alt_medium_1500070", "preset": "medium", "style": "alt", "target": "purple square", "pred": [0.41875, 0.5433333333333333], "output": "", "latency_s": 0.0805, "outcome": "hit"}
+{"id": "test_alt_hard_1500071", "preset": "hard", "style": "alt", "target": "brown cross", "pred": [0.611875, 0.52], "output": "", "latency_s": 0.1906, "outcome": "hit"}
+{"id": "test_alt_easy_1500072", "preset": "easy", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0192, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500073", "preset": "medium", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0185, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500074", "preset": "hard", "style": "alt", "target": "brown triangle", "pred": [0.716875, 0.445], "output": "", "latency_s": 0.0927, "outcome": "hit"}
+{"id": "test_alt_easy_1500075", "preset": "easy", "style": "alt", "target": "pink heart", "pred": [0.836875, 0.44583333333333336], "output": "", "latency_s": 0.0326, "outcome": "hit"}
+{"id": "test_alt_medium_1500076", "preset": "medium", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0131, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500077", "preset": "hard", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.019, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500078", "preset": "easy", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0188, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500079", "preset": "medium", "style": "alt", "target": "orange arrow", "pred": [0.73125, 0.11833333333333333], "output": "", "latency_s": 0.0789, "outcome": "hit"}
+{"id": "test_alt_hard_1500080", "preset": "hard", "style": "alt", "target": "orange diamond", "pred": [0.163125, 0.4525], "output": "", "latency_s": 0.1223, "outcome": "hit"}
+{"id": "test_alt_easy_1500081", "preset": "easy", "style": "alt", "target": "orange star", "pred": [0.8325, 0.6116666666666667], "output": "", "latency_s": 0.0225, "outcome": "hit"}
+{"id": "test_alt_medium_1500082", "preset": "medium", "style": "alt", "target": "red circle", "pred": [0.143125, 0.16083333333333333], "output": "", "latency_s": 0.065, "outcome": "hit"}
+{"id": "test_alt_hard_1500083", "preset": "hard", "style": "alt", "target": "pink diamond", "pred": [0.609375, 0.7475], "output": "", "latency_s": 0.0859, "outcome": "hit"}
+{"id": "test_alt_easy_1500084", "preset": "easy", "style": "alt", "target": "red cross", "pred": [0.635, 0.9141666666666667], "output": "", "latency_s": 0.0347, "outcome": "hit"}
+{"id": "test_alt_medium_1500085", "preset": "medium", "style": "alt", "target": "red moon", "pred": [0.61875, 0.6866666666666666], "output": "", "latency_s": 0.065, "outcome": "hit"}
+{"id": "test_alt_hard_1500086", "preset": "hard", "style": "alt", "target": "red circle", "pred": [0.18375, 0.5733333333333334], "output": "", "latency_s": 0.1039, "outcome": "hit"}
+{"id": "test_alt_easy_1500087", "preset": "easy", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.0179, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500088", "preset": "medium", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500089", "preset": "hard", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0197, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500090", "preset": "easy", "style": "alt", "target": "pink cross", "pred": [0.899375, 0.20416666666666666], "output": "", "latency_s": 0.0523, "outcome": "hit"}
+{"id": "test_alt_medium_1500091", "preset": "medium", "style": "alt", "target": "brown diamond", "pred": [0.055625, 0.7366666666666667], "output": "", "latency_s": 0.0922, "outcome": "hit"}
+{"id": "test_alt_hard_1500092", "preset": "hard", "style": "alt", "target": "brown cross", "pred": [0.93125, 0.7516666666666667], "output": "", "latency_s": 0.1014, "outcome": "hit"}
+{"id": "test_alt_easy_1500093", "preset": "easy", "style": "alt", "target": "purple heart", "pred": [0.62375, 0.265], "output": "", "latency_s": 0.0342, "outcome": "hit"}
+{"id": "test_alt_medium_1500094", "preset": "medium", "style": "alt", "target": "blue arrow", "pred": null, "output": "", "latency_s": 0.0195, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500095", "preset": "hard", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0185, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500096", "preset": "easy", "style": "alt", "target": "pink diamond", "pred": [0.25375, 0.3375], "output": "", "latency_s": 0.0299, "outcome": "hit"}
+{"id": "test_alt_medium_1500097", "preset": "medium", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.013, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500098", "preset": "hard", "style": "alt", "target": "brown square", "pred": [0.8125, 0.8841666666666667], "output": "", "latency_s": 0.1419, "outcome": "hit"}
+{"id": "test_alt_easy_1500099", "preset": "easy", "style": "alt", "target": "red star", "pred": [0.541875, 0.7833333333333333], "output": "", "latency_s": 0.0504, "outcome": "hit"}
+{"id": "test_alt_medium_1500100", "preset": "medium", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0168, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500101", "preset": "hard", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0179, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500102", "preset": "easy", "style": "alt", "target": "brown cross", "pred": [0.38625, 0.845], "output": "", "latency_s": 0.0361, "outcome": "hit"}
+{"id": "test_alt_medium_1500103", "preset": "medium", "style": "alt", "target": "red cross", "pred": [0.690625, 0.8108333333333333], "output": "", "latency_s": 0.0434, "outcome": "hit"}
+{"id": "test_alt_hard_1500104", "preset": "hard", "style": "alt", "target": "blue moon", "pred": null, "output": "", "latency_s": 0.015, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500105", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.713125, 0.83], "output": "", "latency_s": 0.0519, "outcome": "hit"}
+{"id": "test_alt_medium_1500106", "preset": "medium", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0127, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500107", "preset": "hard", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0179, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500108", "preset": "easy", "style": "alt", "target": "orange triangle", "pred": [0.10875, 0.51], "output": "", "latency_s": 0.0659, "outcome": "hit"}
+{"id": "test_alt_medium_1500109", "preset": "medium", "style": "alt", "target": "red heart", "pred": [0.903125, 0.5025], "output": "", "latency_s": 0.0784, "outcome": "hit"}
+{"id": "test_alt_hard_1500110", "preset": "hard", "style": "alt", "target": "pink moon", "pred": [0.061875, 0.555], "output": "", "latency_s": 0.0852, "outcome": "hit"}
+{"id": "test_alt_easy_1500111", "preset": "easy", "style": "alt", "target": "pink arrow", "pred": [0.651875, 0.5616666666666666], "output": "", "latency_s": 0.0697, "outcome": "hit"}
+{"id": "test_alt_medium_1500112", "preset": "medium", "style": "alt", "target": "purple square", "pred": [0.26875, 0.9358333333333333], "output": "", "latency_s": 0.1108, "outcome": "hit"}
+{"id": "test_alt_hard_1500113", "preset": "hard", "style": "alt", "target": "pink hexagon", "pred": [0.77875, 0.46], "output": "", "latency_s": 0.0859, "outcome": "hit"}
+{"id": "test_alt_easy_1500114", "preset": "easy", "style": "alt", "target": "orange arrow", "pred": [0.09625, 0.54], "output": "", "latency_s": 0.0288, "outcome": "hit"}
+{"id": "test_alt_medium_1500115", "preset": "medium", "style": "alt", "target": "pink moon", "pred": [0.270625, 0.21666666666666667], "output": "", "latency_s": 0.0955, "outcome": "hit"}
+{"id": "test_alt_hard_1500116", "preset": "hard", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0183, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500117", "preset": "easy", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0183, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500118", "preset": "medium", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0183, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500119", "preset": "hard", "style": "alt", "target": "pink diamond", "pred": [0.7575, 0.77], "output": "", "latency_s": 0.1184, "outcome": "same_color"}
+{"id": "test_alt_easy_1500120", "preset": "easy", "style": "alt", "target": "orange hexagon", "pred": [0.450625, 0.7591666666666667], "output": "", "latency_s": 0.0657, "outcome": "hit"}
+{"id": "test_alt_medium_1500121", "preset": "medium", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0185, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500122", "preset": "hard", "style": "alt", "target": "purple moon", "pred": [0.858125, 0.945], "output": "", "latency_s": 0.1458, "outcome": "hit"}
+{"id": "test_alt_easy_1500123", "preset": "easy", "style": "alt", "target": "purple star", "pred": [0.44, 0.3025], "output": "", "latency_s": 0.0523, "outcome": "hit"}
+{"id": "test_alt_medium_1500124", "preset": "medium", "style": "alt", "target": "pink circle", "pred": [0.521875, 0.3491666666666667], "output": "", "latency_s": 0.063, "outcome": "hit"}
+{"id": "test_alt_hard_1500125", "preset": "hard", "style": "alt", "target": "red diamond", "pred": [0.4475, 0.38666666666666666], "output": "", "latency_s": 0.1275, "outcome": "hit"}
+{"id": "test_alt_easy_1500126", "preset": "easy", "style": "alt", "target": "green moon", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500127", "preset": "medium", "style": "alt", "target": "red cross", "pred": [0.3675, 0.6116666666666667], "output": "", "latency_s": 0.0946, "outcome": "hit"}
+{"id": "test_alt_hard_1500128", "preset": "hard", "style": "alt", "target": "red arrow", "pred": [0.350625, 0.455], "output": "", "latency_s": 0.1497, "outcome": "hit"}
+{"id": "test_alt_easy_1500129", "preset": "easy", "style": "alt", "target": "yellow diamond", "pred": null, "output": "", "latency_s": 0.0141, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500130", "preset": "medium", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0177, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500131", "preset": "hard", "style": "alt", "target": "pink star", "pred": [0.578125, 0.53], "output": "", "latency_s": 0.1114, "outcome": "hit"}
+{"id": "test_alt_easy_1500132", "preset": "easy", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.019, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500133", "preset": "medium", "style": "alt", "target": "green moon", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500134", "preset": "hard", "style": "alt", "target": "brown diamond", "pred": [0.954375, 0.8766666666666667], "output": "", "latency_s": 0.1297, "outcome": "hit"}
+{"id": "test_alt_easy_1500135", "preset": "easy", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500136", "preset": "medium", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0154, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500137", "preset": "hard", "style": "alt", "target": "purple diamond", "pred": [0.609375, 0.44], "output": "", "latency_s": 0.1398, "outcome": "hit"}
+{"id": "test_alt_easy_1500138", "preset": "easy", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0195, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500139", "preset": "medium", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0188, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500140", "preset": "hard", "style": "alt", "target": "purple hexagon", "pred": [0.2825, 0.17], "output": "", "latency_s": 0.0895, "outcome": "hit"}
+{"id": "test_alt_easy_1500141", "preset": "easy", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0186, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500142", "preset": "medium", "style": "alt", "target": "red cross", "pred": [0.8575, 0.9316666666666666], "output": "", "latency_s": 0.1083, "outcome": "hit"}
+{"id": "test_alt_hard_1500143", "preset": "hard", "style": "alt", "target": "orange cross", "pred": [0.23125, 0.86], "output": "", "latency_s": 0.1138, "outcome": "hit"}
+{"id": "test_alt_easy_1500144", "preset": "easy", "style": "alt", "target": "pink square", "pred": [0.71875, 0.67], "output": "", "latency_s": 0.05, "outcome": "hit"}
+{"id": "test_alt_medium_1500145", "preset": "medium", "style": "alt", "target": "brown hexagon", "pred": [0.36375, 0.46], "output": "", "latency_s": 0.0228, "outcome": "hit"}
+{"id": "test_alt_hard_1500146", "preset": "hard", "style": "alt", "target": "red star", "pred": [0.091875, 0.75], "output": "", "latency_s": 0.1296, "outcome": "hit"}
+{"id": "test_alt_easy_1500147", "preset": "easy", "style": "alt", "target": "orange triangle", "pred": [0.05875, 0.855], "output": "", "latency_s": 0.0361, "outcome": "hit"}
+{"id": "test_alt_medium_1500148", "preset": "medium", "style": "alt", "target": "pink square", "pred": [0.853125, 0.5516666666666666], "output": "", "latency_s": 0.0753, "outcome": "hit"}
+{"id": "test_alt_hard_1500149", "preset": "hard", "style": "alt", "target": "orange moon", "pred": [0.47375, 0.33], "output": "", "latency_s": 0.1183, "outcome": "hit"}
+{"id": "test_alt_easy_1500150", "preset": "easy", "style": "alt", "target": "pink heart", "pred": [0.555, 0.29333333333333333], "output": "", "latency_s": 0.0532, "outcome": "hit"}
+{"id": "test_alt_medium_1500151", "preset": "medium", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0121, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500152", "preset": "hard", "style": "alt", "target": "yellow star", "pred": null, "output": "", "latency_s": 0.0194, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500153", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.429375, 0.6675], "output": "", "latency_s": 0.0393, "outcome": "hit"}
+{"id": "test_alt_medium_1500154", "preset": "medium", "style": "alt", "target": "pink diamond", "pred": [0.835625, 0.6983333333333334], "output": "", "latency_s": 0.1004, "outcome": "hit"}
+{"id": "test_alt_hard_1500155", "preset": "hard", "style": "alt", "target": "brown moon", "pred": [0.109375, 0.33416666666666667], "output": "", "latency_s": 0.1495, "outcome": "hit"}
+{"id": "test_alt_easy_1500156", "preset": "easy", "style": "alt", "target": "brown cross", "pred": [0.4575, 0.8941666666666667], "output": "", "latency_s": 0.0375, "outcome": "hit"}
+{"id": "test_alt_medium_1500157", "preset": "medium", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0226, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500158", "preset": "hard", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0239, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500159", "preset": "easy", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0235, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500160", "preset": "medium", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.0254, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500161", "preset": "hard", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0249, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500162", "preset": "easy", "style": "alt", "target": "purple diamond", "pred": [0.881875, 0.19083333333333333], "output": "", "latency_s": 0.0554, "outcome": "hit"}
+{"id": "test_alt_medium_1500163", "preset": "medium", "style": "alt", "target": "purple circle", "pred": [0.91375, 0.19333333333333333], "output": "", "latency_s": 0.0662, "outcome": "hit"}
+{"id": "test_alt_hard_1500164", "preset": "hard", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0125, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500165", "preset": "easy", "style": "alt", "target": "yellow diamond", "pred": null, "output": "", "latency_s": 0.0204, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500166", "preset": "medium", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.02, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500167", "preset": "hard", "style": "alt", "target": "pink cross", "pred": [0.360625, 0.16], "output": "", "latency_s": 0.127, "outcome": "hit"}
+{"id": "test_alt_easy_1500168", "preset": "easy", "style": "alt", "target": "orange heart", "pred": [0.3975, 0.155], "output": "", "latency_s": 0.0714, "outcome": "hit"}
+{"id": "test_alt_medium_1500169", "preset": "medium", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0194, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500170", "preset": "hard", "style": "alt", "target": "orange heart", "pred": [0.89375, 0.6491666666666667], "output": "", "latency_s": 0.0939, "outcome": "hit"}
+{"id": "test_alt_easy_1500171", "preset": "easy", "style": "alt", "target": "green arrow", "pred": null, "output": "", "latency_s": 0.0173, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500172", "preset": "medium", "style": "alt", "target": "pink moon", "pred": [0.394375, 0.8825], "output": "", "latency_s": 0.0774, "outcome": "hit"}
+{"id": "test_alt_hard_1500173", "preset": "hard", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.021, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500174", "preset": "easy", "style": "alt", "target": "pink cross", "pred": [0.129375, 0.4608333333333333], "output": "", "latency_s": 0.056, "outcome": "hit"}
+{"id": "test_alt_medium_1500175", "preset": "medium", "style": "alt", "target": "red hexagon", "pred": [0.418125, 0.8308333333333333], "output": "", "latency_s": 0.0527, "outcome": "hit"}
+{"id": "test_alt_hard_1500176", "preset": "hard", "style": "alt", "target": "pink arrow", "pred": [0.945625, 0.4083333333333333], "output": "", "latency_s": 0.1131, "outcome": "hit"}
+{"id": "test_alt_easy_1500177", "preset": "easy", "style": "alt", "target": "brown square", "pred": [0.71, 0.34], "output": "", "latency_s": 0.0504, "outcome": "hit"}
+{"id": "test_alt_medium_1500178", "preset": "medium", "style": "alt", "target": "purple square", "pred": [0.136875, 0.3275], "output": "", "latency_s": 0.078, "outcome": "hit"}
+{"id": "test_alt_hard_1500179", "preset": "hard", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0197, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500180", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.5025, 0.22083333333333333], "output": "", "latency_s": 0.069, "outcome": "hit"}
+{"id": "test_alt_medium_1500181", "preset": "medium", "style": "alt", "target": "brown cross", "pred": [0.30625, 0.9083333333333333], "output": "", "latency_s": 0.0917, "outcome": "hit"}
+{"id": "test_alt_hard_1500182", "preset": "hard", "style": "alt", "target": "purple moon", "pred": [0.70375, 0.6258333333333334], "output": "", "latency_s": 0.0862, "outcome": "hit"}
+{"id": "test_alt_easy_1500183", "preset": "easy", "style": "alt", "target": "pink circle", "pred": [0.135, 0.6233333333333333], "output": "", "latency_s": 0.0531, "outcome": "hit"}
+{"id": "test_alt_medium_1500184", "preset": "medium", "style": "alt", "target": "purple cross", "pred": [0.765625, 0.7975], "output": "", "latency_s": 0.0635, "outcome": "hit"}
+{"id": "test_alt_hard_1500185", "preset": "hard", "style": "alt", "target": "purple cross", "pred": [0.45375, 0.6983333333333334], "output": "", "latency_s": 0.1383, "outcome": "hit"}
+{"id": "test_alt_easy_1500186", "preset": "easy", "style": "alt", "target": "brown triangle", "pred": [0.545625, 0.7141666666666666], "output": "", "latency_s": 0.047, "outcome": "hit"}
+{"id": "test_alt_medium_1500187", "preset": "medium", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0175, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500188", "preset": "hard", "style": "alt", "target": "purple moon", "pred": [0.578125, 0.5958333333333333], "output": "", "latency_s": 0.1202, "outcome": "hit"}
+{"id": "test_alt_easy_1500189", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.64125, 0.2633333333333333], "output": "", "latency_s": 0.0649, "outcome": "hit"}
+{"id": "test_alt_medium_1500190", "preset": "medium", "style": "alt", "target": "purple diamond", "pred": [0.03625, 0.19666666666666666], "output": "", "latency_s": 0.0816, "outcome": "hit"}
+{"id": "test_alt_hard_1500191", "preset": "hard", "style": "alt", "target": "yellow triangle", "pred": null, "output": "", "latency_s": 0.0185, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500192", "preset": "easy", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0135, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500193", "preset": "medium", "style": "alt", "target": "brown heart", "pred": [0.348125, 0.8225], "output": "", "latency_s": 0.1228, "outcome": "hit"}
+{"id": "test_alt_hard_1500194", "preset": "hard", "style": "alt", "target": "orange circle", "pred": [0.52125, 0.17333333333333334], "output": "", "latency_s": 0.0897, "outcome": "hit"}
+{"id": "test_alt_easy_1500195", "preset": "easy", "style": "alt", "target": "blue heart", "pred": null, "output": "", "latency_s": 0.0185, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500196", "preset": "medium", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0138, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500197", "preset": "hard", "style": "alt", "target": "orange triangle", "pred": [0.311875, 0.6391666666666667], "output": "", "latency_s": 0.1137, "outcome": "hit"}
+{"id": "test_alt_easy_1500198", "preset": "easy", "style": "alt", "target": "purple moon", "pred": [0.40125, 0.7475], "output": "", "latency_s": 0.0518, "outcome": "hit"}
+{"id": "test_alt_medium_1500199", "preset": "medium", "style": "alt", "target": "purple diamond", "pred": [0.1225, 0.6133333333333333], "output": "", "latency_s": 0.0639, "outcome": "hit"}
+{"id": "test_alt_hard_1500200", "preset": "hard", "style": "alt", "target": "red arrow", "pred": [0.26625, 0.945], "output": "", "latency_s": 0.1173, "outcome": "hit"}
+{"id": "test_alt_easy_1500201", "preset": "easy", "style": "alt", "target": "blue hexagon", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500202", "preset": "medium", "style": "alt", "target": "red cross", "pred": [0.113125, 0.2758333333333333], "output": "", "latency_s": 0.0644, "outcome": "hit"}
+{"id": "test_alt_hard_1500203", "preset": "hard", "style": "alt", "target": "yellow square", "pred": null, "output": "", "latency_s": 0.0184, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500204", "preset": "easy", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0161, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500205", "preset": "medium", "style": "alt", "target": "purple arrow", "pred": [0.255, 0.48833333333333334], "output": "", "latency_s": 0.0947, "outcome": "hit"}
+{"id": "test_alt_hard_1500206", "preset": "hard", "style": "alt", "target": "pink hexagon", "pred": [0.04125, 0.9216666666666666], "output": "", "latency_s": 0.1218, "outcome": "hit"}
+{"id": "test_alt_easy_1500207", "preset": "easy", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0183, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500208", "preset": "medium", "style": "alt", "target": "purple triangle", "pred": [0.773125, 0.8958333333333334], "output": "", "latency_s": 0.0958, "outcome": "hit"}
+{"id": "test_alt_hard_1500209", "preset": "hard", "style": "alt", "target": "brown star", "pred": [0.423125, 0.7966666666666666], "output": "", "latency_s": 0.1111, "outcome": "hit"}
+{"id": "test_alt_easy_1500210", "preset": "easy", "style": "alt", "target": "red circle", "pred": [0.69625, 0.8], "output": "", "latency_s": 0.0338, "outcome": "hit"}
+{"id": "test_alt_medium_1500211", "preset": "medium", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0175, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500212", "preset": "hard", "style": "alt", "target": "brown cross", "pred": [0.513125, 0.7425], "output": "", "latency_s": 0.0528, "outcome": "hit"}
+{"id": "test_alt_easy_1500213", "preset": "easy", "style": "alt", "target": "pink square", "pred": [0.339375, 0.5708333333333333], "output": "", "latency_s": 0.0312, "outcome": "hit"}
+{"id": "test_alt_medium_1500214", "preset": "medium", "style": "alt", "target": "red circle", "pred": [0.0575, 0.5316666666666666], "output": "", "latency_s": 0.092, "outcome": "hit"}
+{"id": "test_alt_hard_1500215", "preset": "hard", "style": "alt", "target": "brown arrow", "pred": [0.1525, 0.24166666666666667], "output": "", "latency_s": 0.0584, "outcome": "hit"}
+{"id": "test_alt_easy_1500216", "preset": "easy", "style": "alt", "target": "brown square", "pred": [0.15875, 0.19166666666666668], "output": "", "latency_s": 0.0507, "outcome": "hit"}
+{"id": "test_alt_medium_1500217", "preset": "medium", "style": "alt", "target": "blue arrow", "pred": null, "output": "", "latency_s": 0.0201, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500218", "preset": "hard", "style": "alt", "target": "orange square", "pred": [0.3125, 0.3616666666666667], "output": "", "latency_s": 0.1261, "outcome": "hit"}
+{"id": "test_alt_easy_1500219", "preset": "easy", "style": "alt", "target": "brown circle", "pred": [0.81, 0.32666666666666666], "output": "", "latency_s": 0.066, "outcome": "hit"}
+{"id": "test_alt_medium_1500220", "preset": "medium", "style": "alt", "target": "purple arrow", "pred": [0.924375, 0.3575], "output": "", "latency_s": 0.0608, "outcome": "hit"}
+{"id": "test_alt_hard_1500221", "preset": "hard", "style": "alt", "target": "pink square", "pred": [0.461875, 0.8025], "output": "", "latency_s": 0.0842, "outcome": "hit"}
+{"id": "test_alt_easy_1500222", "preset": "easy", "style": "alt", "target": "red star", "pred": [0.090625, 0.2525], "output": "", "latency_s": 0.0847, "outcome": "hit"}
+{"id": "test_alt_medium_1500223", "preset": "medium", "style": "alt", "target": "brown arrow", "pred": [0.804375, 0.31416666666666665], "output": "", "latency_s": 0.1164, "outcome": "hit"}
+{"id": "test_alt_hard_1500224", "preset": "hard", "style": "alt", "target": "orange cross", "pred": [0.718125, 0.8091666666666667], "output": "", "latency_s": 0.1555, "outcome": "hit"}
+{"id": "test_alt_easy_1500225", "preset": "easy", "style": "alt", "target": "red hexagon", "pred": [0.726875, 0.7158333333333333], "output": "", "latency_s": 0.0665, "outcome": "hit"}
+{"id": "test_alt_medium_1500226", "preset": "medium", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0186, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500227", "preset": "hard", "style": "alt", "target": "purple hexagon", "pred": [0.225625, 0.46416666666666667], "output": "", "latency_s": 0.1011, "outcome": "hit"}
+{"id": "test_alt_easy_1500228", "preset": "easy", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.018, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500229", "preset": "medium", "style": "alt", "target": "purple moon", "pred": [0.695625, 0.7366666666666667], "output": "", "latency_s": 0.0638, "outcome": "hit"}
+{"id": "test_alt_hard_1500230", "preset": "hard", "style": "alt", "target": "red triangle", "pred": [0.360625, 0.1875], "output": "", "latency_s": 0.1821, "outcome": "hit"}
+{"id": "test_alt_easy_1500231", "preset": "easy", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500232", "preset": "medium", "style": "alt", "target": "red arrow", "pred": [0.9175, 0.5191666666666667], "output": "", "latency_s": 0.0942, "outcome": "hit"}
+{"id": "test_alt_hard_1500233", "preset": "hard", "style": "alt", "target": "brown square", "pred": [0.813125, 0.3541666666666667], "output": "", "latency_s": 0.0536, "outcome": "hit"}
+{"id": "test_alt_easy_1500234", "preset": "easy", "style": "alt", "target": "purple cross", "pred": [0.13875, 0.435], "output": "", "latency_s": 0.0307, "outcome": "hit"}
+{"id": "test_alt_medium_1500235", "preset": "medium", "style": "alt", "target": "brown cross", "pred": [0.5375, 0.8783333333333333], "output": "", "latency_s": 0.0347, "outcome": "hit"}
+{"id": "test_alt_hard_1500236", "preset": "hard", "style": "alt", "target": "brown heart", "pred": [0.421875, 0.465], "output": "", "latency_s": 0.0476, "outcome": "hit"}
+{"id": "test_alt_easy_1500237", "preset": "easy", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0163, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500238", "preset": "medium", "style": "alt", "target": "purple circle", "pred": [0.06875, 0.525], "output": "", "latency_s": 0.0597, "outcome": "hit"}
+{"id": "test_alt_hard_1500239", "preset": "hard", "style": "alt", "target": "purple square", "pred": [0.15625, 0.25], "output": "", "latency_s": 0.0707, "outcome": "hit"}
+{"id": "test_alt_easy_1500240", "preset": "easy", "style": "alt", "target": "purple diamond", "pred": [0.06625, 0.8241666666666667], "output": "", "latency_s": 0.0229, "outcome": "hit"}
+{"id": "test_alt_medium_1500241", "preset": "medium", "style": "alt", "target": "yellow triangle", "pred": null, "output": "", "latency_s": 0.0122, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500242", "preset": "hard", "style": "alt", "target": "purple star", "pred": [0.774375, 0.7141666666666666], "output": "", "latency_s": 0.0381, "outcome": "hit"}
+{"id": "test_alt_easy_1500243", "preset": "easy", "style": "alt", "target": "purple cross", "pred": [0.916875, 0.5825], "output": "", "latency_s": 0.0262, "outcome": "hit"}
+{"id": "test_alt_medium_1500244", "preset": "medium", "style": "alt", "target": "brown triangle", "pred": [0.581875, 0.4841666666666667], "output": "", "latency_s": 0.0307, "outcome": "hit"}
+{"id": "test_alt_hard_1500245", "preset": "hard", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0114, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500246", "preset": "easy", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0114, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500247", "preset": "medium", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.0118, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500248", "preset": "hard", "style": "alt", "target": "red heart", "pred": [0.21875, 0.4683333333333333], "output": "", "latency_s": 0.0419, "outcome": "hit"}
+{"id": "test_alt_easy_1500249", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.184375, 0.23916666666666667], "output": "", "latency_s": 0.0248, "outcome": "hit"}
+{"id": "test_alt_medium_1500250", "preset": "medium", "style": "alt", "target": "red heart", "pred": [0.410625, 0.6858333333333333], "output": "", "latency_s": 0.0447, "outcome": "hit"}
+{"id": "test_alt_hard_1500251", "preset": "hard", "style": "alt", "target": "purple cross", "pred": [0.7025, 0.36], "output": "", "latency_s": 0.0887, "outcome": "hit"}
+{"id": "test_alt_easy_1500252", "preset": "easy", "style": "alt", "target": "yellow triangle", "pred": null, "output": "", "latency_s": 0.0149, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500253", "preset": "medium", "style": "alt", "target": "purple cross", "pred": [0.491875, 0.6625], "output": "", "latency_s": 0.0375, "outcome": "hit"}
+{"id": "test_alt_hard_1500254", "preset": "hard", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500255", "preset": "easy", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500256", "preset": "medium", "style": "alt", "target": "purple star", "pred": [0.408125, 0.5866666666666667], "output": "", "latency_s": 0.0343, "outcome": "hit"}
+{"id": "test_alt_hard_1500257", "preset": "hard", "style": "alt", "target": "purple square", "pred": [0.27125, 0.24], "output": "", "latency_s": 0.0419, "outcome": "hit"}
+{"id": "test_alt_easy_1500258", "preset": "easy", "style": "alt", "target": "brown triangle", "pred": [0.771875, 0.7141666666666666], "output": "", "latency_s": 0.0178, "outcome": "hit"}
+{"id": "test_alt_medium_1500259", "preset": "medium", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.0118, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500260", "preset": "hard", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0115, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500261", "preset": "easy", "style": "alt", "target": "red star", "pred": [0.599375, 0.8658333333333333], "output": "", "latency_s": 0.0302, "outcome": "hit"}
+{"id": "test_alt_medium_1500262", "preset": "medium", "style": "alt", "target": "orange square", "pred": [0.116875, 0.43416666666666665], "output": "", "latency_s": 0.0273, "outcome": "hit"}
+{"id": "test_alt_hard_1500263", "preset": "hard", "style": "alt", "target": "green circle", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500264", "preset": "easy", "style": "alt", "target": "purple star", "pred": [0.145625, 0.7858333333333334], "output": "", "latency_s": 0.0384, "outcome": "hit"}
+{"id": "test_alt_medium_1500265", "preset": "medium", "style": "alt", "target": "pink circle", "pred": [0.57625, 0.24666666666666667], "output": "", "latency_s": 0.0397, "outcome": "hit"}
+{"id": "test_alt_hard_1500266", "preset": "hard", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0119, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500267", "preset": "easy", "style": "alt", "target": "brown square", "pred": [0.736875, 0.7541666666666667], "output": "", "latency_s": 0.0171, "outcome": "hit"}
+{"id": "test_alt_medium_1500268", "preset": "medium", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500269", "preset": "hard", "style": "alt", "target": "orange moon", "pred": [0.3125, 0.43083333333333335], "output": "", "latency_s": 0.043, "outcome": "hit"}
+{"id": "test_alt_easy_1500270", "preset": "easy", "style": "alt", "target": "pink hexagon", "pred": [0.319375, 0.43666666666666665], "output": "", "latency_s": 0.024, "outcome": "hit"}
+{"id": "test_alt_medium_1500271", "preset": "medium", "style": "alt", "target": "yellow star", "pred": null, "output": "", "latency_s": 0.0113, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500272", "preset": "hard", "style": "alt", "target": "orange diamond", "pred": [0.540625, 0.25916666666666666], "output": "", "latency_s": 0.0367, "outcome": "hit"}
+{"id": "test_alt_easy_1500273", "preset": "easy", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500274", "preset": "medium", "style": "alt", "target": "yellow cross", "pred": null, "output": "", "latency_s": 0.0113, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500275", "preset": "hard", "style": "alt", "target": "brown diamond", "pred": [0.176875, 0.25666666666666665], "output": "", "latency_s": 0.0516, "outcome": "hit"}
+{"id": "test_alt_easy_1500276", "preset": "easy", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0111, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500277", "preset": "medium", "style": "alt", "target": "blue moon", "pred": null, "output": "", "latency_s": 0.0113, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500278", "preset": "hard", "style": "alt", "target": "green heart", "pred": null, "output": "", "latency_s": 0.0113, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500279", "preset": "easy", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500280", "preset": "medium", "style": "alt", "target": "pink cross", "pred": [0.506875, 0.815], "output": "", "latency_s": 0.034, "outcome": "hit"}
+{"id": "test_alt_hard_1500281", "preset": "hard", "style": "alt", "target": "purple diamond", "pred": [0.28625, 0.46166666666666667], "output": "", "latency_s": 0.0322, "outcome": "hit"}
+{"id": "test_alt_easy_1500282", "preset": "easy", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500283", "preset": "medium", "style": "alt", "target": "red hexagon", "pred": [0.575625, 0.30333333333333334], "output": "", "latency_s": 0.0238, "outcome": "hit"}
+{"id": "test_alt_hard_1500284", "preset": "hard", "style": "alt", "target": "orange cross", "pred": [0.089375, 0.6525], "output": "", "latency_s": 0.0534, "outcome": "hit"}
+{"id": "test_alt_easy_1500285", "preset": "easy", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0113, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500286", "preset": "medium", "style": "alt", "target": "green circle", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500287", "preset": "hard", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500288", "preset": "easy", "style": "alt", "target": "orange circle", "pred": [0.879375, 0.8525], "output": "", "latency_s": 0.0173, "outcome": "hit"}
+{"id": "test_alt_medium_1500289", "preset": "medium", "style": "alt", "target": "brown moon", "pred": [0.2175, 0.8216666666666667], "output": "", "latency_s": 0.0419, "outcome": "hit"}
+{"id": "test_alt_hard_1500290", "preset": "hard", "style": "alt", "target": "red cross", "pred": [0.945625, 0.7441666666666666], "output": "", "latency_s": 0.0571, "outcome": "hit"}
+{"id": "test_alt_easy_1500291", "preset": "easy", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500292", "preset": "medium", "style": "alt", "target": "red triangle", "pred": [0.828125, 0.8766666666666667], "output": "", "latency_s": 0.0442, "outcome": "hit"}
+{"id": "test_alt_hard_1500293", "preset": "hard", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500294", "preset": "easy", "style": "alt", "target": "purple heart", "pred": [0.863125, 0.175], "output": "", "latency_s": 0.018, "outcome": "hit"}
+{"id": "test_alt_medium_1500295", "preset": "medium", "style": "alt", "target": "red hexagon", "pred": [0.3875, 0.345], "output": "", "latency_s": 0.0267, "outcome": "hit"}
+{"id": "test_alt_hard_1500296", "preset": "hard", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0111, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500297", "preset": "easy", "style": "alt", "target": "red triangle", "pred": [0.77, 0.855], "output": "", "latency_s": 0.0174, "outcome": "hit"}
+{"id": "test_alt_medium_1500298", "preset": "medium", "style": "alt", "target": "brown star", "pred": [0.813125, 0.42], "output": "", "latency_s": 0.0551, "outcome": "hit"}
+{"id": "test_alt_hard_1500299", "preset": "hard", "style": "alt", "target": "pink triangle", "pred": [0.47875, 0.9183333333333333], "output": "", "latency_s": 0.0346, "outcome": "hit"}
+{"id": "test_alt_easy_1500300", "preset": "easy", "style": "alt", "target": "orange cross", "pred": [0.38125, 0.4558333333333333], "output": "", "latency_s": 0.0293, "outcome": "hit"}
+{"id": "test_alt_medium_1500301", "preset": "medium", "style": "alt", "target": "red triangle", "pred": [0.216875, 0.175], "output": "", "latency_s": 0.0227, "outcome": "hit"}
+{"id": "test_alt_hard_1500302", "preset": "hard", "style": "alt", "target": "red circle", "pred": [0.73125, 0.7316666666666667], "output": "", "latency_s": 0.0596, "outcome": "hit"}
+{"id": "test_alt_easy_1500303", "preset": "easy", "style": "alt", "target": "purple moon", "pred": [0.563125, 0.5033333333333333], "output": "", "latency_s": 0.038, "outcome": "hit"}
+{"id": "test_alt_medium_1500304", "preset": "medium", "style": "alt", "target": "green arrow", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500305", "preset": "hard", "style": "alt", "target": "pink hexagon", "pred": [0.784375, 0.7566666666666667], "output": "", "latency_s": 0.049, "outcome": "hit"}
+{"id": "test_alt_easy_1500306", "preset": "easy", "style": "alt", "target": "pink square", "pred": [0.268125, 0.8691666666666666], "output": "", "latency_s": 0.0168, "outcome": "hit"}
+{"id": "test_alt_medium_1500307", "preset": "medium", "style": "alt", "target": "yellow triangle", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500308", "preset": "hard", "style": "alt", "target": "orange moon", "pred": [0.468125, 0.5066666666666667], "output": "", "latency_s": 0.0354, "outcome": "hit"}
+{"id": "test_alt_easy_1500309", "preset": "easy", "style": "alt", "target": "blue heart", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500310", "preset": "medium", "style": "alt", "target": "pink star", "pred": [0.5875, 0.4058333333333333], "output": "", "latency_s": 0.0268, "outcome": "hit"}
+{"id": "test_alt_hard_1500311", "preset": "hard", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500312", "preset": "easy", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0106, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500313", "preset": "medium", "style": "alt", "target": "pink diamond", "pred": [0.11125, 0.7125], "output": "", "latency_s": 0.0312, "outcome": "hit"}
+{"id": "test_alt_hard_1500314", "preset": "hard", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500315", "preset": "easy", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500316", "preset": "medium", "style": "alt", "target": "pink cross", "pred": [0.55875, 0.3383333333333333], "output": "", "latency_s": 0.0331, "outcome": "hit"}
+{"id": "test_alt_hard_1500317", "preset": "hard", "style": "alt", "target": "blue hexagon", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500318", "preset": "easy", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500319", "preset": "medium", "style": "alt", "target": "red arrow", "pred": [0.0775, 0.3825], "output": "", "latency_s": 0.0334, "outcome": "hit"}
+{"id": "test_alt_hard_1500320", "preset": "hard", "style": "alt", "target": "orange circle", "pred": [0.946875, 0.8191666666666667], "output": "", "latency_s": 0.0315, "outcome": "hit"}
+{"id": "test_alt_easy_1500321", "preset": "easy", "style": "alt", "target": "brown circle", "pred": [0.18625, 0.515], "output": "", "latency_s": 0.0178, "outcome": "hit"}
+{"id": "test_alt_medium_1500322", "preset": "medium", "style": "alt", "target": "purple triangle", "pred": [0.799375, 0.765], "output": "", "latency_s": 0.0281, "outcome": "hit"}
+{"id": "test_alt_hard_1500323", "preset": "hard", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500324", "preset": "easy", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500325", "preset": "medium", "style": "alt", "target": "orange circle", "pred": [0.901875, 0.14416666666666667], "output": "", "latency_s": 0.0407, "outcome": "hit"}
+{"id": "test_alt_hard_1500326", "preset": "hard", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500327", "preset": "easy", "style": "alt", "target": "brown heart", "pred": [0.808125, 0.6966666666666667], "output": "", "latency_s": 0.0177, "outcome": "hit"}
+{"id": "test_alt_medium_1500328", "preset": "medium", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500329", "preset": "hard", "style": "alt", "target": "purple star", "pred": [0.433125, 0.435], "output": "", "latency_s": 0.0581, "outcome": "hit"}
+{"id": "test_alt_easy_1500330", "preset": "easy", "style": "alt", "target": "orange triangle", "pred": [0.940625, 0.7891666666666667], "output": "", "latency_s": 0.0236, "outcome": "hit"}
+{"id": "test_alt_medium_1500331", "preset": "medium", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500332", "preset": "hard", "style": "alt", "target": "brown diamond", "pred": [0.52125, 0.5333333333333333], "output": "", "latency_s": 0.0359, "outcome": "hit"}
+{"id": "test_alt_easy_1500333", "preset": "easy", "style": "alt", "target": "red circle", "pred": [0.44875, 0.5783333333333334], "output": "", "latency_s": 0.0182, "outcome": "hit"}
+{"id": "test_alt_medium_1500334", "preset": "medium", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500335", "preset": "hard", "style": "alt", "target": "blue hexagon", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500336", "preset": "easy", "style": "alt", "target": "brown star", "pred": [0.904375, 0.6458333333333334], "output": "", "latency_s": 0.0245, "outcome": "hit"}
+{"id": "test_alt_medium_1500337", "preset": "medium", "style": "alt", "target": "orange diamond", "pred": [0.451875, 0.9491666666666667], "output": "", "latency_s": 0.0378, "outcome": "hit"}
+{"id": "test_alt_hard_1500338", "preset": "hard", "style": "alt", "target": "red triangle", "pred": [0.31, 0.36666666666666664], "output": "", "latency_s": 0.0352, "outcome": "hit"}
+{"id": "test_alt_easy_1500339", "preset": "easy", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500340", "preset": "medium", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500341", "preset": "hard", "style": "alt", "target": "brown square", "pred": [0.571875, 0.6425], "output": "", "latency_s": 0.0361, "outcome": "hit"}
+{"id": "test_alt_easy_1500342", "preset": "easy", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500343", "preset": "medium", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0106, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500344", "preset": "hard", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500345", "preset": "easy", "style": "alt", "target": "orange star", "pred": [0.201875, 0.44583333333333336], "output": "", "latency_s": 0.0166, "outcome": "hit"}
+{"id": "test_alt_medium_1500346", "preset": "medium", "style": "alt", "target": "orange heart", "pred": [0.055625, 0.3325], "output": "", "latency_s": 0.0472, "outcome": "hit"}
+{"id": "test_alt_hard_1500347", "preset": "hard", "style": "alt", "target": "orange arrow", "pred": [0.86375, 0.16583333333333333], "output": "", "latency_s": 0.04, "outcome": "hit"}
+{"id": "test_alt_easy_1500348", "preset": "easy", "style": "alt", "target": "pink moon", "pred": [0.705, 0.4116666666666667], "output": "", "latency_s": 0.023, "outcome": "hit"}
+{"id": "test_alt_medium_1500349", "preset": "medium", "style": "alt", "target": "red diamond", "pred": [0.2375, 0.63], "output": "", "latency_s": 0.0262, "outcome": "hit"}
+{"id": "test_alt_hard_1500350", "preset": "hard", "style": "alt", "target": "purple circle", "pred": [0.9125, 0.25333333333333335], "output": "", "latency_s": 0.0443, "outcome": "hit"}
+{"id": "test_alt_easy_1500351", "preset": "easy", "style": "alt", "target": "blue hexagon", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500352", "preset": "medium", "style": "alt", "target": "red diamond", "pred": [0.26, 0.2375], "output": "", "latency_s": 0.0375, "outcome": "hit"}
+{"id": "test_alt_hard_1500353", "preset": "hard", "style": "alt", "target": "brown moon", "pred": [0.220625, 0.5525], "output": "", "latency_s": 0.0353, "outcome": "hit"}
+{"id": "test_alt_easy_1500354", "preset": "easy", "style": "alt", "target": "red square", "pred": [0.92625, 0.34], "output": "", "latency_s": 0.0236, "outcome": "hit"}
+{"id": "test_alt_medium_1500355", "preset": "medium", "style": "alt", "target": "orange cross", "pred": [0.038125, 0.1725], "output": "", "latency_s": 0.0393, "outcome": "hit"}
+{"id": "test_alt_hard_1500356", "preset": "hard", "style": "alt", "target": "pink cross", "pred": [0.57125, 0.8691666666666666], "output": "", "latency_s": 0.0387, "outcome": "hit"}
+{"id": "test_alt_easy_1500357", "preset": "easy", "style": "alt", "target": "red square", "pred": [0.08125, 0.715], "output": "", "latency_s": 0.0219, "outcome": "hit"}
+{"id": "test_alt_medium_1500358", "preset": "medium", "style": "alt", "target": "pink heart", "pred": [0.326875, 0.825], "output": "", "latency_s": 0.0264, "outcome": "hit"}
+{"id": "test_alt_hard_1500359", "preset": "hard", "style": "alt", "target": "orange circle", "pred": [0.169375, 0.2791666666666667], "output": "", "latency_s": 0.0342, "outcome": "hit"}
+{"id": "test_alt_easy_1500360", "preset": "easy", "style": "alt", "target": "pink triangle", "pred": [0.4375, 0.31166666666666665], "output": "", "latency_s": 0.0218, "outcome": "hit"}
+{"id": "test_alt_medium_1500361", "preset": "medium", "style": "alt", "target": "brown square", "pred": [0.791875, 0.2633333333333333], "output": "", "latency_s": 0.0471, "outcome": "hit"}
+{"id": "test_alt_hard_1500362", "preset": "hard", "style": "alt", "target": "brown moon", "pred": [0.12125, 0.5825], "output": "", "latency_s": 0.031, "outcome": "hit"}
+{"id": "test_alt_easy_1500363", "preset": "easy", "style": "alt", "target": "pink diamond", "pred": [0.053125, 0.4275], "output": "", "latency_s": 0.0174, "outcome": "hit"}
+{"id": "test_alt_medium_1500364", "preset": "medium", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500365", "preset": "hard", "style": "alt", "target": "purple arrow", "pred": [0.514375, 0.6266666666666667], "output": "", "latency_s": 0.0487, "outcome": "hit"}
+{"id": "test_alt_easy_1500366", "preset": "easy", "style": "alt", "target": "green hexagon", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500367", "preset": "medium", "style": "alt", "target": "brown cross", "pred": [0.43, 0.29333333333333333], "output": "", "latency_s": 0.0228, "outcome": "hit"}
+{"id": "test_alt_hard_1500368", "preset": "hard", "style": "alt", "target": "green circle", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500369", "preset": "easy", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500370", "preset": "medium", "style": "alt", "target": "red star", "pred": [0.045, 0.5766666666666667], "output": "", "latency_s": 0.0452, "outcome": "hit"}
+{"id": "test_alt_hard_1500371", "preset": "hard", "style": "alt", "target": "pink triangle", "pred": [0.54, 0.21833333333333332], "output": "", "latency_s": 0.0245, "outcome": "hit"}
+{"id": "test_alt_easy_1500372", "preset": "easy", "style": "alt", "target": "brown hexagon", "pred": [0.55, 0.33], "output": "", "latency_s": 0.0175, "outcome": "hit"}
+{"id": "test_alt_medium_1500373", "preset": "medium", "style": "alt", "target": "blue circle", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500374", "preset": "hard", "style": "alt", "target": "blue moon", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500375", "preset": "easy", "style": "alt", "target": "orange diamond", "pred": [0.59875, 0.6533333333333333], "output": "", "latency_s": 0.0292, "outcome": "hit"}
+{"id": "test_alt_medium_1500376", "preset": "medium", "style": "alt", "target": "brown cross", "pred": [0.58625, 0.5716666666666667], "output": "", "latency_s": 0.0385, "outcome": "hit"}
+{"id": "test_alt_hard_1500377", "preset": "hard", "style": "alt", "target": "red hexagon", "pred": [0.356875, 0.1525], "output": "", "latency_s": 0.043, "outcome": "hit"}
+{"id": "test_alt_easy_1500378", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.108125, 0.325], "output": "", "latency_s": 0.0296, "outcome": "hit"}
+{"id": "test_alt_medium_1500379", "preset": "medium", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0106, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500380", "preset": "hard", "style": "alt", "target": "orange triangle", "pred": [0.146875, 0.24416666666666667], "output": "", "latency_s": 0.0303, "outcome": "hit"}
+{"id": "test_alt_easy_1500381", "preset": "easy", "style": "alt", "target": "orange diamond", "pred": [0.795, 0.36666666666666664], "output": "", "latency_s": 0.0297, "outcome": "hit"}
+{"id": "test_alt_medium_1500382", "preset": "medium", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500383", "preset": "hard", "style": "alt", "target": "orange triangle", "pred": [0.399375, 0.7275], "output": "", "latency_s": 0.0444, "outcome": "hit"}
+{"id": "test_alt_easy_1500384", "preset": "easy", "style": "alt", "target": "brown hexagon", "pred": [0.431875, 0.5691666666666667], "output": "", "latency_s": 0.0238, "outcome": "hit"}
+{"id": "test_alt_medium_1500385", "preset": "medium", "style": "alt", "target": "yellow diamond", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500386", "preset": "hard", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500387", "preset": "easy", "style": "alt", "target": "brown hexagon", "pred": [0.351875, 0.5675], "output": "", "latency_s": 0.0234, "outcome": "hit"}
+{"id": "test_alt_medium_1500388", "preset": "medium", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0106, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500389", "preset": "hard", "style": "alt", "target": "brown square", "pred": [0.203125, 0.19583333333333333], "output": "", "latency_s": 0.0542, "outcome": "hit"}
+{"id": "test_alt_easy_1500390", "preset": "easy", "style": "alt", "target": "red arrow", "pred": [0.629375, 0.23833333333333334], "output": "", "latency_s": 0.0228, "outcome": "hit"}
+{"id": "test_alt_medium_1500391", "preset": "medium", "style": "alt", "target": "red hexagon", "pred": [0.919375, 0.4325], "output": "", "latency_s": 0.0259, "outcome": "hit"}
+{"id": "test_alt_hard_1500392", "preset": "hard", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500393", "preset": "easy", "style": "alt", "target": "yellow triangle", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500394", "preset": "medium", "style": "alt", "target": "brown cross", "pred": [0.449375, 0.35083333333333333], "output": "", "latency_s": 0.033, "outcome": "hit"}
+{"id": "test_alt_hard_1500395", "preset": "hard", "style": "alt", "target": "blue heart", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500396", "preset": "easy", "style": "alt", "target": "orange arrow", "pred": [0.198125, 0.4675], "output": "", "latency_s": 0.028, "outcome": "hit"}
+{"id": "test_alt_medium_1500397", "preset": "medium", "style": "alt", "target": "pink moon", "pred": [0.360625, 0.15833333333333333], "output": "", "latency_s": 0.0339, "outcome": "hit"}
+{"id": "test_alt_hard_1500398", "preset": "hard", "style": "alt", "target": "blue arrow", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500399", "preset": "easy", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500400", "preset": "medium", "style": "alt", "target": "yellow circle", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500401", "preset": "hard", "style": "alt", "target": "green circle", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500402", "preset": "easy", "style": "alt", "target": "purple hexagon", "pred": [0.5725, 0.7425], "output": "", "latency_s": 0.0301, "outcome": "hit"}
+{"id": "test_alt_medium_1500403", "preset": "medium", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500404", "preset": "hard", "style": "alt", "target": "purple hexagon", "pred": [0.57875, 0.8366666666666667], "output": "", "latency_s": 0.0554, "outcome": "hit"}
+{"id": "test_alt_easy_1500405", "preset": "easy", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500406", "preset": "medium", "style": "alt", "target": "pink arrow", "pred": [0.705625, 0.445], "output": "", "latency_s": 0.026, "outcome": "hit"}
+{"id": "test_alt_hard_1500407", "preset": "hard", "style": "alt", "target": "brown triangle", "pred": [0.3175, 0.31666666666666665], "output": "", "latency_s": 0.0453, "outcome": "hit"}
+{"id": "test_alt_easy_1500408", "preset": "easy", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0106, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500409", "preset": "medium", "style": "alt", "target": "orange diamond", "pred": [0.07, 0.145], "output": "", "latency_s": 0.0373, "outcome": "hit"}
+{"id": "test_alt_hard_1500410", "preset": "hard", "style": "alt", "target": "purple hexagon", "pred": [0.135625, 0.6608333333333334], "output": "", "latency_s": 0.0562, "outcome": "hit"}
+{"id": "test_alt_easy_1500411", "preset": "easy", "style": "alt", "target": "blue moon", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500412", "preset": "medium", "style": "alt", "target": "brown star", "pred": [0.5925, 0.5608333333333333], "output": "", "latency_s": 0.0289, "outcome": "hit"}
+{"id": "test_alt_hard_1500413", "preset": "hard", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500414", "preset": "easy", "style": "alt", "target": "brown heart", "pred": [0.365, 0.425], "output": "", "latency_s": 0.0238, "outcome": "hit"}
+{"id": "test_alt_medium_1500415", "preset": "medium", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500416", "preset": "hard", "style": "alt", "target": "orange triangle", "pred": [0.880625, 0.5741666666666667], "output": "", "latency_s": 0.039, "outcome": "hit"}
+{"id": "test_alt_easy_1500417", "preset": "easy", "style": "alt", "target": "purple star", "pred": [0.374375, 0.5733333333333334], "output": "", "latency_s": 0.0229, "outcome": "hit"}
+{"id": "test_alt_medium_1500418", "preset": "medium", "style": "alt", "target": "red hexagon", "pred": [0.4675, 0.38333333333333336], "output": "", "latency_s": 0.0446, "outcome": "hit"}
+{"id": "test_alt_hard_1500419", "preset": "hard", "style": "alt", "target": "brown heart", "pred": [0.4, 0.9466666666666667], "output": "", "latency_s": 0.0303, "outcome": "hit"}
+{"id": "test_alt_easy_1500420", "preset": "easy", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500421", "preset": "medium", "style": "alt", "target": "brown hexagon", "pred": [0.95625, 0.39166666666666666], "output": "", "latency_s": 0.0337, "outcome": "hit"}
+{"id": "test_alt_hard_1500422", "preset": "hard", "style": "alt", "target": "orange arrow", "pred": [0.176875, 0.66], "output": "", "latency_s": 0.0402, "outcome": "hit"}
+{"id": "test_alt_easy_1500423", "preset": "easy", "style": "alt", "target": "pink cross", "pred": [0.775, 0.7666666666666667], "output": "", "latency_s": 0.0237, "outcome": "hit"}
+{"id": "test_alt_medium_1500424", "preset": "medium", "style": "alt", "target": "red star", "pred": [0.806875, 0.435], "output": "", "latency_s": 0.0478, "outcome": "hit"}
+{"id": "test_alt_hard_1500425", "preset": "hard", "style": "alt", "target": "purple circle", "pred": [0.13125, 0.315], "output": "", "latency_s": 0.0498, "outcome": "hit"}
+{"id": "test_alt_easy_1500426", "preset": "easy", "style": "alt", "target": "orange heart", "pred": [0.279375, 0.5508333333333333], "output": "", "latency_s": 0.0172, "outcome": "hit"}
+{"id": "test_alt_medium_1500427", "preset": "medium", "style": "alt", "target": "yellow cross", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500428", "preset": "hard", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0112, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500429", "preset": "easy", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500430", "preset": "medium", "style": "alt", "target": "orange hexagon", "pred": [0.8475, 0.31833333333333336], "output": "", "latency_s": 0.0278, "outcome": "hit"}
+{"id": "test_alt_hard_1500431", "preset": "hard", "style": "alt", "target": "orange cross", "pred": [0.05875, 0.8708333333333333], "output": "", "latency_s": 0.0422, "outcome": "hit"}
+{"id": "test_alt_easy_1500432", "preset": "easy", "style": "alt", "target": "pink arrow", "pred": [0.665, 0.635], "output": "", "latency_s": 0.0174, "outcome": "hit"}
+{"id": "test_alt_medium_1500433", "preset": "medium", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500434", "preset": "hard", "style": "alt", "target": "red star", "pred": [0.54875, 0.8216666666666667], "output": "", "latency_s": 0.0329, "outcome": "hit"}
+{"id": "test_alt_easy_1500435", "preset": "easy", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0111, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500436", "preset": "medium", "style": "alt", "target": "pink star", "pred": [0.61875, 0.6808333333333333], "output": "", "latency_s": 0.0213, "outcome": "hit"}
+{"id": "test_alt_hard_1500437", "preset": "hard", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500438", "preset": "easy", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500439", "preset": "medium", "style": "alt", "target": "green hexagon", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500440", "preset": "hard", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500441", "preset": "easy", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500442", "preset": "medium", "style": "alt", "target": "brown square", "pred": [0.3275, 0.6033333333333334], "output": "", "latency_s": 0.0313, "outcome": "hit"}
+{"id": "test_alt_hard_1500443", "preset": "hard", "style": "alt", "target": "red hexagon", "pred": [0.44125, 0.9475], "output": "", "latency_s": 0.0476, "outcome": "hit"}
+{"id": "test_alt_easy_1500444", "preset": "easy", "style": "alt", "target": "green moon", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500445", "preset": "medium", "style": "alt", "target": "brown square", "pred": [0.84375, 0.165], "output": "", "latency_s": 0.0276, "outcome": "hit"}
+{"id": "test_alt_hard_1500446", "preset": "hard", "style": "alt", "target": "orange star", "pred": [0.460625, 0.5308333333333334], "output": "", "latency_s": 0.0469, "outcome": "hit"}
+{"id": "test_alt_easy_1500447", "preset": "easy", "style": "alt", "target": "pink heart", "pred": [0.281875, 0.2775], "output": "", "latency_s": 0.0222, "outcome": "hit"}
+{"id": "test_alt_medium_1500448", "preset": "medium", "style": "alt", "target": "red cross", "pred": [0.629375, 0.24416666666666667], "output": "", "latency_s": 0.0234, "outcome": "hit"}
+{"id": "test_alt_hard_1500449", "preset": "hard", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500450", "preset": "easy", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500451", "preset": "medium", "style": "alt", "target": "pink triangle", "pred": [0.758125, 0.7408333333333333], "output": "", "latency_s": 0.0359, "outcome": "hit"}
+{"id": "test_alt_hard_1500452", "preset": "hard", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500453", "preset": "easy", "style": "alt", "target": "red circle", "pred": [0.186875, 0.5375], "output": "", "latency_s": 0.0175, "outcome": "hit"}
+{"id": "test_alt_medium_1500454", "preset": "medium", "style": "alt", "target": "purple diamond", "pred": [0.236875, 0.25416666666666665], "output": "", "latency_s": 0.0381, "outcome": "hit"}
+{"id": "test_alt_hard_1500455", "preset": "hard", "style": "alt", "target": "red moon", "pred": [0.376875, 0.22833333333333333], "output": "", "latency_s": 0.0384, "outcome": "hit"}
+{"id": "test_alt_easy_1500456", "preset": "easy", "style": "alt", "target": "green hexagon", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500457", "preset": "medium", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500458", "preset": "hard", "style": "alt", "target": "red moon", "pred": [0.80375, 0.145], "output": "", "latency_s": 0.057, "outcome": "hit"}
+{"id": "test_alt_easy_1500459", "preset": "easy", "style": "alt", "target": "red star", "pred": [0.223125, 0.18916666666666668], "output": "", "latency_s": 0.0287, "outcome": "hit"}
+{"id": "test_alt_medium_1500460", "preset": "medium", "style": "alt", "target": "purple hexagon", "pred": [0.256875, 0.5158333333333334], "output": "", "latency_s": 0.0429, "outcome": "hit"}
+{"id": "test_alt_hard_1500461", "preset": "hard", "style": "alt", "target": "purple circle", "pred": [0.580625, 0.91], "output": "", "latency_s": 0.0344, "outcome": "hit"}
+{"id": "test_alt_easy_1500462", "preset": "easy", "style": "alt", "target": "red star", "pred": [0.096875, 0.31666666666666665], "output": "", "latency_s": 0.0288, "outcome": "hit"}
+{"id": "test_alt_medium_1500463", "preset": "medium", "style": "alt", "target": "blue square", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500464", "preset": "hard", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500465", "preset": "easy", "style": "alt", "target": "pink cross", "pred": [0.855, 0.22833333333333333], "output": "", "latency_s": 0.0171, "outcome": "hit"}
+{"id": "test_alt_medium_1500466", "preset": "medium", "style": "alt", "target": "red hexagon", "pred": [0.516875, 0.47583333333333333], "output": "", "latency_s": 0.0277, "outcome": "hit"}
+{"id": "test_alt_hard_1500467", "preset": "hard", "style": "alt", "target": "red triangle", "pred": [0.03875, 0.8908333333333334], "output": "", "latency_s": 0.0386, "outcome": "hit"}
+{"id": "test_alt_easy_1500468", "preset": "easy", "style": "alt", "target": "pink circle", "pred": [0.6325, 0.15166666666666667], "output": "", "latency_s": 0.0233, "outcome": "hit"}
+{"id": "test_alt_medium_1500469", "preset": "medium", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500470", "preset": "hard", "style": "alt", "target": "blue hexagon", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500471", "preset": "easy", "style": "alt", "target": "orange heart", "pred": [0.32375, 0.18083333333333335], "output": "", "latency_s": 0.023, "outcome": "hit"}
+{"id": "test_alt_medium_1500472", "preset": "medium", "style": "alt", "target": "pink moon", "pred": [0.756875, 0.3491666666666667], "output": "", "latency_s": 0.0383, "outcome": "hit"}
+{"id": "test_alt_hard_1500473", "preset": "hard", "style": "alt", "target": "pink star", "pred": [0.345, 0.6783333333333333], "output": "", "latency_s": 0.0525, "outcome": "hit"}
+{"id": "test_alt_easy_1500474", "preset": "easy", "style": "alt", "target": "orange hexagon", "pred": [0.046875, 0.9358333333333333], "output": "", "latency_s": 0.0164, "outcome": "hit"}
+{"id": "test_alt_medium_1500475", "preset": "medium", "style": "alt", "target": "red star", "pred": [0.164375, 0.7733333333333333], "output": "", "latency_s": 0.0256, "outcome": "hit"}
+{"id": "test_alt_hard_1500476", "preset": "hard", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500477", "preset": "easy", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500478", "preset": "medium", "style": "alt", "target": "brown hexagon", "pred": [0.666875, 0.43916666666666665], "output": "", "latency_s": 0.0324, "outcome": "hit"}
+{"id": "test_alt_hard_1500479", "preset": "hard", "style": "alt", "target": "green cross", "pred": null, "output": "", "latency_s": 0.0109, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500480", "preset": "easy", "style": "alt", "target": "green triangle", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500481", "preset": "medium", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500482", "preset": "hard", "style": "alt", "target": "green arrow", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500483", "preset": "easy", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.011, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500484", "preset": "medium", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.0106, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500485", "preset": "hard", "style": "alt", "target": "green heart", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500486", "preset": "easy", "style": "alt", "target": "yellow hexagon", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500487", "preset": "medium", "style": "alt", "target": "green hexagon", "pred": null, "output": "", "latency_s": 0.0116, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500488", "preset": "hard", "style": "alt", "target": "pink square", "pred": [0.16125, 0.5466666666666666], "output": "", "latency_s": 0.0432, "outcome": "hit"}
+{"id": "test_alt_easy_1500489", "preset": "easy", "style": "alt", "target": "blue moon", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500490", "preset": "medium", "style": "alt", "target": "orange arrow", "pred": [0.173125, 0.7425], "output": "", "latency_s": 0.053, "outcome": "hit"}
+{"id": "test_alt_hard_1500491", "preset": "hard", "style": "alt", "target": "purple arrow", "pred": [0.63875, 0.8475], "output": "", "latency_s": 0.0678, "outcome": "hit"}
+{"id": "test_alt_easy_1500492", "preset": "easy", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.0134, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500493", "preset": "medium", "style": "alt", "target": "orange star", "pred": [0.310625, 0.6808333333333333], "output": "", "latency_s": 0.0393, "outcome": "hit"}
+{"id": "test_alt_hard_1500494", "preset": "hard", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0128, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500495", "preset": "easy", "style": "alt", "target": "purple circle", "pred": [0.32625, 0.7383333333333333], "output": "", "latency_s": 0.0175, "outcome": "hit"}
+{"id": "test_alt_medium_1500496", "preset": "medium", "style": "alt", "target": "blue triangle", "pred": null, "output": "", "latency_s": 0.0115, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500497", "preset": "hard", "style": "alt", "target": "pink diamond", "pred": [0.261875, 0.68], "output": "", "latency_s": 0.084, "outcome": "hit"}
+{"id": "test_alt_easy_1500498", "preset": "easy", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0128, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500499", "preset": "medium", "style": "alt", "target": "pink star", "pred": [0.343125, 0.6941666666666667], "output": "", "latency_s": 0.037, "outcome": "hit"}
+{"id": "test_alt_hard_1500500", "preset": "hard", "style": "alt", "target": "blue arrow", "pred": null, "output": "", "latency_s": 0.0184, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500501", "preset": "easy", "style": "alt", "target": "pink star", "pred": [0.426875, 0.7908333333333334], "output": "", "latency_s": 0.1049, "outcome": "hit"}
+{"id": "test_alt_medium_1500502", "preset": "medium", "style": "alt", "target": "red heart", "pred": [0.38875, 0.44333333333333336], "output": "", "latency_s": 0.1117, "outcome": "hit"}
+{"id": "test_alt_hard_1500503", "preset": "hard", "style": "alt", "target": "pink star", "pred": [0.280625, 0.5575], "output": "", "latency_s": 0.2109, "outcome": "hit"}
+{"id": "test_alt_easy_1500504", "preset": "easy", "style": "alt", "target": "yellow circle", "pred": null, "output": "", "latency_s": 0.0318, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500505", "preset": "medium", "style": "alt", "target": "red moon", "pred": [0.78125, 0.17166666666666666], "output": "", "latency_s": 0.1081, "outcome": "hit"}
+{"id": "test_alt_hard_1500506", "preset": "hard", "style": "alt", "target": "red moon", "pred": [0.7575, 0.5625], "output": "", "latency_s": 0.1, "outcome": "hit"}
+{"id": "test_alt_easy_1500507", "preset": "easy", "style": "alt", "target": "orange diamond", "pred": [0.805, 0.57], "output": "", "latency_s": 0.0364, "outcome": "hit"}
+{"id": "test_alt_medium_1500508", "preset": "medium", "style": "alt", "target": "brown diamond", "pred": [0.235, 0.16583333333333333], "output": "", "latency_s": 0.1068, "outcome": "hit"}
+{"id": "test_alt_hard_1500509", "preset": "hard", "style": "alt", "target": "pink moon", "pred": [0.925, 0.19166666666666668], "output": "", "latency_s": 0.1405, "outcome": "hit"}
+{"id": "test_alt_easy_1500510", "preset": "easy", "style": "alt", "target": "red cross", "pred": [0.774375, 0.8641666666666666], "output": "", "latency_s": 0.0802, "outcome": "hit"}
+{"id": "test_alt_medium_1500511", "preset": "medium", "style": "alt", "target": "orange heart", "pred": [0.67125, 0.7241666666666666], "output": "", "latency_s": 0.0585, "outcome": "hit"}
+{"id": "test_alt_hard_1500512", "preset": "hard", "style": "alt", "target": "red square", "pred": [0.794375, 0.6991666666666667], "output": "", "latency_s": 0.0998, "outcome": "hit"}
+{"id": "test_alt_easy_1500513", "preset": "easy", "style": "alt", "target": "blue diamond", "pred": null, "output": "", "latency_s": 0.0161, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500514", "preset": "medium", "style": "alt", "target": "pink star", "pred": [0.348125, 0.5158333333333334], "output": "", "latency_s": 0.0788, "outcome": "hit"}
+{"id": "test_alt_hard_1500515", "preset": "hard", "style": "alt", "target": "purple circle", "pred": [0.321875, 0.7825], "output": "", "latency_s": 0.0899, "outcome": "hit"}
+{"id": "test_alt_easy_1500516", "preset": "easy", "style": "alt", "target": "brown heart", "pred": [0.3225, 0.56], "output": "", "latency_s": 0.0505, "outcome": "hit"}
+{"id": "test_alt_medium_1500517", "preset": "medium", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0187, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500518", "preset": "hard", "style": "alt", "target": "orange cross", "pred": [0.2475, 0.7316666666666667], "output": "", "latency_s": 0.0779, "outcome": "hit"}
+{"id": "test_alt_easy_1500519", "preset": "easy", "style": "alt", "target": "orange circle", "pred": [0.5675, 0.49416666666666664], "output": "", "latency_s": 0.0711, "outcome": "hit"}
+{"id": "test_alt_medium_1500520", "preset": "medium", "style": "alt", "target": "blue cross", "pred": null, "output": "", "latency_s": 0.0183, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500521", "preset": "hard", "style": "alt", "target": "orange triangle", "pred": [0.419375, 0.8108333333333333], "output": "", "latency_s": 0.1302, "outcome": "hit"}
+{"id": "test_alt_easy_1500522", "preset": "easy", "style": "alt", "target": "purple arrow", "pred": [0.179375, 0.31083333333333335], "output": "", "latency_s": 0.0332, "outcome": "hit"}
+{"id": "test_alt_medium_1500523", "preset": "medium", "style": "alt", "target": "brown moon", "pred": [0.510625, 0.3408333333333333], "output": "", "latency_s": 0.0614, "outcome": "hit"}
+{"id": "test_alt_hard_1500524", "preset": "hard", "style": "alt", "target": "green moon", "pred": null, "output": "", "latency_s": 0.0114, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500525", "preset": "easy", "style": "alt", "target": "red triangle", "pred": [0.25375, 0.255], "output": "", "latency_s": 0.0503, "outcome": "hit"}
+{"id": "test_alt_medium_1500526", "preset": "medium", "style": "alt", "target": "blue arrow", "pred": null, "output": "", "latency_s": 0.0197, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500527", "preset": "hard", "style": "alt", "target": "purple circle", "pred": [0.5675, 0.9583333333333334], "output": "", "latency_s": 0.0954, "outcome": "hit"}
+{"id": "test_alt_easy_1500528", "preset": "easy", "style": "alt", "target": "purple triangle", "pred": [0.70875, 0.53], "output": "", "latency_s": 0.0277, "outcome": "hit"}
+{"id": "test_alt_medium_1500529", "preset": "medium", "style": "alt", "target": "brown arrow", "pred": [0.370625, 0.39166666666666666], "output": "", "latency_s": 0.0707, "outcome": "hit"}
+{"id": "test_alt_hard_1500530", "preset": "hard", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.0179, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500531", "preset": "easy", "style": "alt", "target": "brown hexagon", "pred": [0.4725, 0.8025], "output": "", "latency_s": 0.0654, "outcome": "hit"}
+{"id": "test_alt_medium_1500532", "preset": "medium", "style": "alt", "target": "red arrow", "pred": [0.084375, 0.7325], "output": "", "latency_s": 0.0459, "outcome": "hit"}
+{"id": "test_alt_hard_1500533", "preset": "hard", "style": "alt", "target": "red heart", "pred": [0.715, 0.7458333333333333], "output": "", "latency_s": 0.1516, "outcome": "hit"}
+{"id": "test_alt_easy_1500534", "preset": "easy", "style": "alt", "target": "purple circle", "pred": [0.568125, 0.7941666666666667], "output": "", "latency_s": 0.0643, "outcome": "hit"}
+{"id": "test_alt_medium_1500535", "preset": "medium", "style": "alt", "target": "brown triangle", "pred": [0.618125, 0.8], "output": "", "latency_s": 0.0902, "outcome": "hit"}
+{"id": "test_alt_hard_1500536", "preset": "hard", "style": "alt", "target": "green square", "pred": null, "output": "", "latency_s": 0.0154, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500537", "preset": "easy", "style": "alt", "target": "green circle", "pred": null, "output": "", "latency_s": 0.0118, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500538", "preset": "medium", "style": "alt", "target": "purple cross", "pred": [0.151875, 0.31666666666666665], "output": "", "latency_s": 0.0897, "outcome": "hit"}
+{"id": "test_alt_hard_1500539", "preset": "hard", "style": "alt", "target": "green heart", "pred": null, "output": "", "latency_s": 0.0181, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500540", "preset": "easy", "style": "alt", "target": "purple square", "pred": [0.360625, 0.3375], "output": "", "latency_s": 0.0499, "outcome": "hit"}
+{"id": "test_alt_medium_1500541", "preset": "medium", "style": "alt", "target": "green hexagon", "pred": null, "output": "", "latency_s": 0.0131, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500542", "preset": "hard", "style": "alt", "target": "blue hexagon", "pred": null, "output": "", "latency_s": 0.0187, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500543", "preset": "easy", "style": "alt", "target": "purple diamond", "pred": [0.91, 0.8025], "output": "", "latency_s": 0.0458, "outcome": "hit"}
+{"id": "test_alt_medium_1500544", "preset": "medium", "style": "alt", "target": "purple triangle", "pred": [0.46625, 0.21166666666666667], "output": "", "latency_s": 0.1231, "outcome": "hit"}
+{"id": "test_alt_hard_1500545", "preset": "hard", "style": "alt", "target": "orange cross", "pred": [0.155, 0.3433333333333333], "output": "", "latency_s": 0.1072, "outcome": "hit"}
+{"id": "test_alt_easy_1500546", "preset": "easy", "style": "alt", "target": "green diamond", "pred": null, "output": "", "latency_s": 0.0185, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500547", "preset": "medium", "style": "alt", "target": "red moon", "pred": [0.320625, 0.35083333333333333], "output": "", "latency_s": 0.0646, "outcome": "hit"}
+{"id": "test_alt_hard_1500548", "preset": "hard", "style": "alt", "target": "purple diamond", "pred": [0.045, 0.7683333333333333], "output": "", "latency_s": 0.1608, "outcome": "hit"}
+{"id": "test_alt_easy_1500549", "preset": "easy", "style": "alt", "target": "red triangle", "pred": [0.7275, 0.3466666666666667], "output": "", "latency_s": 0.0633, "outcome": "hit"}
+{"id": "test_alt_medium_1500550", "preset": "medium", "style": "alt", "target": "brown square", "pred": [0.884375, 0.7925], "output": "", "latency_s": 0.0442, "outcome": "hit"}
+{"id": "test_alt_hard_1500551", "preset": "hard", "style": "alt", "target": "green circle", "pred": null, "output": "", "latency_s": 0.0182, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500552", "preset": "easy", "style": "alt", "target": "pink heart", "pred": [0.336875, 0.6916666666666667], "output": "", "latency_s": 0.0431, "outcome": "hit"}
+{"id": "test_alt_medium_1500553", "preset": "medium", "style": "alt", "target": "blue heart", "pred": null, "output": "", "latency_s": 0.0155, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500554", "preset": "hard", "style": "alt", "target": "brown diamond", "pred": [0.755625, 0.7616666666666667], "output": "", "latency_s": 0.0843, "outcome": "hit"}
+{"id": "test_alt_easy_1500555", "preset": "easy", "style": "alt", "target": "red square", "pred": [0.73125, 0.27666666666666667], "output": "", "latency_s": 0.0333, "outcome": "hit"}
+{"id": "test_alt_medium_1500556", "preset": "medium", "style": "alt", "target": "pink moon", "pred": [0.40625, 0.7591666666666667], "output": "", "latency_s": 0.0637, "outcome": "hit"}
+{"id": "test_alt_hard_1500557", "preset": "hard", "style": "alt", "target": "red square", "pred": [0.36, 0.6433333333333333], "output": "", "latency_s": 0.0837, "outcome": "hit"}
+{"id": "test_alt_easy_1500558", "preset": "easy", "style": "alt", "target": "pink heart", "pred": [0.591875, 0.31083333333333335], "output": "", "latency_s": 0.0706, "outcome": "hit"}
+{"id": "test_alt_medium_1500559", "preset": "medium", "style": "alt", "target": "orange arrow", "pred": [0.87125, 0.6033333333333334], "output": "", "latency_s": 0.1086, "outcome": "hit"}
+{"id": "test_alt_hard_1500560", "preset": "hard", "style": "alt", "target": "orange moon", "pred": [0.089375, 0.2816666666666667], "output": "", "latency_s": 0.0904, "outcome": "hit"}
+{"id": "test_alt_easy_1500561", "preset": "easy", "style": "alt", "target": "brown moon", "pred": [0.129375, 0.6766666666666666], "output": "", "latency_s": 0.0486, "outcome": "hit"}
+{"id": "test_alt_medium_1500562", "preset": "medium", "style": "alt", "target": "orange hexagon", "pred": [0.66625, 0.1425], "output": "", "latency_s": 0.0608, "outcome": "hit"}
+{"id": "test_alt_hard_1500563", "preset": "hard", "style": "alt", "target": "brown moon", "pred": [0.4825, 0.49916666666666665], "output": "", "latency_s": 0.1522, "outcome": "hit"}
+{"id": "test_alt_easy_1500564", "preset": "easy", "style": "alt", "target": "brown square", "pred": [0.779375, 0.5341666666666667], "output": "", "latency_s": 0.0452, "outcome": "hit"}
+{"id": "test_alt_medium_1500565", "preset": "medium", "style": "alt", "target": "yellow triangle", "pred": null, "output": "", "latency_s": 0.0127, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500566", "preset": "hard", "style": "alt", "target": "red hexagon", "pred": [0.180625, 0.1225], "output": "", "latency_s": 0.0963, "outcome": "hit"}
+{"id": "test_alt_easy_1500567", "preset": "easy", "style": "alt", "target": "purple moon", "pred": [0.13625, 0.37333333333333335], "output": "", "latency_s": 0.0447, "outcome": "hit"}
+{"id": "test_alt_medium_1500568", "preset": "medium", "style": "alt", "target": "brown circle", "pred": [0.81, 0.18833333333333332], "output": "", "latency_s": 0.1102, "outcome": "hit"}
+{"id": "test_alt_hard_1500569", "preset": "hard", "style": "alt", "target": "purple arrow", "pred": [0.13875, 0.185], "output": "", "latency_s": 0.109, "outcome": "hit"}
+{"id": "test_alt_easy_1500570", "preset": "easy", "style": "alt", "target": "pink triangle", "pred": [0.658125, 0.6425], "output": "", "latency_s": 0.0226, "outcome": "hit"}
+{"id": "test_alt_medium_1500571", "preset": "medium", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0108, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500572", "preset": "hard", "style": "alt", "target": "red triangle", "pred": [0.081875, 0.5575], "output": "", "latency_s": 0.1006, "outcome": "hit"}
+{"id": "test_alt_easy_1500573", "preset": "easy", "style": "alt", "target": "blue arrow", "pred": null, "output": "", "latency_s": 0.0107, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500574", "preset": "medium", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0202, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500575", "preset": "hard", "style": "alt", "target": "yellow heart", "pred": null, "output": "", "latency_s": 0.0183, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500576", "preset": "easy", "style": "alt", "target": "purple arrow", "pred": [0.949375, 0.6225], "output": "", "latency_s": 0.0343, "outcome": "hit"}
+{"id": "test_alt_medium_1500577", "preset": "medium", "style": "alt", "target": "pink square", "pred": [0.4625, 0.83], "output": "", "latency_s": 0.0752, "outcome": "hit"}
+{"id": "test_alt_hard_1500578", "preset": "hard", "style": "alt", "target": "orange square", "pred": [0.75, 0.73], "output": "", "latency_s": 0.0585, "outcome": "hit"}
+{"id": "test_alt_easy_1500579", "preset": "easy", "style": "alt", "target": "brown diamond", "pred": [0.1175, 0.7008333333333333], "output": "", "latency_s": 0.0338, "outcome": "hit"}
+{"id": "test_alt_medium_1500580", "preset": "medium", "style": "alt", "target": "green star", "pred": null, "output": "", "latency_s": 0.0184, "outcome": "unparseable"}
+{"id": "test_alt_hard_1500581", "preset": "hard", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.0178, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500582", "preset": "easy", "style": "alt", "target": "yellow moon", "pred": null, "output": "", "latency_s": 0.0167, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500583", "preset": "medium", "style": "alt", "target": "pink heart", "pred": [0.25875, 0.4766666666666667], "output": "", "latency_s": 0.0614, "outcome": "hit"}
+{"id": "test_alt_hard_1500584", "preset": "hard", "style": "alt", "target": "purple heart", "pred": [0.47375, 0.265], "output": "", "latency_s": 0.0426, "outcome": "hit"}
+{"id": "test_alt_easy_1500585", "preset": "easy", "style": "alt", "target": "green heart", "pred": null, "output": "", "latency_s": 0.0192, "outcome": "unparseable"}
+{"id": "test_alt_medium_1500586", "preset": "medium", "style": "alt", "target": "purple arrow", "pred": [0.85125, 0.8758333333333334], "output": "", "latency_s": 0.0766, "outcome": "hit"}
+{"id": "test_alt_hard_1500587", "preset": "hard", "style": "alt", "target": "blue star", "pred": null, "output": "", "latency_s": 0.018, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500588", "preset": "easy", "style": "alt", "target": "red triangle", "pred": [0.7075, 0.14916666666666667], "output": "", "latency_s": 0.0305, "outcome": "hit"}
+{"id": "test_alt_medium_1500589", "preset": "medium", "style": "alt", "target": "red diamond", "pred": [0.09375, 0.7925], "output": "", "latency_s": 0.1187, "outcome": "hit"}
+{"id": "test_alt_hard_1500590", "preset": "hard", "style": "alt", "target": "yellow arrow", "pred": null, "output": "", "latency_s": 0.018, "outcome": "unparseable"}
+{"id": "test_alt_easy_1500591", "preset": "easy", "style": "alt", "target": "red triangle", "pred": [0.413125, 0.8275], "output": "", "latency_s": 0.066, "outcome": "hit"}
+{"id": "test_alt_medium_1500592", "preset": "medium", "style": "alt", "target": "purple arrow", "pred": [0.946875, 0.9258333333333333], "output": "", "latency_s": 0.0805, "outcome": "hit"}
+{"id": "test_alt_hard_1500593", "preset": "hard", "style": "alt", "target": "brown moon", "pred": [0.72375, 0.3541666666666667], "output": "", "latency_s": 0.1374, "outcome": "hit"}
+{"id": "test_alt_easy_1500594", "preset": "easy", "style": "alt", "target": "pink cross", "pred": [0.4025, 0.54], "output": "", "latency_s": 0.0319, "outcome": "hit"}
+{"id": "test_alt_medium_1500595", "preset": "medium", "style": "alt", "target": "pink star", "pred": [0.413125, 0.6816666666666666], "output": "", "latency_s": 0.0752, "outcome": "hit"}
+{"id": "test_alt_hard_1500596", "preset": "hard", "style": "alt", "target": "red star", "pred": [0.666875, 0.3016666666666667], "output": "", "latency_s": 0.126, "outcome": "hit"}
+{"id": "test_alt_easy_1500597", "preset": "easy", "style": "alt", "target": "pink diamond", "pred": [0.320625, 0.2791666666666667], "output": "", "latency_s": 0.0376, "outcome": "hit"}
+{"id": "test_alt_medium_1500598", "preset": "medium", "style": "alt", "target": "red square", "pred": [0.034375, 0.15583333333333332], "output": "", "latency_s": 0.0923, "outcome": "hit"}
+{"id": "test_alt_hard_1500599", "preset": "hard", "style": "alt", "target": "yellow circle", "pred": null, "output": "", "latency_s": 0.0191, "outcome": "unparseable"}

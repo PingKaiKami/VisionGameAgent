@@ -1,0 +1,20 @@
+{
+  "task": "step",
+  "n": 600,
+  "mean_latency_s": 0.8179063333333333,
+  "outcomes": {
+    "hit": 0.5383333333333333,
+    "same_shape": 0.06666666666666667,
+    "same_color": 0.13833333333333334,
+    "other_object": 0.03833333333333333,
+    "background": 0.21833333333333332,
+    "unparseable": 0.0
+  },
+  "hit_rate": 0.5383333333333333,
+  "hit_rate_easy": 0.835,
+  "hit_rate_medium": 0.545,
+  "hit_rate_hard": 0.235,
+  "agent": "showui",
+  "states": "test_alt_states.json",
+  "model_dir": "models\\ShowUI-2B"
+}

@@ -1,0 +1,21 @@
+=== eval zeroshot step  2026-12-15 18:19:04
+=== eval zeroshot step_alt  2026-12-15 19:58:35
+=== eval zeroshot play  2026-12-15 20:07:31
+=== train n=200  2026-12-15 20:26:18
+train n=200 failed (results/rq3f_n200_train.log)
+=== train n=200  2026-12-15 20:26:36
+=== merge /home/kami/showui-train/runs/rq3f_n200/2026-12-15_20-26-46/ -> checkpoints/rq3f_n200
+=== eval n200 step  2026-12-15 20:36:07
+=== eval n200 step_alt  2026-12-15 20:46:08
+=== eval n200 play  2026-12-15 20:56:20
+=== train n=1000  2026-12-15 21:20:54
+=== merge /home/kami/showui-train/runs/rq3f_n1000/2026-12-15_21-21-07/ -> checkpoints/rq3f_n1000
+=== eval n1000 step  2026-12-15 21:48:55
+=== eval n1000 step_alt  2026-12-15 21:57:50
+=== eval n1000 play  2026-12-15 22:06:18
+=== train n=5000  2026-12-15 22:28:03
+=== merge /home/kami/showui-train/runs/rq3f_n5000/2026-12-15_22-28-14/ -> checkpoints/rq3f_n5000
+=== eval n5000 step  2026-12-16 00:05:46
+=== eval n5000 step_alt  2026-12-16 00:14:29
+=== eval n5000 play  2026-12-16 00:23:15
+=== done 2026-12-16 00:45:25

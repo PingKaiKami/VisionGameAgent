@@ -1,0 +1,35 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+model: checkpoints\rq3f_n1000
+600 states, 600 to run
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  100/600 {"task": "step", "n": 100, "mean_latency_s": 0.81129, "outcomes": {"hit": 0.87, "same_shape": 0.02, "same_color": 0.07, "other_object": 0.0, "background": 0.04, "unparseable": 0.0}, "hit_rate": 0.87, "hit_rate_easy": 0.9705882352941176, "hit_rate_medium": 0.9696969696969697, "hit_rate_hard": 0.66666
+  200/600 {"task": "step", "n": 200, "mean_latency_s": 0.8269025, "outcomes": {"hit": 0.88, "same_shape": 0.03, "same_color": 0.05, "other_object": 0.0, "background": 0.04, "unparseable": 0.0}, "hit_rate": 0.88, "hit_rate_easy": 0.9850746268656716, "hit_rate_medium": 0.9850746268656716, "hit_rate_hard": 0.666
+  300/600 {"task": "step", "n": 300, "mean_latency_s": 0.8129776666666667, "outcomes": {"hit": 0.8933333333333333, "same_shape": 0.02666666666666667, "same_color": 0.05, "other_object": 0.0, "background": 0.03, "unparseable": 0.0}, "hit_rate": 0.8933333333333333, "hit_rate_easy": 0.99, "hit_rate_medium": 0.99
+  400/600 {"task": "step", "n": 400, "mean_latency_s": 0.754341, "outcomes": {"hit": 0.905, "same_shape": 0.0225, "same_color": 0.04, "other_object": 0.0025, "background": 0.03, "unparseable": 0.0}, "hit_rate": 0.905, "hit_rate_easy": 0.9925373134328358, "hit_rate_medium": 0.9774436090225563, "hit_rate_hard":
+  500/600 {"task": "step", "n": 500, "mean_latency_s": 0.767665, "outcomes": {"hit": 0.906, "same_shape": 0.026, "same_color": 0.042, "other_object": 0.002, "background": 0.024, "unparseable": 0.0}, "hit_rate": 0.906, "hit_rate_easy": 0.9940119760479041, "hit_rate_medium": 0.9820359281437125, "hit_rate_hard":
+  600/600 {"task": "step", "n": 600, "mean_latency_s": 0.7756781666666667, "outcomes": {"hit": 0.905, "same_shape": 0.02666666666666667, "same_color": 0.04, "other_object": 0.0016666666666666668, "background": 0.02666666666666667, "unparseable": 0.0}, "hit_rate": 0.905, "hit_rate_easy": 0.995, "hit_rate_mediu
+{
+  "task": "step",
+  "n": 600,
+  "mean_latency_s": 0.7756781666666667,
+  "outcomes": {
+    "hit": 0.905,
+    "same_shape": 0.02666666666666667,
+    "same_color": 0.04,
+    "other_object": 0.0016666666666666668,
+    "background": 0.02666666666666667,
+    "unparseable": 0.0
+  },
+  "hit_rate": 0.905,
+  "hit_rate_easy": 0.995,
+  "hit_rate_medium": 0.975,
+  "hit_rate_hard": 0.745,
+  "agent": "showui",
+  "states": "test_alt_states.json",
+  "model_dir": "checkpoints\\rq3f_n1000"
+}

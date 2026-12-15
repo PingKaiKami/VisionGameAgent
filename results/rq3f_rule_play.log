@@ -1,0 +1,57 @@
+300 games, 300 to run
+  25/300
+  50/300
+  75/300
+  100/300
+  125/300
+  150/300
+  175/300
+  200/300
+  225/300
+  250/300
+  275/300
+  300/300
+{
+  "task": "play",
+  "n": 300,
+  "default/easy": {
+    "games": 50,
+    "win_rate": 1,
+    "mean_found": 5,
+    "click_accuracy": 1.0
+  },
+  "default/medium": {
+    "games": 50,
+    "win_rate": 0.98,
+    "mean_found": 4.9,
+    "click_accuracy": 0.9879032258064516
+  },
+  "default/hard": {
+    "games": 50,
+    "win_rate": 1,
+    "mean_found": 5,
+    "click_accuracy": 1.0
+  },
+  "alt/easy": {
+    "games": 50,
+    "win_rate": 0.1,
+    "mean_found": 1.62,
+    "click_accuracy": 0.375
+  },
+  "alt/medium": {
+    "games": 50,
+    "win_rate": 0.08,
+    "mean_found": 1.46,
+    "click_accuracy": 0.3459715639810427
+  },
+  "alt/hard": {
+    "games": 50,
+    "win_rate": 0.06,
+    "mean_found": 0.98,
+    "click_accuracy": 0.2578947368421053
+  },
+  "mean_step_latency_s": 0.06366813186813187,
+  "agent": "rule",
+  "states": null,
+  "model_dir": null
+}

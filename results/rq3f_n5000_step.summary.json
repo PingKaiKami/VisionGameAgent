@@ -1,0 +1,20 @@
+{
+  "task": "step",
+  "n": 600,
+  "mean_latency_s": 0.7965413333333333,
+  "outcomes": {
+    "hit": 0.9633333333333334,
+    "same_shape": 0.015,
+    "same_color": 0.01,
+    "other_object": 0.0,
+    "background": 0.011666666666666667,
+    "unparseable": 0.0
+  },
+  "hit_rate": 0.9633333333333334,
+  "hit_rate_easy": 0.995,
+  "hit_rate_medium": 0.985,
+  "hit_rate_hard": 0.91,
+  "agent": "showui",
+  "states": "test_states.json",
+  "model_dir": "checkpoints\\rq3f_n5000"
+}

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# RQ3: LoRA fine-tune ShowUI-2B on Minesweeper (data/Minesweeper, scripts/gen_minesweeper_data.py). Inside WSL2:
+# RQ3: LoRA fine-tune ShowUI-2B on a game dataset in ShowUI format. Inside WSL2:
 #   bash scripts/train_rq3.sh <200|1000|5000> [extra train.py args]
+#   GAME=FindIt TAG_PREFIX=rq3f bash scripts/train_rq3.sh 1000      (default GAME=Minesweeper, TAG_PREFIX=rq3)
 #
 # init      showlab/ShowUI-2B (we adapt the released GUI model to the game; no token selection, as released)
 # LoRA      rank 8, alpha 16, language model only: the author's advice for single-GPU training on top of
@@ -15,12 +16,13 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PY="$HOME/showui-train/.venv/bin/python"
 export CUDA_HOME="${CUDA_HOME:-$HOME/showui-train/cuda-stub}"
 EPOCHS="${EPOCHS:-3}"; STEPS=$(( N / 2 ))
-RUN_DIR="${RUN_DIR:-$HOME/showui-train/runs}"; SEED="${SEED:-1}"; TAG="rq3_n${N}"
+RUN_DIR="${RUN_DIR:-$HOME/showui-train/runs}"; SEED="${SEED:-1}"
+GAME="${GAME:-Minesweeper}"; TAG="${TAG_PREFIX:-rq3}_n${N}"
 
 cd "$ROOT"
 PYTHONPATH="$ROOT/src" "$PY" -m showui_game.train_launcher \
   --init_weights "$ROOT/models/ShowUI-2B" --enable_efficient_sdp --keep_last_ckpt --seed "$SEED" \
-  --dataset_folder showui-desktop=Minesweeper \
+  --dataset_folder "showui-desktop=$GAME" \
   --step_log "$ROOT/results/${TAG}_steps.csv" -- \
   --model_id='showlab/ShowUI-2B' --version='showlab/ShowUI-2B' \
   --dataset_dir="$ROOT/data" --log_base_dir="$RUN_DIR" --exp_id="$TAG" \

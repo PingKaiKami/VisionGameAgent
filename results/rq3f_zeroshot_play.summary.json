@@ -1,0 +1,44 @@
+{
+  "task": "play",
+  "n": 300,
+  "default/easy": {
+    "games": 50,
+    "win_rate": 0.6,
+    "mean_found": 3.6,
+    "click_accuracy": 0.7468879668049793
+  },
+  "default/medium": {
+    "games": 50,
+    "win_rate": 0.04,
+    "mean_found": 0.98,
+    "click_accuracy": 0.2512820512820513
+  },
+  "default/hard": {
+    "games": 50,
+    "win_rate": 0,
+    "mean_found": 0.28,
+    "click_accuracy": 0.08536585365853659
+  },
+  "alt/easy": {
+    "games": 50,
+    "win_rate": 0.62,
+    "mean_found": 3.68,
+    "click_accuracy": 0.7634854771784232
+  },
+  "alt/medium": {
+    "games": 50,
+    "win_rate": 0.12,
+    "mean_found": 1.4,
+    "click_accuracy": 0.33980582524271846
+  },
+  "alt/hard": {
+    "games": 50,
+    "win_rate": 0,
+    "mean_found": 0.26,
+    "click_accuracy": 0.07975460122699386
+  },
+  "mean_step_latency_s": 0.8247603305785124,
+  "agent": "showui",
+  "states": null,
+  "model_dir": "models\\ShowUI-2B"
+}

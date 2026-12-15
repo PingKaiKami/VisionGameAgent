@@ -1,0 +1,65 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+model: checkpoints\rq3f_n200
+300 games, 300 to run
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  25/300
+  50/300
+  75/300
+  100/300
+  125/300
+  150/300
+  175/300
+  200/300
+  225/300
+  250/300
+  275/300
+  300/300
+{
+  "task": "play",
+  "n": 300,
+  "default/easy": {
+    "games": 50,
+    "win_rate": 0.98,
+    "mean_found": 4.96,
+    "click_accuracy": 0.9880478087649402
+  },
+  "default/medium": {
+    "games": 50,
+    "win_rate": 0.5,
+    "mean_found": 3.32,
+    "click_accuracy": 0.6831275720164609
+  },
+  "default/hard": {
+    "games": 50,
+    "win_rate": 0.22,
+    "mean_found": 2.22,
+    "click_accuracy": 0.4805194805194805
+  },
+  "alt/easy": {
+    "games": 50,
+    "win_rate": 1,
+    "mean_found": 5,
+    "click_accuracy": 1.0
+  },
+  "alt/medium": {
+    "games": 50,
+    "win_rate": 0.56,
+    "mean_found": 3.44,
+    "click_accuracy": 0.7136929460580913
+  },
+  "alt/hard": {
+    "games": 50,
+    "win_rate": 0.06,
+    "mean_found": 1.42,
+    "click_accuracy": 0.33490566037735847
+  },
+  "mean_step_latency_s": 0.9236336834733894,
+  "agent": "showui",
+  "states": null,
+  "model_dir": "checkpoints\\rq3f_n200"
+}

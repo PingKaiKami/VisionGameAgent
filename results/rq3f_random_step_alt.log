@@ -1,0 +1,27 @@
+600 states, 600 to run
+  100/600 {"task": "step", "n": 100, "mean_latency_s": 0.0, "outcomes": {"hit": 0.03, "same_shape": 0.09, "same_color": 0.14, "other_object": 0.74, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.03, "hit_rate_easy": 0.029411764705882353, "hit_rate_medium": 0.030303030303030304, "hit_rate_hard": 0.03030
+  200/600 {"task": "step", "n": 200, "mean_latency_s": 0.0, "outcomes": {"hit": 0.04, "same_shape": 0.12, "same_color": 0.125, "other_object": 0.715, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.04, "hit_rate_easy": 0.05970149253731343, "hit_rate_medium": 0.029850746268656716, "hit_rate_hard": 0.0303
+  300/600 {"task": "step", "n": 300, "mean_latency_s": 0.0, "outcomes": {"hit": 0.06333333333333334, "same_shape": 0.1, "same_color": 0.12333333333333334, "other_object": 0.7133333333333334, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.06333333333333334, "hit_rate_easy": 0.11, "hit_rate_medium": 0.04
+  400/600 {"task": "step", "n": 400, "mean_latency_s": 0.0, "outcomes": {"hit": 0.06, "same_shape": 0.105, "same_color": 0.1175, "other_object": 0.7175, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.06, "hit_rate_easy": 0.1044776119402985, "hit_rate_medium": 0.045112781954887216, "hit_rate_hard": 0.03
+  500/600 {"task": "step", "n": 500, "mean_latency_s": 0.0, "outcomes": {"hit": 0.064, "same_shape": 0.096, "same_color": 0.118, "other_object": 0.722, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.064, "hit_rate_easy": 0.11976047904191617, "hit_rate_medium": 0.041916167664670656, "hit_rate_hard": 0.0
+  600/600 {"task": "step", "n": 600, "mean_latency_s": 0.0, "outcomes": {"hit": 0.06166666666666667, "same_shape": 0.10333333333333333, "same_color": 0.12333333333333334, "other_object": 0.7116666666666667, "background": 0.0, "unparseable": 0.0}, "hit_rate": 0.06166666666666667, "hit_rate_easy": 0.115, "hit_r
+{
+  "task": "step",
+  "n": 600,
+  "mean_latency_s": 0.0,
+  "outcomes": {
+    "hit": 0.06166666666666667,
+    "same_shape": 0.10333333333333333,
+    "same_color": 0.12333333333333334,
+    "other_object": 0.7116666666666667,
+    "background": 0.0,
+    "unparseable": 0.0
+  },
+  "hit_rate": 0.06166666666666667,
+  "hit_rate_easy": 0.115,
+  "hit_rate_medium": 0.045,
+  "hit_rate_hard": 0.025,
+  "agent": "random",
+  "states": "test_alt_states.json",
+  "model_dir": null
+}
