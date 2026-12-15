@@ -1,0 +1,13 @@
+﻿=== s2 off start 2026-12-15T16:55:08+08:00 from step 0/12500 
+=== attempt 1 2026-12-15T18:36:05+08:00
+=== s2 off start 2026-12-15T18:36:05+08:00 from step 2000/12500 (resume /mnt/d/VisionGameAgent/runs/rq2p_s2_off/2026-12-15_16-55-13/ckpt_model)
+=== attempt 1 2026-12-15T20:13:06+08:00
+=== s2 off start 2026-12-15T20:13:06+08:00 from step 2000/12500 (resume /mnt/d/VisionGameAgent/runs/rq2p_s2_off/2026-12-15_16-55-13/ckpt_model)
+=== s2 off exit 1 2026-12-15T20:15:20+08:00 at step 2000/12500
+=== attempt 2 2026-12-15T20:15:20+08:00
+=== s2 off start 2026-12-15T20:15:20+08:00 from step 2000/12500 (resume /mnt/d/VisionGameAgent/runs/rq2p_s2_off/2026-12-15_16-55-13/ckpt_model)
+=== attempt 1 2026-12-15T20:17:37+08:00
+=== s2 off start 2026-12-15T20:17:37+08:00 from step 2000/12500 (resume /mnt/d/VisionGameAgent/runs/rq2p_s2_off/2026-12-15_16-55-13/ckpt_model)
+=== s2 off exit 0 2026-12-15T22:39:52+08:00 at step 5250/12500
+=== stop time reached
+=== autorestart exit 2026-12-15T22:39:52+08:00

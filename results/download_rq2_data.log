@@ -1,2 +1,14 @@
-WEB_DONE
+﻿Tue Dec 15 14:07:30 CST 2026
+wsl : 
+At line:1 char:368
++ ... tch {} } }; wsl -e bash -c 'cd /mnt/d/VisionGameAgent && mkdir -p dat ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+gzip: stdin: unexpected end of file
+tar: Unexpected EOF in archive
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
 AMEX_DONE
+Tue Dec 15 15:45:16 CST 2026
