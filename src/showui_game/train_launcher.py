@@ -11,6 +11,8 @@ Everything here is a runtime patch; third_party/ShowUI stays at the pinned commi
      toolkit DeepSpeed cannot JIT-compile FusedAdam. Same update rule.
   4. wandb runs offline; no key is needed.
   5. Single process: RANK/WORLD_SIZE/MASTER_* are set so deepspeed.initialize sets up a 1-GPU NCCL group.
+  6. `--seed N` seeds python/numpy/torch (train.py seeds nothing).
+  7. `--stats_json PATH` records torch.cuda.max_memory_allocated/reserved and wall time.
 
 Usage (inside WSL):
     python -m showui_game.train_launcher --init_weights /mnt/d/.../Qwen2-VL-2B-Instruct -- <train.py args>
@@ -36,6 +38,10 @@ def main(argv: list[str] | None = None) -> None:
                         help="keep torch's mem-efficient/flash SDPA kernels on (train.py turns them off)")
     parser.add_argument("--random_select", action="store_true",
                         help="RQ2 control: budget-matched random token selection (see selection.py)")
+    parser.add_argument("--seed", type=int, default=None,
+                        help="seed python/numpy/torch RNGs (train.py sets none; data sampling and crops use them)")
+    parser.add_argument("--stats_json", type=Path, default=None,
+                        help="write peak torch.cuda.max_memory_allocated/reserved and wall time here at exit")
     opts = parser.parse_args(ours)
     init_weights = str(opts.init_weights.resolve())
 
@@ -108,10 +114,33 @@ def main(argv: list[str] | None = None) -> None:
             torch.cuda.empty_cache()
         dist.barrier = barrier
 
+    # 6. reproducibility: one seed for every RNG train.py's data pipeline touches
+    if opts.seed is not None:
+        transformers.set_seed(opts.seed)  # random, numpy, torch, torch.cuda
+        print(f"[launcher] seed {opts.seed}", flush=True)
+
     print(f"[launcher] transformers {transformers.__version__}, deepspeed {deepspeed.__version__}, "
           f"torch {torch.__version__}", flush=True)
+    import time
     import train  # third_party/ShowUI/train.py
-    train.main(train_args)
+    torch.cuda.reset_peak_memory_stats()
+    start, status = time.time(), "error"
+    try:
+        train.main(train_args)
+        status = "ok"
+    finally:
+        # 7. training VRAM as PyTorch sees it: nvidia-smi only shows the caching allocator's reservation,
+        # which fills the card for every arm (docs/results_rq2_token_selection.md).
+        stats = {"status": status, "seed": opts.seed, "random_select": opts.random_select,
+                 "wall_seconds": round(time.time() - start, 1),
+                 "max_memory_allocated_mib": round(torch.cuda.max_memory_allocated() / 2**20, 1),
+                 "max_memory_reserved_mib": round(torch.cuda.max_memory_reserved() / 2**20, 1),
+                 "train_args": train_args}
+        print("[launcher] stats", stats, flush=True)
+        if opts.stats_json is not None:
+            import json
+            opts.stats_json.parent.mkdir(parents=True, exist_ok=True)
+            opts.stats_json.write_text(json.dumps(stats, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":
