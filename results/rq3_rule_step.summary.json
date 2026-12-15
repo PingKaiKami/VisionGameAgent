@@ -1,0 +1,18 @@
+{
+  "task": "step",
+  "n": 500,
+  "mean_latency_s": 0.0105474,
+  "outcomes": {
+    "safe": 1.0,
+    "lucky": 0.0,
+    "mine": 0.0,
+    "revealed": 0.0,
+    "off_board": 0.0,
+    "unparseable": 0.0
+  },
+  "action_accuracy": 1.0,
+  "action_accuracy_beginner": 1,
+  "action_accuracy_intermediate": 1,
+  "agent": "rule",
+  "model_dir": null
+}

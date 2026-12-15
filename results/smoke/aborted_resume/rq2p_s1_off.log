@@ -1,0 +1,19 @@
+[launcher] patched: ['model.showui.modeling_showui.VisionSdpaAttention', 'model.showui.modeling_showui.VisionAttention', 'model.qwen2_vl.modeling_qwen2_vl.VisionSdpaAttention', 'model.qwen2_vl.modeling_qwen2_vl.VisionAttention']
+[2026-12-09 16:18:36,219] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[launcher] transformers 4.47.1, deepspeed 0.15.4, torch 2.5.1+cu124
+[launcher] seed 1
+wandb: Tracking run with wandb version 0.31.3
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /home/kami/showui-train/runs/rq2p_s1_off/2026-12-09_16-18-38/wandb/offline-run-20261209_161838-kusyworp
+wandb: View this run in the terminal with `wandb leet`
+[34m##########################################################[0m
+[34m############ 💻 Building GUI Agents with ShowUI ##########[0m
+[34m##########################################################[0m
+Init Env for Distributed Training
+WORLD_SIZE: 1
+LOCAL_RANK: 0
+Start Job: rq2p_s1_off
+[launcher] ShowUIProcessor.from_pretrained('Qwen/Qwen2-VL-2B-Instruct') -> /mnt/d/VisionGameAgent/models/Qwen2-VL-2B-Instruct
+[launcher] ShowUIForConditionalGeneration.from_pretrained('showlab/ShowUI-2B') -> /mnt/d/VisionGameAgent/models/Qwen2-VL-2B-Instruct
+WARNING:model.showui.modeling_showui:`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]

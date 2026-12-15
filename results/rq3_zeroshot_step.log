@@ -1,0 +1,37 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+model: D:\VisionGameAgent\models\ShowUI-2B
+500 states, 500 to run
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  50/500 {"task": "step", "n": 50, "mean_latency_s": 0.720882, "outcomes": {"safe": 0.08, "lucky": 0.08, "mine": 0.12, "revealed": 0.72, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.08, "action_accuracy_beginner": 0.11538461538461539, "action_accuracy_intermediate": 0.041666666666666664}
+  100/500 {"task": "step", "n": 100, "mean_latency_s": 0.711933, "outcomes": {"safe": 0.07, "lucky": 0.06, "mine": 0.18, "revealed": 0.69, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.07, "action_accuracy_beginner": 0.08, "action_accuracy_intermediate": 0.06}
+  150/500 {"task": "step", "n": 150, "mean_latency_s": 0.709704, "outcomes": {"safe": 0.06666666666666667, "lucky": 0.06, "mine": 0.16, "revealed": 0.7133333333333334, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.06666666666666667, "action_accuracy_beginner": 0.07894736842105263, "action_accura
+  200/500 {"task": "step", "n": 200, "mean_latency_s": 0.709784, "outcomes": {"safe": 0.065, "lucky": 0.055, "mine": 0.15, "revealed": 0.73, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.065, "action_accuracy_beginner": 0.08823529411764706, "action_accuracy_intermediate": 0.04081632653061224}
+  250/500 {"task": "step", "n": 250, "mean_latency_s": 0.7124016, "outcomes": {"safe": 0.06, "lucky": 0.056, "mine": 0.156, "revealed": 0.728, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.06, "action_accuracy_beginner": 0.0873015873015873, "action_accuracy_intermediate": 0.03225806451612903}
+  300/500 {"task": "step", "n": 300, "mean_latency_s": 0.7142753333333334, "outcomes": {"safe": 0.056666666666666664, "lucky": 0.06, "mine": 0.16333333333333333, "revealed": 0.72, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.056666666666666664, "action_accuracy_beginner": 0.08552631578947369, "
+  350/500 {"task": "step", "n": 350, "mean_latency_s": 0.7160354285714285, "outcomes": {"safe": 0.054285714285714284, "lucky": 0.054285714285714284, "mine": 0.1742857142857143, "revealed": 0.7171428571428572, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.054285714285714284, "action_accuracy_begi
+  400/500 {"task": "step", "n": 400, "mean_latency_s": 0.7192142499999999, "outcomes": {"safe": 0.0525, "lucky": 0.0525, "mine": 0.165, "revealed": 0.73, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.0525, "action_accuracy_beginner": 0.07920792079207921, "action_accuracy_intermediate": 0.0252525
+  450/500 {"task": "step", "n": 450, "mean_latency_s": 0.7204504444444444, "outcomes": {"safe": 0.04888888888888889, "lucky": 0.04666666666666667, "mine": 0.1711111111111111, "revealed": 0.7333333333333333, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.04888888888888889, "action_accuracy_beginne
+  500/500 {"task": "step", "n": 500, "mean_latency_s": 0.7192096, "outcomes": {"safe": 0.048, "lucky": 0.046, "mine": 0.174, "revealed": 0.732, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.048, "action_accuracy_beginner": 0.06349206349206349, "action_accuracy_intermediate": 0.03225806451612903}
+{
+  "task": "step",
+  "n": 500,
+  "mean_latency_s": 0.7192096,
+  "outcomes": {
+    "safe": 0.048,
+    "lucky": 0.046,
+    "mine": 0.174,
+    "revealed": 0.732,
+    "off_board": 0.0,
+    "unparseable": 0.0
+  },
+  "action_accuracy": 0.048,
+  "action_accuracy_beginner": 0.06349206349206349,
+  "action_accuracy_intermediate": 0.03225806451612903,
+  "agent": "showui",
+  "model_dir": "D:\\VisionGameAgent\\models\\ShowUI-2B"
+}

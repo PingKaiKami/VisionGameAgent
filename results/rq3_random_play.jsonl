@@ -1,0 +1,200 @@
+{"id": "beginner_2000000", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.8450704225352113, "step_latencies": [0.0]}
+{"id": "beginner_2000001", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000002", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.8450704225352113, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000003", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.704225352112676, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000004", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.43661971830985913, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000005", "preset": "beginner", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.7887323943661971, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000006", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.9154929577464789, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000007", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.7887323943661971, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000008", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.5774647887323944, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000009", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.8028169014084507, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000010", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.6619718309859155, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000011", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.43661971830985913, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000012", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.704225352112676, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000013", "preset": "beginner", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.5492957746478874, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000014", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4507042253521127, "step_latencies": [0.0]}
+{"id": "beginner_2000015", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6901408450704225, "step_latencies": [0.0]}
+{"id": "beginner_2000016", "preset": "beginner", "result": "mine", "moves": 9, "invalid": 0, "cleared": 0.8873239436619719, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000017", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.6056338028169014, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000018", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.6056338028169014, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000019", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.9154929577464789, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000020", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.7323943661971831, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000021", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6619718309859155, "step_latencies": [0.0]}
+{"id": "beginner_2000022", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.6197183098591549, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000023", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7887323943661971, "step_latencies": [0.0]}
+{"id": "beginner_2000024", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.6197183098591549, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000025", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.9295774647887324, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000026", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.8873239436619719, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000027", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.49295774647887325, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000028", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.9295774647887324, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000029", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.6619718309859155, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000030", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6901408450704225, "step_latencies": [0.0]}
+{"id": "beginner_2000031", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.5633802816901409, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000032", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7323943661971831, "step_latencies": [0.0]}
+{"id": "beginner_2000033", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.8309859154929577, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000034", "preset": "beginner", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.9014084507042254, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000035", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.0]}
+{"id": "beginner_2000036", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.647887323943662, "step_latencies": [0.0]}
+{"id": "beginner_2000037", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.6619718309859155, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000038", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.49295774647887325, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000039", "preset": "beginner", "result": "mine", "moves": 8, "invalid": 0, "cleared": 0.6056338028169014, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000040", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.9295774647887324, "step_latencies": [0.0]}
+{"id": "beginner_2000041", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.9295774647887324, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000042", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.5915492957746479, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000043", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.8591549295774648, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000044", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.6338028169014085, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000045", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.9014084507042254, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000046", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.8028169014084507, "step_latencies": [0.0]}
+{"id": "beginner_2000047", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.704225352112676, "step_latencies": [0.0]}
+{"id": "beginner_2000048", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6197183098591549, "step_latencies": [0.0]}
+{"id": "beginner_2000049", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.9154929577464789, "step_latencies": [0.0]}
+{"id": "beginner_2000050", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7323943661971831, "step_latencies": [0.0]}
+{"id": "beginner_2000051", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7746478873239436, "step_latencies": [0.0]}
+{"id": "beginner_2000052", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5774647887323944, "step_latencies": [0.0]}
+{"id": "beginner_2000053", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5211267605633803, "step_latencies": [0.0]}
+{"id": "beginner_2000054", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.6901408450704225, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000055", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.8028169014084507, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000056", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.9577464788732394, "step_latencies": [0.0]}
+{"id": "beginner_2000057", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.8309859154929577, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000058", "preset": "beginner", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.8169014084507042, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000059", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.5915492957746479, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000060", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7464788732394366, "step_latencies": [0.0]}
+{"id": "beginner_2000061", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.704225352112676, "step_latencies": [0.0]}
+{"id": "beginner_2000062", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.7464788732394366, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000063", "preset": "beginner", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.8309859154929577, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000064", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.7746478873239436, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000065", "preset": "beginner", "result": "mine", "moves": 11, "invalid": 0, "cleared": 0.704225352112676, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000066", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.7183098591549296, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000067", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000068", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.8028169014084507, "step_latencies": [0.0]}
+{"id": "beginner_2000069", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.0]}
+{"id": "beginner_2000070", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.7464788732394366, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000071", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.8169014084507042, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000072", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.7323943661971831, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000073", "preset": "beginner", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.8309859154929577, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000074", "preset": "beginner", "result": "mine", "moves": 8, "invalid": 0, "cleared": 0.7887323943661971, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000075", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.7464788732394366, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000076", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.8450704225352113, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000077", "preset": "beginner", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.9154929577464789, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000078", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.9295774647887324, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000079", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.0]}
+{"id": "beginner_2000080", "preset": "beginner", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.676056338028169, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000081", "preset": "beginner", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.8309859154929577, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000082", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.8028169014084507, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000083", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.9014084507042254, "step_latencies": [0.0]}
+{"id": "beginner_2000084", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.7746478873239436, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000085", "preset": "beginner", "result": "mine", "moves": 9, "invalid": 0, "cleared": 0.8309859154929577, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000086", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.49295774647887325, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000087", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.647887323943662, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000088", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.8591549295774648, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000089", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000090", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6619718309859155, "step_latencies": [0.0]}
+{"id": "beginner_2000091", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7464788732394366, "step_latencies": [0.0]}
+{"id": "beginner_2000092", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.704225352112676, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000093", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7746478873239436, "step_latencies": [0.0]}
+{"id": "beginner_2000094", "preset": "beginner", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "beginner_2000095", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.8450704225352113, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000096", "preset": "beginner", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.36619718309859156, "step_latencies": [0.0, 0.0]}
+{"id": "beginner_2000097", "preset": "beginner", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.8591549295774648, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "beginner_2000098", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6197183098591549, "step_latencies": [0.0]}
+{"id": "beginner_2000099", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7887323943661971, "step_latencies": [0.0]}
+{"id": "intermediate_2100000", "preset": "intermediate", "result": "mine", "moves": 8, "invalid": 0, "cleared": 0.37037037037037035, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100001", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.2037037037037037, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100002", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.4305555555555556, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100003", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.6342592592592593, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100004", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.5648148148148148, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100005", "preset": "intermediate", "result": "mine", "moves": 8, "invalid": 0, "cleared": 0.6574074074074074, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100006", "preset": "intermediate", "result": "mine", "moves": 12, "invalid": 0, "cleared": 0.3055555555555556, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100007", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.4675925925925926, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100008", "preset": "intermediate", "result": "mine", "moves": 8, "invalid": 0, "cleared": 0.4583333333333333, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100009", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.2962962962962963, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100010", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.23148148148148148, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100011", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.3148148148148148, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100012", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.3472222222222222, "step_latencies": [0.0]}
+{"id": "intermediate_2100013", "preset": "intermediate", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.3194444444444444, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100014", "preset": "intermediate", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.24074074074074073, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100015", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.23148148148148148, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100016", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.5185185185185185, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100017", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.2916666666666667, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100018", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.08796296296296297, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100019", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5787037037037037, "step_latencies": [0.0]}
+{"id": "intermediate_2100020", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.1712962962962963, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100021", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6759259259259259, "step_latencies": [0.0]}
+{"id": "intermediate_2100022", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.625, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100023", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.32407407407407407, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100024", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.4861111111111111, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100025", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4583333333333333, "step_latencies": [0.0]}
+{"id": "intermediate_2100026", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.125, "step_latencies": [0.0]}
+{"id": "intermediate_2100027", "preset": "intermediate", "result": "mine", "moves": 12, "invalid": 0, "cleared": 0.625, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100028", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4722222222222222, "step_latencies": [0.0]}
+{"id": "intermediate_2100029", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.5601851851851852, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100030", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.23148148148148148, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100031", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.06944444444444445, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100032", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.2638888888888889, "step_latencies": [0.0]}
+{"id": "intermediate_2100033", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.6111111111111112, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100034", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.23148148148148148, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100035", "preset": "intermediate", "result": "mine", "moves": 9, "invalid": 0, "cleared": 0.5925925925925926, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100036", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.4398148148148148, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100037", "preset": "intermediate", "result": "mine", "moves": 11, "invalid": 0, "cleared": 0.6620370370370371, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100038", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.5879629629629629, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100039", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.125, "step_latencies": [0.0]}
+{"id": "intermediate_2100040", "preset": "intermediate", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.5324074074074074, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100041", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.39351851851851855, "step_latencies": [0.0]}
+{"id": "intermediate_2100042", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.3888888888888889, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100043", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5231481481481481, "step_latencies": [0.0]}
+{"id": "intermediate_2100044", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.375, "step_latencies": [0.0]}
+{"id": "intermediate_2100045", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.2638888888888889, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100046", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.5509259259259259, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100047", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.23148148148148148, "step_latencies": [0.0]}
+{"id": "intermediate_2100048", "preset": "intermediate", "result": "mine", "moves": 10, "invalid": 0, "cleared": 0.3101851851851852, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100049", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.38425925925925924, "step_latencies": [0.0]}
+{"id": "intermediate_2100050", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.3287037037037037, "step_latencies": [0.0]}
+{"id": "intermediate_2100051", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.2916666666666667, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100052", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.375, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100053", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.4444444444444444, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100054", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.37037037037037035, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100055", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.20833333333333334, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100056", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.05555555555555555, "step_latencies": [0.0]}
+{"id": "intermediate_2100057", "preset": "intermediate", "result": "mine", "moves": 11, "invalid": 0, "cleared": 0.5555555555555556, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100058", "preset": "intermediate", "result": "mine", "moves": 9, "invalid": 0, "cleared": 0.6944444444444444, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100059", "preset": "intermediate", "result": "mine", "moves": 11, "invalid": 0, "cleared": 0.7407407407407407, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100060", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.5972222222222222, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100061", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.5601851851851852, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100062", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.3425925925925926, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100063", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.49074074074074076, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100064", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.5648148148148148, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100065", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.37962962962962965, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100066", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.09722222222222222, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100067", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.4583333333333333, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100068", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.5324074074074074, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100069", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.26851851851851855, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100070", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4074074074074074, "step_latencies": [0.0]}
+{"id": "intermediate_2100071", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.3055555555555556, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100072", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.11574074074074074, "step_latencies": [0.0]}
+{"id": "intermediate_2100073", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.48148148148148145, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100074", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.2777777777777778, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100075", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.2824074074074074, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100076", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.6666666666666666, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100077", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.25925925925925924, "step_latencies": [0.0]}
+{"id": "intermediate_2100078", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.2916666666666667, "step_latencies": [0.0]}
+{"id": "intermediate_2100079", "preset": "intermediate", "result": "mine", "moves": 10, "invalid": 0, "cleared": 0.7222222222222222, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100080", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5694444444444444, "step_latencies": [0.0]}
+{"id": "intermediate_2100081", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.39351851851851855, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100082", "preset": "intermediate", "result": "mine", "moves": 4, "invalid": 0, "cleared": 0.6203703703703703, "step_latencies": [0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100083", "preset": "intermediate", "result": "mine", "moves": 3, "invalid": 0, "cleared": 0.3888888888888889, "step_latencies": [0.0, 0.0, 0.0]}
+{"id": "intermediate_2100084", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.3472222222222222, "step_latencies": [0.0]}
+{"id": "intermediate_2100085", "preset": "intermediate", "result": "mine", "moves": 8, "invalid": 0, "cleared": 0.5787037037037037, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100086", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.5092592592592593, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100087", "preset": "intermediate", "result": "mine", "moves": 5, "invalid": 0, "cleared": 0.6898148148148148, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100088", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.38425925925925924, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100089", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.5694444444444444, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100090", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.3287037037037037, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100091", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5509259259259259, "step_latencies": [0.0]}
+{"id": "intermediate_2100092", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.2962962962962963, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100093", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4166666666666667, "step_latencies": [0.0]}
+{"id": "intermediate_2100094", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.44907407407407407, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100095", "preset": "intermediate", "result": "mine", "moves": 15, "invalid": 0, "cleared": 0.6990740740740741, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100096", "preset": "intermediate", "result": "mine", "moves": 6, "invalid": 0, "cleared": 0.30092592592592593, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}
+{"id": "intermediate_2100097", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.4074074074074074, "step_latencies": [0.0, 0.0]}
+{"id": "intermediate_2100098", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.2037037037037037, "step_latencies": [0.0]}
+{"id": "intermediate_2100099", "preset": "intermediate", "result": "mine", "moves": 7, "invalid": 0, "cleared": 0.48148148148148145, "step_latencies": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}

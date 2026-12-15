@@ -1,0 +1,16 @@
+=== train n=200  2026-12-15 14:14:47
+=== merge /home/kami/showui-train/runs/rq3_n200/2026-12-15_14-15-00/ -> checkpoints/rq3_n200
+=== eval n=200 step  2026-12-15 14:19:47
+=== eval n=200 ground  2026-12-15 14:26:32
+=== eval n=200 play  2026-12-15 14:33:10
+=== train n=1000  2026-12-15 14:41:04
+=== merge /home/kami/showui-train/runs/rq3_n1000/2026-12-15_14-41-17/ -> checkpoints/rq3_n1000
+=== eval n=1000 step  2026-12-15 14:58:48
+=== eval n=1000 ground  2026-12-15 15:05:18
+=== eval n=1000 play  2026-12-15 15:11:24
+=== train n=5000  2026-12-15 15:21:32
+=== merge /home/kami/showui-train/runs/rq3_n5000/2026-12-15_15-21-45/ -> checkpoints/rq3_n5000
+=== eval n=5000 step  2026-12-15 17:16:36
+=== eval n=5000 ground  2026-12-15 17:23:49
+=== eval n=5000 play  2026-12-15 17:30:51
+=== done 2026-12-15 17:39:16

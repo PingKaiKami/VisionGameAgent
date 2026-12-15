@@ -34,12 +34,14 @@ ScreenSpot 1,272 筆，比例 0.5，交錯 14 層，`scripts/eval_screenspot.py 
 - 延遲反而變長：ShowUI 的實作在被選的層要複製整個 hidden state、再把結果寫回，生成時的 KV cache 也要配合；在這張卡、batch 1 的推論下，省下的計算抵不過這些額外的操作。論文只報告訓練加速，沒有報告推論延遲。
 - 逐筆結果：`results/rq2_testtime_showui2b_{ui,rand}.jsonl`。
 
-## 3. 訓練消融（進行中）
-| 組別 | 種子 1（4070） | 種子 2（5070 Ti） | 平均 |
-|---|---|---|---|
-| off | 訓練中 | 待跑 | |
-| ui | 待跑 | 待跑 | |
-| rand | 待跑 | 待跑 | |
+## 3. 訓練消融（已停止，沒有結果）
+2026-12-15 依原負責人決定停止 RQ2 訓練。種子 1 的 `off` 組在 4070 上跑到約 12,460 / 25,000 個 micro-step（第 24 / 50 個 epoch，約一半）（`results/rq2p_s1_off_steps.csv`），沒有完成，也沒有評估；之後 checkpoint 與訓練資料已刪除。`ui`、`rand` 與種子 2 都沒有跑。
+
+| 組別 | 種子 1（4070） | 種子 2（5070 Ti） |
+|---|---|---|
+| off | 未完成（停止於約一半） | 未跑 |
+| ui | 未跑 | 未跑 |
+| rand | 未跑 | 未跑 |
 
 速度與顯存只在同一台機器內比較（`results/rq2p_s<seed>_<arm>_steps.csv`，每個 micro-step 一列：時間、`torch.cuda.max_memory_allocated`、序列長度、visual token 數、保留數）。
 

@@ -1,0 +1,30 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+model: checkpoints\rq3_n5000
+500 states, 500 to run
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  50/500 {"task": "ground", "n": 50, "mean_latency_s": 0.797562, "hit_rate": 0.02, "unparseable": 0, "hit_rate_beginner": 0.038461538461538464, "hit_rate_intermediate": 0}
+  100/500 {"task": "ground", "n": 100, "mean_latency_s": 0.790589, "hit_rate": 0.01, "unparseable": 0, "hit_rate_beginner": 0.02, "hit_rate_intermediate": 0}
+  150/500 {"task": "ground", "n": 150, "mean_latency_s": 0.7856786666666666, "hit_rate": 0.006666666666666667, "unparseable": 0, "hit_rate_beginner": 0.013157894736842105, "hit_rate_intermediate": 0}
+  200/500 {"task": "ground", "n": 200, "mean_latency_s": 0.782565, "hit_rate": 0.005, "unparseable": 0, "hit_rate_beginner": 0.00980392156862745, "hit_rate_intermediate": 0}
+  250/500 {"task": "ground", "n": 250, "mean_latency_s": 0.7822908, "hit_rate": 0.012, "unparseable": 0, "hit_rate_beginner": 0.015873015873015872, "hit_rate_intermediate": 0.008064516129032258}
+  300/500 {"task": "ground", "n": 300, "mean_latency_s": 0.7841946666666667, "hit_rate": 0.01, "unparseable": 0, "hit_rate_beginner": 0.013157894736842105, "hit_rate_intermediate": 0.006756756756756757}
+  350/500 {"task": "ground", "n": 350, "mean_latency_s": 0.7854362857142857, "hit_rate": 0.011428571428571429, "unparseable": 0, "hit_rate_beginner": 0.017045454545454544, "hit_rate_intermediate": 0.005747126436781609}
+  400/500 {"task": "ground", "n": 400, "mean_latency_s": 0.78494425, "hit_rate": 0.01, "unparseable": 0, "hit_rate_beginner": 0.01485148514851485, "hit_rate_intermediate": 0.005050505050505051}
+  450/500 {"task": "ground", "n": 450, "mean_latency_s": 0.7859655555555556, "hit_rate": 0.008888888888888889, "unparseable": 0, "hit_rate_beginner": 0.013157894736842105, "hit_rate_intermediate": 0.0045045045045045045}
+  500/500 {"task": "ground", "n": 500, "mean_latency_s": 0.785348, "hit_rate": 0.008, "unparseable": 0, "hit_rate_beginner": 0.011904761904761904, "hit_rate_intermediate": 0.004032258064516129}
+{
+  "task": "ground",
+  "n": 500,
+  "mean_latency_s": 0.785348,
+  "hit_rate": 0.008,
+  "unparseable": 0,
+  "hit_rate_beginner": 0.011904761904761904,
+  "hit_rate_intermediate": 0.004032258064516129,
+  "agent": "showui",
+  "model_dir": "checkpoints\\rq3_n5000"
+}

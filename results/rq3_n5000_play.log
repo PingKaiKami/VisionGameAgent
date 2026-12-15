@@ -1,0 +1,54 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+model: checkpoints\rq3_n5000
+200 games, 200 to run
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  10/200 {"task": "play", "n": 10, "beginner": {"games": 10, "win_rate": 0, "mine_rate": 0.3, "stuck_rate": 0.7, "mean_cleared": 0.6154929577464788, "mean_moves": 3.4, "invalid_per_move": 0.6176470588235294}, "mean_step_latency_s": 0.7901147058823529}
+  20/200 {"task": "play", "n": 20, "beginner": {"games": 20, "win_rate": 0, "mine_rate": 0.45, "stuck_rate": 0.55, "mean_cleared": 0.5880281690140845, "mean_moves": 2.75, "invalid_per_move": 0.6}, "mean_step_latency_s": 0.7822418181818181}
+  30/200 {"task": "play", "n": 30, "beginner": {"games": 30, "win_rate": 0, "mine_rate": 0.36666666666666664, "stuck_rate": 0.6333333333333333, "mean_cleared": 0.6338028169014084, "mean_moves": 2.933333333333333, "invalid_per_move": 0.6477272727272727}, "mean_step_latency_s": 0.7826738636363636}
+  40/200 {"task": "play", "n": 40, "beginner": {"games": 40, "win_rate": 0, "mine_rate": 0.35, "stuck_rate": 0.65, "mean_cleared": 0.628169014084507, "mean_moves": 3, "invalid_per_move": 0.65}, "mean_step_latency_s": 0.7812333333333333}
+  50/200 {"task": "play", "n": 50, "beginner": {"games": 50, "win_rate": 0, "mine_rate": 0.34, "stuck_rate": 0.66, "mean_cleared": 0.643943661971831, "mean_moves": 2.96, "invalid_per_move": 0.668918918918919}, "mean_step_latency_s": 0.7809135135135135}
+  60/200 {"task": "play", "n": 60, "beginner": {"games": 60, "win_rate": 0, "mine_rate": 0.3333333333333333, "stuck_rate": 0.6666666666666666, "mean_cleared": 0.6495305164319248, "mean_moves": 3.066666666666667, "invalid_per_move": 0.6521739130434783}, "mean_step_latency_s": 0.7394967391304348}
+  70/200 {"task": "play", "n": 70, "beginner": {"games": 70, "win_rate": 0, "mine_rate": 0.3142857142857143, "stuck_rate": 0.6857142857142857, "mean_cleared": 0.6559356136820925, "mean_moves": 3.1, "invalid_per_move": 0.663594470046083}, "mean_step_latency_s": 0.7505894009216589}
+  80/200 {"task": "play", "n": 80, "beginner": {"games": 80, "win_rate": 0, "mine_rate": 0.2875, "stuck_rate": 0.7125, "mean_cleared": 0.6558098591549296, "mean_moves": 3.1375, "invalid_per_move": 0.6812749003984063}, "mean_step_latency_s": 0.7594868525896414}
+  90/200 {"task": "play", "n": 90, "beginner": {"games": 90, "win_rate": 0, "mine_rate": 0.28888888888888886, "stuck_rate": 0.7111111111111111, "mean_cleared": 0.6608763693270735, "mean_moves": 3.111111111111111, "invalid_per_move": 0.6857142857142857}, "mean_step_latency_s": 0.7653428571428571}
+  100/200 {"task": "play", "n": 100, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "mean_step_latency_s": 0.7670401993355481}
+  110/200 {"task": "play", "n": 110, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 10, "win_rate": 0, "mine_rate": 0.3, "stuck_rate": 0.7, "mean_cleared
+  120/200 {"task": "play", "n": 120, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 20, "win_rate": 0, "mine_rate": 0.35, "stuck_rate": 0.65, "mean_clear
+  130/200 {"task": "play", "n": 130, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 30, "win_rate": 0, "mine_rate": 0.36666666666666664, "stuck_rate": 0.
+  140/200 {"task": "play", "n": 140, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 40, "win_rate": 0, "mine_rate": 0.4, "stuck_rate": 0.6, "mean_cleared
+  150/200 {"task": "play", "n": 150, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 50, "win_rate": 0, "mine_rate": 0.4, "stuck_rate": 0.6, "mean_cleared
+  160/200 {"task": "play", "n": 160, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 60, "win_rate": 0, "mine_rate": 0.4166666666666667, "stuck_rate": 0.5
+  170/200 {"task": "play", "n": 170, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 70, "win_rate": 0, "mine_rate": 0.38571428571428573, "stuck_rate": 0.
+  180/200 {"task": "play", "n": 180, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 80, "win_rate": 0, "mine_rate": 0.3625, "stuck_rate": 0.6375, "mean_c
+  190/200 {"task": "play", "n": 190, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 90, "win_rate": 0, "mine_rate": 0.3333333333333333, "stuck_rate": 0.6
+  200/200 {"task": "play", "n": 200, "beginner": {"games": 100, "win_rate": 0, "mine_rate": 0.32, "stuck_rate": 0.68, "mean_cleared": 0.6652112676056338, "mean_moves": 3.01, "invalid_per_move": 0.6777408637873754}, "intermediate": {"games": 100, "win_rate": 0, "mine_rate": 0.31, "stuck_rate": 0.69, "mean_clea
+{
+  "task": "play",
+  "n": 200,
+  "beginner": {
+    "games": 100,
+    "win_rate": 0,
+    "mine_rate": 0.32,
+    "stuck_rate": 0.68,
+    "mean_cleared": 0.6652112676056338,
+    "mean_moves": 3.01,
+    "invalid_per_move": 0.6777408637873754
+  },
+  "intermediate": {
+    "games": 100,
+    "win_rate": 0,
+    "mine_rate": 0.31,
+    "stuck_rate": 0.69,
+    "mean_cleared": 0.3212037037037037,
+    "mean_moves": 3.02,
+    "invalid_per_move": 0.6854304635761589
+  },
+  "mean_step_latency_s": 0.7810170812603648,
+  "agent": "showui",
+  "model_dir": "checkpoints\\rq3_n5000"
+}

@@ -45,6 +45,9 @@ def main(argv: list[str] | None = None) -> None:
                         help="unix time; do not start a new epoch after it (checkpoint of the last epoch is kept)")
     parser.add_argument("--keep_last_ckpt", action="store_true",
                         help="after each checkpoint save, delete older global_step* folders (8.4GB each)")
+    parser.add_argument("--dataset_folder", action="append", default=[], metavar="NAME=FOLDER",
+                        help="read grounding dataset NAME from data/FOLDER (train.py only accepts the names "
+                             "showui-web/showui-desktop/amex; RQ3 uses showui-desktop=Minesweeper)")
     opts = parser.parse_args(ours)
     init_weights = str(opts.init_weights.resolve())
 
@@ -82,6 +85,13 @@ def main(argv: list[str] | None = None) -> None:
 
     redirect(processing_showui.ShowUIProcessor)
     redirect(modeling_showui.ShowUIForConditionalGeneration)
+
+    if opts.dataset_folder:
+        from data import dset_shared_grounding
+        for item in opts.dataset_folder:
+            name, folder = item.split("=", 1)
+            dset_shared_grounding.dataset_mapping[name] = folder
+            print(f"[launcher] dataset {name!r} read from data/{folder}", flush=True)
 
     if opts.random_select:
         from showui_game.selection import patch_processor_random_selection

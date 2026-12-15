@@ -1,0 +1,25 @@
+{
+  "task": "play",
+  "n": 200,
+  "beginner": {
+    "games": 100,
+    "win_rate": 0,
+    "mine_rate": 0.37,
+    "stuck_rate": 0.63,
+    "mean_cleared": 0.7030985915492958,
+    "mean_moves": 3.27,
+    "invalid_per_move": 0.5779816513761468
+  },
+  "intermediate": {
+    "games": 100,
+    "win_rate": 0,
+    "mine_rate": 0.38,
+    "stuck_rate": 0.62,
+    "mean_cleared": 0.3326388888888889,
+    "mean_moves": 3.21,
+    "invalid_per_move": 0.5794392523364486
+  },
+  "mean_step_latency_s": 0.8525191358024692,
+  "agent": "showui",
+  "model_dir": "checkpoints\\rq3_n1000"
+}

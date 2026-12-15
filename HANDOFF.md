@@ -18,8 +18,8 @@
 | 研究問題 | 狀態 |
 |---|---|
 | RQ1 ScreenSpot 零樣本重現 | ✅ 完成：Avg 74.6（論文 75.1） |
-| RQ2 Token selection 消融 | 🟡 **v2 照論文設定重跑中**（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)，執行說明 [docs/rq2_paper_runbook.md](docs/rq2_paper_runbook.md)）：論文的資料組合與 LoRA 設定、每組 25,000 micro-step、種子 1 在 4070、種子 2 在 5070 Ti。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8。v1（300 步、只有桌面資料）見 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)，設定與論文差太多，僅供參考 |
-| RQ3 踩地雷：零樣本 vs LoRA vs 規則 | ⬜ 未開始 |
+| RQ2 Token selection 消融 | 🟥 **v2 訓練已依原負責人決定停止（2026-12-15），沒有訓練結果**；4070 上的訓練資料（AMEX、ShowUI-web/desktop）與 checkpoint 已刪除。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)）。v1 見 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)，僅供參考 |
+| RQ3 踩地雷：零樣本 vs LoRA vs 規則 | ✅ 完成（[docs/results_rq3_minesweeper.md](docs/results_rq3_minesweeper.md)）：LoRA 5,000 單步正確 28.0%（零樣本 4.8%、隨機 21.2%），勝率全部 0%；規則式勝率 初級 96% / 中級 81% |
 | RQ4 真實螢幕部署＋安全層 | ⬜ 未開始 |
 
 ### RQ1 結果（[docs/results_rq1_screenspot.md](docs/results_rq1_screenspot.md)）
@@ -82,12 +82,17 @@ wsl -e bash /mnt/d/VisionGameAgent/scripts/wsl_setup.sh
 | `scripts/check_lora_ckpt.py` | 檢查 LoRA 是否真的被更新 |
 | `scripts/wsl_setup.sh` / `wsl_py.sh` / `wsl_smoke_train.sh` | WSL 環境建置、在 WSL 跑 Python、冒煙訓練 |
 | `scripts/smoke_test.py` | Windows 推論冒煙測試 |
-| `tests/` | 18 個單元測試（顯存修正數值一致、UI 圖分組、篩選數量、LoRA 合併一致） |
-| `results/` | RQ1 完整結果與 RQ2 冒煙訓練 log |
+| `src/showui_game/minesweeper/` | RQ3 踩地雷：規則（`game.py`）、畫面（`render.py`，訓練／評估／RQ4 視窗共用）、解答器（`solver.py`）、樣板感知（`perception.py`） |
+| `src/showui_game/agent.py` | ShowUI-2B 點擊預測器（截圖＋指令 → [x, y]），RQ3/RQ4 共用 |
+| `scripts/gen_minesweeper_data.py` | RQ3 資料（`data/Minesweeper`，依局切分；約 10 分鐘可重建） |
+| `scripts/eval_minesweeper.py` | RQ3 評估：`--agent showui/rule/random`、`--task step/ground/play` |
+| `scripts/train_rq3.sh` / `run_rq3.sh` | RQ3 LoRA 訓練（WSL）＋合併＋評估（Windows）一條龍 |
+| `tests/` | 26 個單元測試（顯存修正、UI 圖、篩選數量、LoRA 合併、踩地雷規則／解答器對暴力列舉／感知） |
+| `results/` | RQ1 完整結果、RQ2 log、RQ3 逐筆結果（`rq3_*`） |
 | `docs/literature_review.md` | 選題時的文獻回顧 |
 
 ## 7. 下一步（依順序）
-### 7.1 RQ2 正式小規模訓練（約 9 小時 GPU，先取得同意）
+### 7.1 RQ2 正式小規模訓練（已停止；以下為舊 v1 指令，僅供參考）
 ```powershell
 wsl -e bash -lc "cd /mnt/d/VisionGameAgent && EPOCHS=1 STEPS=300 ACCUM=4 bash scripts/train_rq2.sh off"
 ```
@@ -103,11 +108,14 @@ wsl -e bash /mnt/d/VisionGameAgent/scripts/wsl_py.sh scripts/merge_lora.py <run_
 - 要記錄：準確率、每步時間、顯存峰值、平均 visual token 數；論文宣稱約 33% token 減少、約 1.4 倍加速。
 - 訓練時 GPU 會接近滿載（峰值約 11.9/12.3GB），請先請原負責人關掉其他 GPU 程式。
 
-### 7.2 RQ3 踩地雷
-1. 自製踩地雷視窗遊戲，能輸出盤面真值與每格座標。
-2. 資料產生器：截圖＋指令 → 正確點擊座標，轉成 ShowUI metadata 格式（格式參考 `third_party/ShowUI/TRAIN.md` 與 `data/ShowUI-desktop/metadata/hf_train.json`）。
-3. 比較：零樣本 ShowUI-2B、LoRA 微調（200 / 1,000 / 5,000 筆）、規則式解答器。
-4. 指標：點擊命中率、單步動作正確率、勝率、每步延遲。
+### 7.2 RQ3 踩地雷（已完成，重跑方式）
+```powershell
+python scripts\gen_minesweeper_data.py
+```
+```powershell
+bash scripts/run_rq3.sh
+```
+規則式與隨機對照：`python scripts\eval_minesweeper.py --agent rule --task play --out results\rq3_rule_play.jsonl`（`--task step` 同理）。LoRA checkpoint 在 `checkpoints/rq3_n{200,1000,5000}`（不進 git）。
 
 ### 7.3 RQ4 螢幕部署
 - 沿用 `D:\VisionChessAgent` 的 capture / window / safety / input_controller。

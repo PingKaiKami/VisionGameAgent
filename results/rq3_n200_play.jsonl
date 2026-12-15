@@ -1,0 +1,200 @@
+{"id": "beginner_2000000", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.8450704225352113, "step_latencies": [1.1985, 0.7136, 0.7081]}
+{"id": "beginner_2000001", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.704225352112676, "step_latencies": [0.7142, 0.7216, 0.7199]}
+{"id": "beginner_2000002", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6338028169014085, "step_latencies": [0.7124, 0.7143, 0.7179]}
+{"id": "beginner_2000003", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.676056338028169, "step_latencies": [0.7101, 0.7138, 0.7096]}
+{"id": "beginner_2000004", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.4225352112676056, "step_latencies": [0.7128, 0.7146, 0.7082]}
+{"id": "beginner_2000005", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.2112676056338028, "step_latencies": [0.7124]}
+{"id": "beginner_2000006", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.8732394366197183, "step_latencies": [0.7057, 0.7083, 0.7371, 0.717]}
+{"id": "beginner_2000007", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7746478873239436, "step_latencies": [0.7147]}
+{"id": "beginner_2000008", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.14084507042253522, "step_latencies": [0.7026, 0.7129, 0.7147, 0.7078]}
+{"id": "beginner_2000009", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.7746478873239436, "step_latencies": [0.7072, 0.7085, 0.7124, 0.7114]}
+{"id": "beginner_2000010", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.6197183098591549, "step_latencies": [0.7139, 0.7069, 0.7116, 0.7326]}
+{"id": "beginner_2000011", "preset": "beginner", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.15492957746478872, "step_latencies": [0.7103, 0.713, 0.7125, 0.7157, 0.7133]}
+{"id": "beginner_2000012", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6901408450704225, "step_latencies": [0.7082, 0.7479, 0.7406]}
+{"id": "beginner_2000013", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.4788732394366197, "step_latencies": [0.7182, 0.7122, 0.7215, 0.716]}
+{"id": "beginner_2000014", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.4507042253521127, "step_latencies": [0.7509, 0.8522, 0.7384]}
+{"id": "beginner_2000015", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6901408450704225, "step_latencies": [0.7176]}
+{"id": "beginner_2000016", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5774647887323944, "step_latencies": [0.7362, 0.7121, 0.7101]}
+{"id": "beginner_2000017", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5915492957746479, "step_latencies": [0.7121, 0.7116, 0.7092]}
+{"id": "beginner_2000018", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.6056338028169014, "step_latencies": [0.7084, 0.7488, 0.7186, 0.7169]}
+{"id": "beginner_2000019", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7746478873239436, "step_latencies": [0.7364, 0.7066, 0.7087]}
+{"id": "beginner_2000020", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.704225352112676, "step_latencies": [0.7093, 0.7107, 0.7275]}
+{"id": "beginner_2000021", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6619718309859155, "step_latencies": [0.7099, 0.7103, 0.7117]}
+{"id": "beginner_2000022", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5915492957746479, "step_latencies": [0.7111, 0.7123, 0.7138]}
+{"id": "beginner_2000023", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7887323943661971, "step_latencies": [0.71, 0.7084, 0.7393]}
+{"id": "beginner_2000024", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5915492957746479, "step_latencies": [0.7109]}
+{"id": "beginner_2000025", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.9154929577464789, "step_latencies": [0.7125, 0.711, 0.7129]}
+{"id": "beginner_2000026", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.8732394366197183, "step_latencies": [0.7052, 0.7092, 0.7126, 0.707]}
+{"id": "beginner_2000027", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.49295774647887325, "step_latencies": [0.7131, 0.7154, 0.7097, 0.711]}
+{"id": "beginner_2000028", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.9154929577464789, "step_latencies": [0.7027, 0.7374, 0.7143]}
+{"id": "beginner_2000029", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.647887323943662, "step_latencies": [0.7129, 0.7042, 0.7092]}
+{"id": "beginner_2000030", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6901408450704225, "step_latencies": [0.7175, 0.7046, 0.7078]}
+{"id": "beginner_2000031", "preset": "beginner", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.5492957746478874, "step_latencies": [0.7067, 0.7063, 0.7151, 0.7068, 0.7056]}
+{"id": "beginner_2000032", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7323943661971831, "step_latencies": [0.706, 0.741, 0.7155]}
+{"id": "beginner_2000033", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.8028169014084507, "step_latencies": [0.709, 0.7213, 0.73]}
+{"id": "beginner_2000034", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.352112676056338, "step_latencies": [0.7082, 0.7206, 0.7037]}
+{"id": "beginner_2000035", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7605633802816901, "step_latencies": [0.7102, 0.7101, 0.7111]}
+{"id": "beginner_2000036", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.6619718309859155, "step_latencies": [0.7079, 0.704, 0.7281, 0.7063]}
+{"id": "beginner_2000037", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.4788732394366197, "step_latencies": [0.8063, 0.7956, 0.7889]}
+{"id": "beginner_2000038", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.4788732394366197, "step_latencies": [0.7125, 0.7104, 0.7274]}
+{"id": "beginner_2000039", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.22535211267605634, "step_latencies": [0.7283, 0.7157, 0.7156]}
+{"id": "beginner_2000040", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.9295774647887324, "step_latencies": [0.7217, 0.7818, 0.711]}
+{"id": "beginner_2000041", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.16901408450704225, "step_latencies": [0.7338]}
+{"id": "beginner_2000042", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5774647887323944, "step_latencies": [0.7085, 0.7092, 0.7118]}
+{"id": "beginner_2000043", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.8169014084507042, "step_latencies": [0.7096, 0.7103, 0.7056]}
+{"id": "beginner_2000044", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.6197183098591549, "step_latencies": [0.7164, 0.7058, 0.705, 0.7122]}
+{"id": "beginner_2000045", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.49295774647887325, "step_latencies": [0.7115]}
+{"id": "beginner_2000046", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.8169014084507042, "step_latencies": [0.7113, 0.7249, 0.7232, 0.7112]}
+{"id": "beginner_2000047", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.704225352112676, "step_latencies": [0.7143, 0.7118, 0.7118]}
+{"id": "beginner_2000048", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.6338028169014085, "step_latencies": [0.71, 0.7088, 0.715, 0.7182]}
+{"id": "beginner_2000049", "preset": "beginner", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.9436619718309859, "step_latencies": [0.7157, 0.7146, 0.7144, 0.7095, 0.7367]}
+{"id": "beginner_2000050", "preset": "beginner", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.7605633802816901, "step_latencies": [0.707, 0.7119, 0.7075, 0.71, 0.712]}
+{"id": "beginner_2000051", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7746478873239436, "step_latencies": [0.7218]}
+{"id": "beginner_2000052", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5774647887323944, "step_latencies": [0.7108, 0.7078, 0.7768]}
+{"id": "beginner_2000053", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5211267605633803, "step_latencies": [0.7067, 0.7177, 0.7128]}
+{"id": "beginner_2000054", "preset": "beginner", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.5070422535211268, "step_latencies": [0.7071, 0.7366, 0.71, 0.7092, 0.7158]}
+{"id": "beginner_2000055", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5492957746478874, "step_latencies": [0.7148]}
+{"id": "beginner_2000056", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.9577464788732394, "step_latencies": [0.7036]}
+{"id": "beginner_2000057", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.8169014084507042, "step_latencies": [0.706, 0.7072, 0.7101]}
+{"id": "beginner_2000058", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.676056338028169, "step_latencies": [0.7126, 0.7147, 0.7139]}
+{"id": "beginner_2000059", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.4084507042253521, "step_latencies": [0.7148, 0.7089, 0.7355]}
+{"id": "beginner_2000060", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.7605633802816901, "step_latencies": [0.7112, 0.7152, 0.7021, 0.708]}
+{"id": "beginner_2000061", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.704225352112676, "step_latencies": [0.7089, 0.7037, 0.708]}
+{"id": "beginner_2000062", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7323943661971831, "step_latencies": [0.706, 0.7047, 0.71]}
+{"id": "beginner_2000063", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5633802816901409, "step_latencies": [0.7035]}
+{"id": "beginner_2000064", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7464788732394366, "step_latencies": [0.7177]}
+{"id": "beginner_2000065", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.30985915492957744, "step_latencies": [0.7173, 0.7195, 0.7072, 0.7113]}
+{"id": "beginner_2000066", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6619718309859155, "step_latencies": [0.7022, 0.7003, 0.7093]}
+{"id": "beginner_2000067", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7464788732394366, "step_latencies": [0.7047, 0.7171, 0.7104]}
+{"id": "beginner_2000068", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.8028169014084507, "step_latencies": [0.7226, 0.7052, 0.7153]}
+{"id": "beginner_2000069", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7605633802816901, "step_latencies": [0.7156]}
+{"id": "beginner_2000070", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.5915492957746479, "step_latencies": [0.7324, 0.7143, 0.72, 0.714]}
+{"id": "beginner_2000071", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.8169014084507042, "step_latencies": [0.712, 0.7088, 0.7102, 0.7138]}
+{"id": "beginner_2000072", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.36619718309859156, "step_latencies": [0.7121, 0.7091, 0.7072]}
+{"id": "beginner_2000073", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.38028169014084506, "step_latencies": [0.71, 0.7067, 0.7036, 0.731]}
+{"id": "beginner_2000074", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5915492957746479, "step_latencies": [0.7057, 0.7197, 0.7068]}
+{"id": "beginner_2000075", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7323943661971831, "step_latencies": [0.7095]}
+{"id": "beginner_2000076", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6901408450704225, "step_latencies": [0.704, 0.7026, 0.7009]}
+{"id": "beginner_2000077", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.647887323943662, "step_latencies": [0.7103, 0.704, 0.7069]}
+{"id": "beginner_2000078", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.8169014084507042, "step_latencies": [0.7087, 0.7086, 0.7058]}
+{"id": "beginner_2000079", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7605633802816901, "step_latencies": [0.73, 0.7075, 0.7035]}
+{"id": "beginner_2000080", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6056338028169014, "step_latencies": [0.7119]}
+{"id": "beginner_2000081", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6338028169014085, "step_latencies": [0.7023, 0.7044, 0.7079]}
+{"id": "beginner_2000082", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7887323943661971, "step_latencies": [0.7037, 0.7127, 0.7049]}
+{"id": "beginner_2000083", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.9154929577464789, "step_latencies": [0.7057, 0.7105, 0.7103, 0.715]}
+{"id": "beginner_2000084", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.6197183098591549, "step_latencies": [0.7231]}
+{"id": "beginner_2000085", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7183098591549296, "step_latencies": [0.7086]}
+{"id": "beginner_2000086", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.4788732394366197, "step_latencies": [0.7053, 0.7055, 0.7043]}
+{"id": "beginner_2000087", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6197183098591549, "step_latencies": [0.7094, 0.7062, 0.7062]}
+{"id": "beginner_2000088", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.8450704225352113, "step_latencies": [0.7086, 0.715, 0.7048]}
+{"id": "beginner_2000089", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.7464788732394366, "step_latencies": [0.7145, 0.7042, 0.714, 0.7314]}
+{"id": "beginner_2000090", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.676056338028169, "step_latencies": [0.7079, 0.7142, 0.7079, 0.708]}
+{"id": "beginner_2000091", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.7464788732394366, "step_latencies": [0.7047, 0.7073, 0.7162]}
+{"id": "beginner_2000092", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.676056338028169, "step_latencies": [0.7107, 0.7122, 0.7102]}
+{"id": "beginner_2000093", "preset": "beginner", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.7746478873239436, "step_latencies": [0.7143]}
+{"id": "beginner_2000094", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.7464788732394366, "step_latencies": [0.7148, 0.7131, 0.721, 0.7092]}
+{"id": "beginner_2000095", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.8450704225352113, "step_latencies": [0.7136, 0.7105, 0.7066, 0.7055]}
+{"id": "beginner_2000096", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.352112676056338, "step_latencies": [0.7112, 0.716, 0.7132]}
+{"id": "beginner_2000097", "preset": "beginner", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.8309859154929577, "step_latencies": [0.7104, 0.7342, 0.7094, 0.7079]}
+{"id": "beginner_2000098", "preset": "beginner", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6197183098591549, "step_latencies": [0.715, 0.7104, 0.7111]}
+{"id": "beginner_2000099", "preset": "beginner", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.8169014084507042, "step_latencies": [0.6596, 0.7084, 0.7141, 0.7075, 0.7041]}
+{"id": "intermediate_2100000", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.1527777777777778, "step_latencies": [0.6983, 0.6878, 0.6814]}
+{"id": "intermediate_2100001", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.08333333333333333, "step_latencies": [0.6812, 0.7367, 0.7341, 0.7476, 0.7315]}
+{"id": "intermediate_2100002", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.41203703703703703, "step_latencies": [0.6825]}
+{"id": "intermediate_2100003", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.5648148148148148, "step_latencies": [0.7327, 0.73, 0.7362, 0.7369, 0.7375]}
+{"id": "intermediate_2100004", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.4027777777777778, "step_latencies": [0.7325, 0.735, 0.7352, 0.7345]}
+{"id": "intermediate_2100005", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.37037037037037035, "step_latencies": [0.7306]}
+{"id": "intermediate_2100006", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.17592592592592593, "step_latencies": [0.743, 0.7373, 0.7312, 0.7314]}
+{"id": "intermediate_2100007", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.06944444444444445, "step_latencies": [0.6837]}
+{"id": "intermediate_2100008", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.3194444444444444, "step_latencies": [0.7394, 0.7307, 0.7357, 0.7315]}
+{"id": "intermediate_2100009", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.0787037037037037, "step_latencies": [0.7335, 0.7297, 0.7281, 0.734]}
+{"id": "intermediate_2100010", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.1712962962962963, "step_latencies": [0.7304]}
+{"id": "intermediate_2100011", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.3148148148148148, "step_latencies": [0.7437, 0.7313, 0.7311, 0.7322]}
+{"id": "intermediate_2100012", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.35648148148148145, "step_latencies": [0.7376, 0.6847, 0.6839, 0.6857, 0.6895]}
+{"id": "intermediate_2100013", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.09259259259259259, "step_latencies": [0.7407, 0.6864, 0.734, 0.7329, 0.7437]}
+{"id": "intermediate_2100014", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.13425925925925927, "step_latencies": [0.7338, 0.7313, 0.7322]}
+{"id": "intermediate_2100015", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.23148148148148148, "step_latencies": [0.7347, 0.741, 0.7384, 0.7389]}
+{"id": "intermediate_2100016", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5138888888888888, "step_latencies": [0.7391]}
+{"id": "intermediate_2100017", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.2824074074074074, "step_latencies": [0.7413, 0.7387, 0.7386]}
+{"id": "intermediate_2100018", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.08333333333333333, "step_latencies": [0.6866]}
+{"id": "intermediate_2100019", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.5833333333333334, "step_latencies": [0.7448, 0.7411, 0.7382, 0.7369]}
+{"id": "intermediate_2100020", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.11574074074074074, "step_latencies": [0.7364]}
+{"id": "intermediate_2100021", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6759259259259259, "step_latencies": [0.7382, 0.7354, 0.7409]}
+{"id": "intermediate_2100022", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.4537037037037037, "step_latencies": [0.7412, 0.7402]}
+{"id": "intermediate_2100023", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.25925925925925924, "step_latencies": [0.7466]}
+{"id": "intermediate_2100024", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.47685185185185186, "step_latencies": [0.7362]}
+{"id": "intermediate_2100025", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4583333333333333, "step_latencies": [0.6417]}
+{"id": "intermediate_2100026", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.12962962962962962, "step_latencies": [0.7422, 0.7489, 0.7413, 0.7326]}
+{"id": "intermediate_2100027", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4537037037037037, "step_latencies": [0.7428]}
+{"id": "intermediate_2100028", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.47685185185185186, "step_latencies": [0.7371, 0.7371]}
+{"id": "intermediate_2100029", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.5092592592592593, "step_latencies": [0.7439, 0.7397]}
+{"id": "intermediate_2100030", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.2222222222222222, "step_latencies": [0.7364]}
+{"id": "intermediate_2100031", "preset": "intermediate", "result": "stuck", "moves": 6, "invalid": 3, "cleared": 0.06944444444444445, "step_latencies": [0.736, 0.683, 0.7336, 0.7383, 0.7543, 0.738]}
+{"id": "intermediate_2100032", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.26851851851851855, "step_latencies": [0.7333, 0.7357, 0.7342, 0.7318]}
+{"id": "intermediate_2100033", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5092592592592593, "step_latencies": [0.7386, 0.7405, 0.7369]}
+{"id": "intermediate_2100034", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.23148148148148148, "step_latencies": [0.7491, 0.7347, 0.7388, 0.737]}
+{"id": "intermediate_2100035", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.3055555555555556, "step_latencies": [0.7551, 0.734, 0.6854, 0.6851, 0.6842]}
+{"id": "intermediate_2100036", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.24074074074074073, "step_latencies": [0.7345, 0.7411, 0.7376]}
+{"id": "intermediate_2100037", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.6157407407407407, "step_latencies": [0.7416, 0.7313, 0.7327]}
+{"id": "intermediate_2100038", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5092592592592593, "step_latencies": [0.7311, 0.7337, 0.7533]}
+{"id": "intermediate_2100039", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.12962962962962962, "step_latencies": [0.7372, 0.7346, 0.7353, 0.7377]}
+{"id": "intermediate_2100040", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.42592592592592593, "step_latencies": [0.6889, 0.6885, 0.6861]}
+{"id": "intermediate_2100041", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.39351851851851855, "step_latencies": [0.7382, 0.7365, 0.7348]}
+{"id": "intermediate_2100042", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.5277777777777778, "step_latencies": [0.7388, 0.6829, 0.7384, 0.74, 0.7361]}
+{"id": "intermediate_2100043", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.5277777777777778, "step_latencies": [0.7298, 0.7404]}
+{"id": "intermediate_2100044", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.38425925925925924, "step_latencies": [0.7342, 0.6869, 0.6876, 0.6928, 0.6906]}
+{"id": "intermediate_2100045", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.25925925925925924, "step_latencies": [0.7378, 0.7353, 0.7381, 0.7379]}
+{"id": "intermediate_2100046", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5324074074074074, "step_latencies": [0.7453]}
+{"id": "intermediate_2100047", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.30092592592592593, "step_latencies": [0.6829, 0.7394, 0.7342, 0.7384]}
+{"id": "intermediate_2100048", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.2175925925925926, "step_latencies": [0.738, 0.7326]}
+{"id": "intermediate_2100049", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.3888888888888889, "step_latencies": [0.736, 0.7454, 0.7449, 0.7352]}
+{"id": "intermediate_2100050", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.3287037037037037, "step_latencies": [0.6835]}
+{"id": "intermediate_2100051", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.14814814814814814, "step_latencies": [0.7414, 0.7546]}
+{"id": "intermediate_2100052", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.37037037037037035, "step_latencies": [0.736, 0.736, 0.7419, 0.7401, 0.7377]}
+{"id": "intermediate_2100053", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.4305555555555556, "step_latencies": [0.7317, 0.7439, 0.7324, 0.7327]}
+{"id": "intermediate_2100054", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.3287037037037037, "step_latencies": [0.7363, 0.738, 0.7343, 0.751]}
+{"id": "intermediate_2100055", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.21296296296296297, "step_latencies": [0.6819, 0.7394, 0.7425, 0.7412, 0.7367]}
+{"id": "intermediate_2100056", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.06481481481481481, "step_latencies": [0.6934, 0.6942, 0.688, 0.6901, 0.6875]}
+{"id": "intermediate_2100057", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.3888888888888889, "step_latencies": [0.6868, 0.6831, 0.6826, 0.7042]}
+{"id": "intermediate_2100058", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.37962962962962965, "step_latencies": [0.7357, 0.7411, 0.7405, 0.7385]}
+{"id": "intermediate_2100059", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.3194444444444444, "step_latencies": [0.7457, 0.7365, 0.74]}
+{"id": "intermediate_2100060", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5092592592592593, "step_latencies": [0.7398, 0.7463, 0.7467]}
+{"id": "intermediate_2100061", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5462962962962963, "step_latencies": [0.7391, 0.737, 0.7575]}
+{"id": "intermediate_2100062", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.32407407407407407, "step_latencies": [0.7371, 0.7362, 0.7355, 0.7389]}
+{"id": "intermediate_2100063", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.2777777777777778, "step_latencies": [0.7423, 0.7381, 0.744, 0.7393]}
+{"id": "intermediate_2100064", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.4212962962962963, "step_latencies": [0.6899, 0.7449, 0.7409, 0.7435, 0.7416]}
+{"id": "intermediate_2100065", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.2638888888888889, "step_latencies": [0.7395, 0.7398, 0.731]}
+{"id": "intermediate_2100066", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.09722222222222222, "step_latencies": [0.742, 0.7378, 0.7426, 0.743]}
+{"id": "intermediate_2100067", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.13425925925925927, "step_latencies": [0.7379, 0.7391, 0.7401]}
+{"id": "intermediate_2100068", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.09259259259259259, "step_latencies": [0.9057, 0.6848, 0.687, 0.6916]}
+{"id": "intermediate_2100069", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.2638888888888889, "step_latencies": [0.7405]}
+{"id": "intermediate_2100070", "preset": "intermediate", "result": "stuck", "moves": 6, "invalid": 3, "cleared": 0.4212962962962963, "step_latencies": [0.7393, 0.689, 0.7487, 0.7399, 0.7489, 0.7367]}
+{"id": "intermediate_2100071", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.3055555555555556, "step_latencies": [0.6927, 0.6913, 0.6958, 0.6941]}
+{"id": "intermediate_2100072", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.11574074074074074, "step_latencies": [0.6886, 0.7058, 0.6917]}
+{"id": "intermediate_2100073", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.2638888888888889, "step_latencies": [0.7427, 0.7455, 0.7369]}
+{"id": "intermediate_2100074", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.1111111111111111, "step_latencies": [0.7477, 0.7372]}
+{"id": "intermediate_2100075", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.2361111111111111, "step_latencies": [0.7413]}
+{"id": "intermediate_2100076", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.2638888888888889, "step_latencies": [0.6887, 0.7418, 0.7415, 0.741]}
+{"id": "intermediate_2100077", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.26851851851851855, "step_latencies": [0.7413, 0.6959, 0.6865, 0.6877, 0.6873]}
+{"id": "intermediate_2100078", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.2962962962962963, "step_latencies": [0.7353, 0.74, 0.739, 0.7461]}
+{"id": "intermediate_2100079", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.4398148148148148, "step_latencies": [0.7374, 0.7372, 0.7394]}
+{"id": "intermediate_2100080", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.5694444444444444, "step_latencies": [0.6837, 0.6885, 0.6848]}
+{"id": "intermediate_2100081", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.375, "step_latencies": [0.7499]}
+{"id": "intermediate_2100082", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.6157407407407407, "step_latencies": [0.7312, 0.7385, 0.7388, 0.7472, 0.7363]}
+{"id": "intermediate_2100083", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.47685185185185186, "step_latencies": [0.7404, 0.7346, 0.7415, 0.7414]}
+{"id": "intermediate_2100084", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.3472222222222222, "step_latencies": [0.6875]}
+{"id": "intermediate_2100085", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.24074074074074073, "step_latencies": [0.737, 0.7383, 0.7454]}
+{"id": "intermediate_2100086", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.24074074074074073, "step_latencies": [0.732, 0.7373, 0.7383, 0.7497]}
+{"id": "intermediate_2100087", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.5138888888888888, "step_latencies": [0.7381]}
+{"id": "intermediate_2100088", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.37962962962962965, "step_latencies": [0.7342]}
+{"id": "intermediate_2100089", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.36574074074074076, "step_latencies": [0.7421, 0.7375, 0.7357]}
+{"id": "intermediate_2100090", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.32407407407407407, "step_latencies": [0.7352, 0.7404, 0.7401]}
+{"id": "intermediate_2100091", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.5555555555555556, "step_latencies": [0.7496, 0.7362, 0.7392, 0.7375]}
+{"id": "intermediate_2100092", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.27314814814814814, "step_latencies": [0.7402]}
+{"id": "intermediate_2100093", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4166666666666667, "step_latencies": [0.7354]}
+{"id": "intermediate_2100094", "preset": "intermediate", "result": "stuck", "moves": 3, "invalid": 3, "cleared": 0.42592592592592593, "step_latencies": [0.7441, 0.7371, 0.7458]}
+{"id": "intermediate_2100095", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.27314814814814814, "step_latencies": [0.7341, 0.7441, 0.739, 0.7401]}
+{"id": "intermediate_2100096", "preset": "intermediate", "result": "stuck", "moves": 5, "invalid": 3, "cleared": 0.05092592592592592, "step_latencies": [0.6921, 0.6927, 0.6872, 0.6828, 0.6847]}
+{"id": "intermediate_2100097", "preset": "intermediate", "result": "mine", "moves": 1, "invalid": 0, "cleared": 0.4027777777777778, "step_latencies": [0.7405]}
+{"id": "intermediate_2100098", "preset": "intermediate", "result": "mine", "moves": 2, "invalid": 0, "cleared": 0.20833333333333334, "step_latencies": [0.7425, 0.691]}
+{"id": "intermediate_2100099", "preset": "intermediate", "result": "stuck", "moves": 4, "invalid": 3, "cleared": 0.35648148148148145, "step_latencies": [0.7307, 0.7199, 0.7331, 0.7371]}

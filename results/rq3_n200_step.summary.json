@@ -1,0 +1,18 @@
+{
+  "task": "step",
+  "n": 500,
+  "mean_latency_s": 0.7456092,
+  "outcomes": {
+    "safe": 0.208,
+    "lucky": 0.16,
+    "mine": 0.164,
+    "revealed": 0.468,
+    "off_board": 0.0,
+    "unparseable": 0.0
+  },
+  "action_accuracy": 0.208,
+  "action_accuracy_beginner": 0.19444444444444445,
+  "action_accuracy_intermediate": 0.2217741935483871,
+  "agent": "showui",
+  "model_dir": "checkpoints\\rq3_n200"
+}

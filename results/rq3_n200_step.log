@@ -1,0 +1,37 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+model: checkpoints\rq3_n200
+500 states, 500 to run
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+D:\VisionGameAgent\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  50/500 {"task": "step", "n": 50, "mean_latency_s": 0.771268, "outcomes": {"safe": 0.18, "lucky": 0.18, "mine": 0.26, "revealed": 0.38, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.18, "action_accuracy_beginner": 0.15384615384615385, "action_accuracy_intermediate": 0.20833333333333334}
+  100/500 {"task": "step", "n": 100, "mean_latency_s": 0.763098, "outcomes": {"safe": 0.22, "lucky": 0.16, "mine": 0.19, "revealed": 0.43, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.22, "action_accuracy_beginner": 0.2, "action_accuracy_intermediate": 0.24}
+  150/500 {"task": "step", "n": 150, "mean_latency_s": 0.7189493333333333, "outcomes": {"safe": 0.21333333333333335, "lucky": 0.18666666666666668, "mine": 0.16666666666666666, "revealed": 0.43333333333333335, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.21333333333333335, "action_accuracy_begin
+  200/500 {"task": "step", "n": 200, "mean_latency_s": 0.7275515, "outcomes": {"safe": 0.2, "lucky": 0.17, "mine": 0.175, "revealed": 0.455, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.2, "action_accuracy_beginner": 0.17647058823529413, "action_accuracy_intermediate": 0.22448979591836735}
+  250/500 {"task": "step", "n": 250, "mean_latency_s": 0.7354364, "outcomes": {"safe": 0.18, "lucky": 0.168, "mine": 0.176, "revealed": 0.476, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.18, "action_accuracy_beginner": 0.15873015873015872, "action_accuracy_intermediate": 0.20161290322580644}
+  300/500 {"task": "step", "n": 300, "mean_latency_s": 0.7402603333333333, "outcomes": {"safe": 0.19, "lucky": 0.15333333333333332, "mine": 0.17666666666666667, "revealed": 0.48, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.19, "action_accuracy_beginner": 0.1513157894736842, "action_accuracy_in
+  350/500 {"task": "step", "n": 350, "mean_latency_s": 0.7428491428571429, "outcomes": {"safe": 0.19428571428571428, "lucky": 0.15714285714285714, "mine": 0.1742857142857143, "revealed": 0.4742857142857143, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.19428571428571428, "action_accuracy_beginne
+  400/500 {"task": "step", "n": 400, "mean_latency_s": 0.74460925, "outcomes": {"safe": 0.205, "lucky": 0.16, "mine": 0.165, "revealed": 0.47, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.205, "action_accuracy_beginner": 0.1782178217821782, "action_accuracy_intermediate": 0.23232323232323232}
+  450/500 {"task": "step", "n": 450, "mean_latency_s": 0.7451948888888889, "outcomes": {"safe": 0.20666666666666667, "lucky": 0.15555555555555556, "mine": 0.15777777777777777, "revealed": 0.48, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.20666666666666667, "action_accuracy_beginner": 0.1885964
+  500/500 {"task": "step", "n": 500, "mean_latency_s": 0.7456092, "outcomes": {"safe": 0.208, "lucky": 0.16, "mine": 0.164, "revealed": 0.468, "off_board": 0.0, "unparseable": 0.0}, "action_accuracy": 0.208, "action_accuracy_beginner": 0.19444444444444445, "action_accuracy_intermediate": 0.2217741935483871}
+{
+  "task": "step",
+  "n": 500,
+  "mean_latency_s": 0.7456092,
+  "outcomes": {
+    "safe": 0.208,
+    "lucky": 0.16,
+    "mine": 0.164,
+    "revealed": 0.468,
+    "off_board": 0.0,
+    "unparseable": 0.0
+  },
+  "action_accuracy": 0.208,
+  "action_accuracy_beginner": 0.19444444444444445,
+  "action_accuracy_intermediate": 0.2217741935483871,
+  "agent": "showui",
+  "model_dir": "checkpoints\\rq3_n200"
+}

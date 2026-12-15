@@ -1,0 +1,11 @@
+{
+  "task": "ground",
+  "n": 500,
+  "mean_latency_s": 0.7244872,
+  "hit_rate": 0.006,
+  "unparseable": 0,
+  "hit_rate_beginner": 0.011904761904761904,
+  "hit_rate_intermediate": 0,
+  "agent": "showui",
+  "model_dir": "D:\\VisionGameAgent\\models\\ShowUI-2B"
+}

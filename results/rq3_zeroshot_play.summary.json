@@ -1,0 +1,25 @@
+{
+  "task": "play",
+  "n": 200,
+  "beginner": {
+    "games": 100,
+    "win_rate": 0,
+    "mine_rate": 0.11,
+    "stuck_rate": 0.89,
+    "mean_cleared": 0.6515492957746479,
+    "mean_moves": 2.97,
+    "invalid_per_move": 0.898989898989899
+  },
+  "intermediate": {
+    "games": 100,
+    "win_rate": 0,
+    "mine_rate": 0.1,
+    "stuck_rate": 0.9,
+    "mean_cleared": 0.3169444444444444,
+    "mean_moves": 3.09,
+    "invalid_per_move": 0.8737864077669902
+  },
+  "mean_step_latency_s": 0.7371660066006601,
+  "agent": "showui",
+  "model_dir": "D:\\VisionGameAgent\\models\\ShowUI-2B"
+}

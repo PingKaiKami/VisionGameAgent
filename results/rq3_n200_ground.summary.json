@@ -1,0 +1,11 @@
+{
+  "task": "ground",
+  "n": 500,
+  "mean_latency_s": 0.7355764,
+  "hit_rate": 0.014,
+  "unparseable": 0,
+  "hit_rate_beginner": 0.023809523809523808,
+  "hit_rate_intermediate": 0.004032258064516129,
+  "agent": "showui",
+  "model_dir": "checkpoints\\rq3_n200"
+}

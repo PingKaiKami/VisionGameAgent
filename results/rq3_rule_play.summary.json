@@ -1,0 +1,25 @@
+{
+  "task": "play",
+  "n": 200,
+  "beginner": {
+    "games": 100,
+    "win_rate": 0.96,
+    "mine_rate": 0.04,
+    "stuck_rate": 0,
+    "mean_cleared": 0.9981690140845071,
+    "mean_moves": 16.28,
+    "invalid_per_move": 0.0
+  },
+  "intermediate": {
+    "games": 100,
+    "win_rate": 0.81,
+    "mine_rate": 0.19,
+    "stuck_rate": 0,
+    "mean_cleared": 0.9726388888888889,
+    "mean_moves": 75.48,
+    "invalid_per_move": 0.0
+  },
+  "mean_step_latency_s": 0.016484023539668703,
+  "agent": "rule",
+  "model_dir": null
+}

@@ -1,0 +1,18 @@
+{
+  "task": "step",
+  "n": 500,
+  "mean_latency_s": 0.7192096,
+  "outcomes": {
+    "safe": 0.048,
+    "lucky": 0.046,
+    "mine": 0.174,
+    "revealed": 0.732,
+    "off_board": 0.0,
+    "unparseable": 0.0
+  },
+  "action_accuracy": 0.048,
+  "action_accuracy_beginner": 0.06349206349206349,
+  "action_accuracy_intermediate": 0.03225806451612903,
+  "agent": "showui",
+  "model_dir": "D:\\VisionGameAgent\\models\\ShowUI-2B"
+}
