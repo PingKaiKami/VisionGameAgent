@@ -1,0 +1,6 @@
+{"event": "ready", "hwnd": 8326500, "t": 1797362365.153556}
+{"event": "new", "game": "hard-3000000-on-0-0", "preset": "hard", "seed": 3000000, "style": "default", "transition_ms": [0, 0], "t": 1797362365.6270134}
+{"event": "click", "game": "hard-3000000-on-0-0", "px": 768, "py": 458, "result": "hit", "target": "green circle", "clicked": null, "found": 1, "lives": 3, "t": 1797362367.361226}
+{"event": "click", "game": "hard-3000000-on-0-0", "px": 120, "py": 136, "result": "hit", "target": "red triangle", "clicked": null, "found": 2, "lives": 3, "t": 1797362367.9883595}
+{"event": "click", "game": "hard-3000000-on-0-0", "px": 498, "py": 288, "result": "hit", "target": "red hexagon", "clicked": null, "found": 3, "lives": 3, "t": 1797362368.5723054}
+{"event": "click", "game": "hard-3000000-on-0-0", "px": 546, "py": 480, "result": "hit", "target": "red circle", "clicked": null, "found": 4, "lives": 3, "t": 1797362369.1717987}

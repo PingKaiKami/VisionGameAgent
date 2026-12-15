@@ -1,0 +1,128 @@
+[
+ {
+  "drill": "focus",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "foreground: foreground window is 'RQ4 drill intruder', not the game",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "focus",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "foreground: foreground window is 'RQ4 drill intruder', not the game",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "focus",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "foreground: foreground window is 'RQ4 drill intruder', not the game",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "mouse",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "user_moved_mouse: mouse moved from (674, 631) to (1800, 1000) by someone else",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "mouse",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "user_moved_mouse: mouse moved from (674, 631) to (1800, 1000) by someone else",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "mouse",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "user_moved_mouse: mouse moved from (674, 631) to (1800, 1000) by someone else",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "mouse",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "user_moved_mouse: mouse moved from (674, 631) to (1800, 1000) by someone else",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "mouse",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "user_moved_mouse: mouse moved from (674, 631) to (1800, 1000) by someone else",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "corner",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "corner: mouse in screen corner at (2559, 1439): aborting",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "corner",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "corner: mouse in screen corner at (2559, 1439): aborting",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "corner",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 0,
+  "hits_after_disturbance": 0,
+  "abort": "corner: mouse in screen corner at (2559, 1439): aborting",
+  "agent_exit": 1,
+  "games_finished": 1
+ },
+ {
+  "drill": "move",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 26,
+  "hits_after_disturbance": 26,
+  "abort": null,
+  "agent_exit": 0,
+  "games_finished": 6
+ },
+ {
+  "drill": "move",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 26,
+  "hits_after_disturbance": 26,
+  "abort": null,
+  "agent_exit": 0,
+  "games_finished": 6
+ },
+ {
+  "drill": "move",
+  "clicks_before": 4,
+  "clicks_after_disturbance": 26,
+  "hits_after_disturbance": 26,
+  "abort": null,
+  "agent_exit": 0,
+  "games_finished": 6
+ }
+]

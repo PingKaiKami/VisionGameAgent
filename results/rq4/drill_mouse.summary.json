@@ -1,0 +1,26 @@
+{
+ "verify=on transition=0-0": {
+  "games": 1,
+  "safety_aborts": 1,
+  "win_rate": 0,
+  "mean_found": 4,
+  "clicks": 4,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": null
+ },
+ "verify=on transition=0-0 hard": {
+  "games": 1,
+  "safety_aborts": 1,
+  "win_rate": 0,
+  "mean_found": 4,
+  "clicks": 4,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": null
+ }
+}

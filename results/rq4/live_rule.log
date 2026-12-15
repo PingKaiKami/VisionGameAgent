@@ -1,0 +1,362 @@
+{"game": "easy-3000000-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000000-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000000-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000000-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000001-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000001-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000001-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000001-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000002-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000002-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000002-off-300-900", "won": false, "found": 4, "clicks": 9, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000002-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000003-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000003-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000003-off-300-900", "won": true, "found": 5, "clicks": 12, "misses": 2, "ignored": 4, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000003-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000004-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000004-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000004-off-300-900", "won": false, "found": 4, "clicks": 9, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000004-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000005-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000005-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000005-off-300-900", "won": false, "found": 4, "clicks": 8, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000005-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000006-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000006-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000006-off-300-900", "won": false, "found": 3, "clicks": 9, "misses": 3, "ignored": 3, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000006-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000007-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000007-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000007-off-300-900", "won": false, "found": 4, "clicks": 10, "misses": 3, "ignored": 3, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000007-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000008-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000008-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000008-off-300-900", "won": true, "found": 5, "clicks": 11, "misses": 2, "ignored": 4, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000008-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000009-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000009-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000009-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "easy-3000009-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000000-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000000-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000000-off-300-900", "won": true, "found": 5, "clicks": 11, "misses": 1, "ignored": 5, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000000-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000001-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000001-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000001-off-300-900", "won": false, "found": 4, "clicks": 10, "misses": 3, "ignored": 3, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000001-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000002-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000002-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000002-off-300-900", "won": false, "found": 3, "clicks": 7, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000002-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000003-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000003-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000003-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000003-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000004-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000004-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000004-off-300-900", "won": false, "found": 3, "clicks": 7, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000004-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000005-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000005-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000005-off-300-900", "won": false, "found": 4, "clicks": 8, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000005-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000006-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000006-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000006-off-300-900", "won": false, "found": 3, "clicks": 9, "misses": 3, "ignored": 3, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000006-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000007-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000007-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000007-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000007-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000008-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000008-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000008-off-300-900", "won": true, "found": 5, "clicks": 11, "misses": 2, "ignored": 4, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000008-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000009-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000009-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000009-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "medium-3000009-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000000-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000000-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000000-off-300-900", "won": false, "found": 3, "clicks": 7, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000000-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000001-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000001-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000001-off-300-900", "won": true, "found": 5, "clicks": 12, "misses": 2, "ignored": 4, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000001-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000002-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000002-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000002-off-300-900", "won": false, "found": 3, "clicks": 7, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000002-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000003-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000003-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000003-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000003-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000004-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000004-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000004-off-300-900", "won": false, "found": 3, "clicks": 7, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000004-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000005-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000005-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000005-off-300-900", "won": false, "found": 4, "clicks": 8, "misses": 3, "ignored": 1, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000005-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000006-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000006-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000006-off-300-900", "won": false, "found": 4, "clicks": 11, "misses": 3, "ignored": 4, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000006-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000007-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000007-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000007-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000007-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000008-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000008-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000008-off-300-900", "won": false, "found": 4, "clicks": 9, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000008-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000009-off-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000009-on-0-0", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000009-off-300-900", "won": false, "found": 3, "clicks": 8, "misses": 3, "ignored": 2, "dry_hit": null, "safety_abort": null}
+{"game": "hard-3000009-on-300-900", "won": true, "found": 5, "clicks": 5, "misses": 0, "ignored": 0, "dry_hit": null, "safety_abort": null}
+{
+ "verify=off transition=0-0": {
+  "games": 30,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 150,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.4049629000001005,
+  "model_s_median": 0.041441600002144696,
+  "capture_s_median": 0.011146849999931874
+ },
+ "verify=off transition=0-0 easy": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.3925408499999321,
+  "model_s_median": 0.029001949998928467,
+  "capture_s_median": 0.010548449998168508
+ },
+ "verify=off transition=0-0 medium": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.4033157499980007,
+  "model_s_median": 0.03824059999897145,
+  "capture_s_median": 0.01111404999755905
+ },
+ "verify=off transition=0-0 hard": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.4164096000022255,
+  "model_s_median": 0.05059399999663583,
+  "capture_s_median": 0.011815300000307616
+ },
+ "verify=off transition=300-900": {
+  "games": 30,
+  "safety_aborts": 0,
+  "win_rate": 0.16666666666666666,
+  "mean_found": 3.6333333333333333,
+  "clicks": 264,
+  "misses": 84,
+  "ignored": 69,
+  "after_over": 2,
+  "click_accuracy": 0.4128787878787879,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.4036966999992728,
+  "model_s_median": 0.03878419999819016,
+  "capture_s_median": 0.011038249998819083
+ },
+ "verify=off transition=300-900 easy": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 0.2,
+  "mean_found": 3.8,
+  "clicks": 92,
+  "misses": 28,
+  "ignored": 25,
+  "after_over": 1,
+  "click_accuracy": 0.41304347826086957,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.3814301999991585,
+  "model_s_median": 0.027835650002089096,
+  "capture_s_median": 0.010644199999660486
+ },
+ "verify=off transition=300-900 medium": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 0.2,
+  "mean_found": 3.6,
+  "clicks": 87,
+  "misses": 27,
+  "ignored": 24,
+  "after_over": 0,
+  "click_accuracy": 0.41379310344827586,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.4055152000000817,
+  "model_s_median": 0.03958229999989271,
+  "capture_s_median": 0.011286100001598243
+ },
+ "verify=off transition=300-900 hard": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 0.1,
+  "mean_found": 3.5,
+  "clicks": 85,
+  "misses": 29,
+  "ignored": 20,
+  "after_over": 1,
+  "click_accuracy": 0.4117647058823529,
+  "verify_s_median": null,
+  "decision_to_click_s_median": 0.4223442000002251,
+  "model_s_median": 0.0572771000006469,
+  "capture_s_median": 0.011138200003188103
+ },
+ "verify=on transition=0-0": {
+  "games": 30,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 150,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.1270512500013865,
+  "decision_to_click_s_median": 0.4109944500014535,
+  "model_s_median": 0.047175049996440066,
+  "capture_s_median": 0.009339349999208935
+ },
+ "verify=on transition=0-0 easy": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.12691224999798578,
+  "decision_to_click_s_median": 0.39915785000266624,
+  "model_s_median": 0.03282395000132965,
+  "capture_s_median": 0.009776700000657002
+ },
+ "verify=on transition=0-0 medium": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.12781249999898137,
+  "decision_to_click_s_median": 0.42065555000226595,
+  "model_s_median": 0.05701720000070054,
+  "capture_s_median": 0.009702250001282664
+ },
+ "verify=on transition=0-0 hard": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.1270512500013865,
+  "decision_to_click_s_median": 0.42888590000075055,
+  "model_s_median": 0.06940689999828464,
+  "capture_s_median": 0.008640250001917593
+ },
+ "verify=on transition=300-900": {
+  "games": 30,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 150,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.6950136499945074,
+  "decision_to_click_s_median": 0.4146720999997342,
+  "model_s_median": 0.04693509999924572,
+  "capture_s_median": 0.009646700000303099
+ },
+ "verify=on transition=300-900 easy": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.6745452499999374,
+  "decision_to_click_s_median": 0.3932683499988343,
+  "model_s_median": 0.028701300001557684,
+  "capture_s_median": 0.009363849996589124
+ },
+ "verify=on transition=300-900 medium": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.6795004499945207,
+  "decision_to_click_s_median": 0.4068106499980786,
+  "model_s_median": 0.043400649999966845,
+  "capture_s_median": 0.009791599997697631
+ },
+ "verify=on transition=300-900 hard": {
+  "games": 10,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 50,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.6981482999945001,
+  "decision_to_click_s_median": 0.43876019999879645,
+  "model_s_median": 0.0788475000008475,
+  "capture_s_median": 0.009704700001748279
+ }
+}

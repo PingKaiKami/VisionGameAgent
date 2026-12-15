@@ -1,0 +1,598 @@
+{"event": "ready", "hwnd": 4067174, "t": 1797360953.1732879}
+{"event": "new", "game": "easy-3000000-off-0-0", "preset": "easy", "seed": 3000000, "style": "default", "transition_ms": [0, 0], "t": 1797360953.728703}
+{"event": "click", "game": "easy-3000000-off-0-0", "px": 408, "py": 108, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 2, "t": 1797360955.5083392}
+{"event": "click", "game": "easy-3000000-off-0-0", "px": 408, "py": 108, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 1, "t": 1797360956.4854712}
+{"event": "click", "game": "easy-3000000-off-0-0", "px": 408, "py": 108, "result": "lose", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 0, "t": 1797360957.474779}
+{"event": "new", "game": "easy-3000000-on-0-0", "preset": "easy", "seed": 3000000, "style": "default", "transition_ms": [0, 0], "t": 1797360958.6466308}
+{"event": "click", "game": "easy-3000000-on-0-0", "px": 408, "py": 108, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 2, "t": 1797360959.8803837}
+{"event": "click", "game": "easy-3000000-on-0-0", "px": 392, "py": 108, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 1, "t": 1797360960.891906}
+{"event": "click", "game": "easy-3000000-on-0-0", "px": 392, "py": 114, "result": "lose", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 0, "t": 1797360961.891402}
+{"event": "new", "game": "easy-3000000-off-300-900", "preset": "easy", "seed": 3000000, "style": "default", "transition_ms": [300, 900], "t": 1797360963.077138}
+{"event": "click", "game": "easy-3000000-off-300-900", "px": 408, "py": 108, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 2, "t": 1797360964.2796032}
+{"event": "click", "game": "easy-3000000-off-300-900", "px": 408, "py": 108, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 1, "t": 1797360965.2751079}
+{"event": "click", "game": "easy-3000000-off-300-900", "px": 408, "py": 108, "result": "lose", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 0, "t": 1797360966.2639594}
+{"event": "new", "game": "easy-3000000-on-300-900", "preset": "easy", "seed": 3000000, "style": "default", "transition_ms": [300, 900], "t": 1797360967.427558}
+{"event": "click", "game": "easy-3000000-on-300-900", "px": 408, "py": 114, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 2, "t": 1797360968.6694236}
+{"event": "click", "game": "easy-3000000-on-300-900", "px": 400, "py": 114, "result": "miss", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 1, "t": 1797360969.6237974}
+{"event": "click", "game": "easy-3000000-on-300-900", "px": 400, "py": 114, "result": "lose", "target": "brown hexagon", "clicked": null, "found": 0, "lives": 0, "t": 1797360970.6079054}
+{"event": "new", "game": "easy-3000001-off-0-0", "preset": "easy", "seed": 3000001, "style": "default", "transition_ms": [0, 0], "t": 1797360971.8928418}
+{"event": "click", "game": "easy-3000001-off-0-0", "px": 88, "py": 402, "result": "hit", "target": "brown star", "clicked": null, "found": 1, "lives": 3, "t": 1797360973.0969079}
+{"event": "click", "game": "easy-3000001-off-0-0", "px": 584, "py": 342, "result": "hit", "target": "pink arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797360974.090875}
+{"event": "click", "game": "easy-3000001-off-0-0", "px": 152, "py": 168, "result": "miss", "target": "orange diamond", "clicked": "yellow triangle", "found": 2, "lives": 2, "t": 1797360975.085331}
+{"event": "click", "game": "easy-3000001-off-0-0", "px": 152, "py": 168, "result": "miss", "target": "orange diamond", "clicked": "yellow triangle", "found": 2, "lives": 1, "t": 1797360976.0793192}
+{"event": "click", "game": "easy-3000001-off-0-0", "px": 104, "py": 180, "result": "lose", "target": "orange diamond", "clicked": null, "found": 2, "lives": 0, "t": 1797360977.0249012}
+{"event": "new", "game": "easy-3000001-on-0-0", "preset": "easy", "seed": 3000001, "style": "default", "transition_ms": [0, 0], "t": 1797360978.193798}
+{"event": "click", "game": "easy-3000001-on-0-0", "px": 88, "py": 402, "result": "hit", "target": "brown star", "clicked": null, "found": 1, "lives": 3, "t": 1797360979.45201}
+{"event": "click", "game": "easy-3000001-on-0-0", "px": 584, "py": 342, "result": "hit", "target": "pink arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797360980.4799101}
+{"event": "click", "game": "easy-3000001-on-0-0", "px": 152, "py": 168, "result": "miss", "target": "orange diamond", "clicked": "yellow triangle", "found": 2, "lives": 2, "t": 1797360981.5077581}
+{"event": "click", "game": "easy-3000001-on-0-0", "px": 104, "py": 162, "result": "miss", "target": "orange diamond", "clicked": null, "found": 2, "lives": 1, "t": 1797360982.5906532}
+{"event": "click", "game": "easy-3000001-on-0-0", "px": 104, "py": 168, "result": "lose", "target": "orange diamond", "clicked": null, "found": 2, "lives": 0, "t": 1797360983.5962522}
+{"event": "new", "game": "easy-3000001-off-300-900", "preset": "easy", "seed": 3000001, "style": "default", "transition_ms": [300, 900], "t": 1797360984.7745156}
+{"event": "click", "game": "easy-3000001-off-300-900", "px": 88, "py": 402, "result": "hit", "target": "brown star", "clicked": null, "found": 1, "lives": 3, "t": 1797360986.0358865}
+{"event": "click", "game": "easy-3000001-off-300-900", "px": 88, "py": 396, "result": "miss", "target": "pink arrow", "clicked": null, "found": 1, "lives": 2, "t": 1797360987.102291}
+{"event": "click", "game": "easy-3000001-off-300-900", "px": 584, "py": 342, "result": "hit", "target": "pink arrow", "clicked": null, "found": 2, "lives": 2, "t": 1797360988.0971382}
+{"event": "click", "game": "easy-3000001-off-300-900", "px": 584, "py": 336, "result": "miss", "target": "orange diamond", "clicked": null, "found": 2, "lives": 1, "t": 1797360989.1074169}
+{"event": "click", "game": "easy-3000001-off-300-900", "px": 104, "py": 180, "result": "lose", "target": "orange diamond", "clicked": null, "found": 2, "lives": 0, "t": 1797360990.0524626}
+{"event": "new", "game": "easy-3000001-on-300-900", "preset": "easy", "seed": 3000001, "style": "default", "transition_ms": [300, 900], "t": 1797360991.212686}
+{"event": "click", "game": "easy-3000001-on-300-900", "px": 88, "py": 402, "result": "hit", "target": "brown star", "clicked": null, "found": 1, "lives": 3, "t": 1797360992.4634407}
+{"event": "click", "game": "easy-3000001-on-300-900", "px": 584, "py": 342, "result": "hit", "target": "pink arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797360994.0573432}
+{"event": "click", "game": "easy-3000001-on-300-900", "px": 152, "py": 168, "result": "miss", "target": "orange diamond", "clicked": "yellow triangle", "found": 2, "lives": 2, "t": 1797360995.707156}
+{"event": "click", "game": "easy-3000001-on-300-900", "px": 104, "py": 162, "result": "miss", "target": "orange diamond", "clicked": null, "found": 2, "lives": 1, "t": 1797360996.7357924}
+{"event": "click", "game": "easy-3000001-on-300-900", "px": 104, "py": 162, "result": "lose", "target": "orange diamond", "clicked": null, "found": 2, "lives": 0, "t": 1797360997.758076}
+{"event": "new", "game": "easy-3000002-off-0-0", "preset": "easy", "seed": 3000002, "style": "default", "transition_ms": [0, 0], "t": 1797360999.057998}
+{"event": "click", "game": "easy-3000002-off-0-0", "px": 400, "py": 486, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361000.213395}
+{"event": "click", "game": "easy-3000002-off-0-0", "px": 272, "py": 408, "result": "hit", "target": "red circle", "clicked": null, "found": 2, "lives": 3, "t": 1797361001.1909096}
+{"event": "click", "game": "easy-3000002-off-0-0", "px": 624, "py": 294, "result": "hit", "target": "brown star", "clicked": null, "found": 3, "lives": 3, "t": 1797361002.1299577}
+{"event": "click", "game": "easy-3000002-off-0-0", "px": 376, "py": 210, "result": "hit", "target": "purple circle", "clicked": null, "found": 4, "lives": 3, "t": 1797361003.129164}
+{"event": "click", "game": "easy-3000002-off-0-0", "px": 424, "py": 276, "result": "win", "target": "pink square", "clicked": null, "found": 5, "lives": 3, "t": 1797361004.1134245}
+{"event": "new", "game": "easy-3000002-on-0-0", "preset": "easy", "seed": 3000002, "style": "default", "transition_ms": [0, 0], "t": 1797361005.2632272}
+{"event": "click", "game": "easy-3000002-on-0-0", "px": 400, "py": 486, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361006.3410084}
+{"event": "click", "game": "easy-3000002-on-0-0", "px": 272, "py": 408, "result": "hit", "target": "red circle", "clicked": null, "found": 2, "lives": 3, "t": 1797361007.3468235}
+{"event": "click", "game": "easy-3000002-on-0-0", "px": 624, "py": 294, "result": "hit", "target": "brown star", "clicked": null, "found": 3, "lives": 3, "t": 1797361008.351708}
+{"event": "click", "game": "easy-3000002-on-0-0", "px": 376, "py": 210, "result": "hit", "target": "purple circle", "clicked": null, "found": 4, "lives": 3, "t": 1797361009.3577454}
+{"event": "click", "game": "easy-3000002-on-0-0", "px": 424, "py": 276, "result": "win", "target": "pink square", "clicked": null, "found": 5, "lives": 3, "t": 1797361010.3577876}
+{"event": "new", "game": "easy-3000002-off-300-900", "preset": "easy", "seed": 3000002, "style": "default", "transition_ms": [300, 900], "t": 1797361011.5502994}
+{"event": "click", "game": "easy-3000002-off-300-900", "px": 400, "py": 486, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361012.767639}
+{"event": "click", "game": "easy-3000002-off-300-900", "px": 400, "py": 486, "result": "miss", "target": "red circle", "clicked": null, "found": 1, "lives": 2, "t": 1797361013.7239838}
+{"event": "click", "game": "easy-3000002-off-300-900", "px": 280, "py": 408, "result": "hit", "target": "red circle", "clicked": null, "found": 2, "lives": 2, "t": 1797361014.729584}
+{"event": "click", "game": "easy-3000002-off-300-900", "px": 280, "py": 408, "result": "miss", "target": "brown star", "clicked": null, "found": 2, "lives": 1, "t": 1797361015.729931}
+{"event": "click", "game": "easy-3000002-off-300-900", "px": 624, "py": 294, "result": "hit", "target": "brown star", "clicked": null, "found": 3, "lives": 1, "t": 1797361016.7353334}
+{"event": "click", "game": "easy-3000002-off-300-900", "px": 624, "py": 294, "result": "lose", "target": "purple circle", "clicked": null, "found": 3, "lives": 0, "t": 1797361017.740633}
+{"event": "new", "game": "easy-3000002-on-300-900", "preset": "easy", "seed": 3000002, "style": "default", "transition_ms": [300, 900], "t": 1797361018.9003084}
+{"event": "click", "game": "easy-3000002-on-300-900", "px": 400, "py": 486, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361020.0786123}
+{"event": "click", "game": "easy-3000002-on-300-900", "px": 280, "py": 408, "result": "hit", "target": "red circle", "clicked": null, "found": 2, "lives": 3, "t": 1797361021.423494}
+{"event": "click", "game": "easy-3000002-on-300-900", "px": 624, "py": 294, "result": "hit", "target": "brown star", "clicked": null, "found": 3, "lives": 3, "t": 1797361022.929499}
+{"event": "click", "game": "easy-3000002-on-300-900", "px": 376, "py": 210, "result": "hit", "target": "purple circle", "clicked": null, "found": 4, "lives": 3, "t": 1797361024.706441}
+{"event": "click", "game": "easy-3000002-on-300-900", "px": 424, "py": 276, "result": "win", "target": "pink square", "clicked": null, "found": 5, "lives": 3, "t": 1797361026.1075056}
+{"event": "new", "game": "easy-3000003-off-0-0", "preset": "easy", "seed": 3000003, "style": "default", "transition_ms": [0, 0], "t": 1797361027.7443027}
+{"event": "click", "game": "easy-3000003-off-0-0", "px": 96, "py": 522, "result": "hit", "target": "orange cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361029.1064076}
+{"event": "click", "game": "easy-3000003-off-0-0", "px": 296, "py": 474, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361030.112875}
+{"event": "click", "game": "easy-3000003-off-0-0", "px": 608, "py": 342, "result": "hit", "target": "blue cross", "clicked": null, "found": 3, "lives": 3, "t": 1797361031.196495}
+{"event": "click", "game": "easy-3000003-off-0-0", "px": 224, "py": 456, "result": "hit", "target": "purple arrow", "clicked": null, "found": 4, "lives": 3, "t": 1797361032.1964724}
+{"event": "click", "game": "easy-3000003-off-0-0", "px": 192, "py": 294, "result": "win", "target": "blue circle", "clicked": null, "found": 5, "lives": 3, "t": 1797361033.1959713}
+{"event": "new", "game": "easy-3000003-on-0-0", "preset": "easy", "seed": 3000003, "style": "default", "transition_ms": [0, 0], "t": 1797361034.3697941}
+{"event": "click", "game": "easy-3000003-on-0-0", "px": 96, "py": 522, "result": "hit", "target": "orange cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361035.634444}
+{"event": "click", "game": "easy-3000003-on-0-0", "px": 296, "py": 474, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361036.6454298}
+{"event": "click", "game": "easy-3000003-on-0-0", "px": 608, "py": 342, "result": "hit", "target": "blue cross", "clicked": null, "found": 3, "lives": 3, "t": 1797361037.6514506}
+{"event": "click", "game": "easy-3000003-on-0-0", "px": 224, "py": 456, "result": "hit", "target": "purple arrow", "clicked": null, "found": 4, "lives": 3, "t": 1797361038.6622453}
+{"event": "click", "game": "easy-3000003-on-0-0", "px": 192, "py": 294, "result": "win", "target": "blue circle", "clicked": null, "found": 5, "lives": 3, "t": 1797361039.6904454}
+{"event": "new", "game": "easy-3000003-off-300-900", "preset": "easy", "seed": 3000003, "style": "default", "transition_ms": [300, 900], "t": 1797361040.877988}
+{"event": "click", "game": "easy-3000003-off-300-900", "px": 96, "py": 522, "result": "hit", "target": "orange cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361042.14564}
+{"event": "click", "game": "easy-3000003-off-300-900", "px": 96, "py": 534, "result": "miss", "target": "yellow arrow", "clicked": null, "found": 1, "lives": 2, "t": 1797361043.145594}
+{"event": "click", "game": "easy-3000003-off-300-900", "px": 296, "py": 474, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 2, "t": 1797361044.1513174}
+{"event": "click", "game": "easy-3000003-off-300-900", "px": 280, "py": 468, "result": "miss", "target": "blue cross", "clicked": null, "found": 2, "lives": 1, "t": 1797361045.15679}
+{"event": "click", "game": "easy-3000003-off-300-900", "px": 608, "py": 342, "result": "hit", "target": "blue cross", "clicked": null, "found": 3, "lives": 1, "t": 1797361046.1626098}
+{"event": "click", "game": "easy-3000003-off-300-900", "px": 600, "py": 342, "result": "lose", "target": "purple arrow", "clicked": null, "found": 3, "lives": 0, "t": 1797361047.1797397}
+{"event": "new", "game": "easy-3000003-on-300-900", "preset": "easy", "seed": 3000003, "style": "default", "transition_ms": [300, 900], "t": 1797361048.3474405}
+{"event": "click", "game": "easy-3000003-on-300-900", "px": 96, "py": 522, "result": "hit", "target": "orange cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361049.6457646}
+{"event": "click", "game": "easy-3000003-on-300-900", "px": 296, "py": 474, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361051.513288}
+{"event": "click", "game": "easy-3000003-on-300-900", "px": 608, "py": 342, "result": "hit", "target": "blue cross", "clicked": null, "found": 3, "lives": 3, "t": 1797361052.9739654}
+{"event": "click", "game": "easy-3000003-on-300-900", "px": 224, "py": 456, "result": "hit", "target": "purple arrow", "clicked": null, "found": 4, "lives": 3, "t": 1797361054.6957874}
+{"event": "click", "game": "easy-3000003-on-300-900", "px": 192, "py": 294, "result": "win", "target": "blue circle", "clicked": null, "found": 5, "lives": 3, "t": 1797361056.173667}
+{"event": "new", "game": "easy-3000004-off-0-0", "preset": "easy", "seed": 3000004, "style": "default", "transition_ms": [0, 0], "t": 1797361057.8619163}
+{"event": "click", "game": "easy-3000004-off-0-0", "px": 424, "py": 228, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361059.0504634}
+{"event": "click", "game": "easy-3000004-off-0-0", "px": 424, "py": 228, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361060.0460668}
+{"event": "click", "game": "easy-3000004-off-0-0", "px": 424, "py": 228, "result": "lose", "target": "blue diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361061.0511856}
+{"event": "new", "game": "easy-3000004-on-0-0", "preset": "easy", "seed": 3000004, "style": "default", "transition_ms": [0, 0], "t": 1797361062.2028518}
+{"event": "click", "game": "easy-3000004-on-0-0", "px": 424, "py": 228, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361063.456903}
+{"event": "click", "game": "easy-3000004-on-0-0", "px": 416, "py": 222, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361064.4792845}
+{"event": "click", "game": "easy-3000004-on-0-0", "px": 416, "py": 222, "result": "lose", "target": "blue diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361065.5007186}
+{"event": "new", "game": "easy-3000004-off-300-900", "preset": "easy", "seed": 3000004, "style": "default", "transition_ms": [300, 900], "t": 1797361066.6858857}
+{"event": "click", "game": "easy-3000004-off-300-900", "px": 424, "py": 228, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361067.9287343}
+{"event": "click", "game": "easy-3000004-off-300-900", "px": 424, "py": 228, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361068.940644}
+{"event": "click", "game": "easy-3000004-off-300-900", "px": 424, "py": 228, "result": "lose", "target": "blue diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361069.9451034}
+{"event": "new", "game": "easy-3000004-on-300-900", "preset": "easy", "seed": 3000004, "style": "default", "transition_ms": [300, 900], "t": 1797361071.1067889}
+{"event": "click", "game": "easy-3000004-on-300-900", "px": 424, "py": 228, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361072.3629808}
+{"event": "click", "game": "easy-3000004-on-300-900", "px": 416, "py": 222, "result": "miss", "target": "blue diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361073.4015474}
+{"event": "click", "game": "easy-3000004-on-300-900", "px": 416, "py": 222, "result": "lose", "target": "blue diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361074.4344523}
+{"event": "new", "game": "easy-3000005-off-0-0", "preset": "easy", "seed": 3000005, "style": "default", "transition_ms": [0, 0], "t": 1797361075.7584643}
+{"event": "click", "game": "easy-3000005-off-0-0", "px": 648, "py": 360, "result": "miss", "target": "yellow triangle", "clicked": "yellow arrow", "found": 0, "lives": 2, "t": 1797361077.017714}
+{"event": "click", "game": "easy-3000005-off-0-0", "px": 480, "py": 366, "result": "hit", "target": "yellow triangle", "clicked": null, "found": 1, "lives": 2, "t": 1797361077.974068}
+{"event": "click", "game": "easy-3000005-off-0-0", "px": 488, "py": 108, "result": "hit", "target": "green moon", "clicked": null, "found": 2, "lives": 2, "t": 1797361078.9845808}
+{"event": "click", "game": "easy-3000005-off-0-0", "px": 648, "py": 360, "result": "miss", "target": "orange hexagon", "clicked": "yellow arrow", "found": 2, "lives": 1, "t": 1797361079.9452448}
+{"event": "click", "game": "easy-3000005-off-0-0", "px": 344, "py": 396, "result": "hit", "target": "orange hexagon", "clicked": null, "found": 3, "lives": 1, "t": 1797361080.9569714}
+{"event": "click", "game": "easy-3000005-off-0-0", "px": 160, "py": 324, "result": "hit", "target": "red diamond", "clicked": null, "found": 4, "lives": 1, "t": 1797361081.917758}
+{"event": "click", "game": "easy-3000005-off-0-0", "px": 328, "py": 198, "result": "lose", "target": "green heart", "clicked": "green circle", "found": 4, "lives": 0, "t": 1797361082.9288023}
+{"event": "new", "game": "easy-3000005-on-0-0", "preset": "easy", "seed": 3000005, "style": "default", "transition_ms": [0, 0], "t": 1797361084.0778635}
+{"event": "click", "game": "easy-3000005-on-0-0", "px": 480, "py": 366, "result": "hit", "target": "yellow triangle", "clicked": null, "found": 1, "lives": 3, "t": 1797361085.318232}
+{"event": "click", "game": "easy-3000005-on-0-0", "px": 488, "py": 108, "result": "hit", "target": "green moon", "clicked": null, "found": 2, "lives": 3, "t": 1797361086.3291295}
+{"event": "click", "game": "easy-3000005-on-0-0", "px": 648, "py": 360, "result": "miss", "target": "orange hexagon", "clicked": "yellow arrow", "found": 2, "lives": 2, "t": 1797361087.296049}
+{"event": "click", "game": "easy-3000005-on-0-0", "px": 336, "py": 396, "result": "hit", "target": "orange hexagon", "clicked": null, "found": 3, "lives": 2, "t": 1797361088.3336756}
+{"event": "click", "game": "easy-3000005-on-0-0", "px": 168, "py": 324, "result": "hit", "target": "red diamond", "clicked": null, "found": 4, "lives": 2, "t": 1797361089.3403122}
+{"event": "click", "game": "easy-3000005-on-0-0", "px": 328, "py": 198, "result": "miss", "target": "green heart", "clicked": "green circle", "found": 4, "lives": 1, "t": 1797361090.379364}
+{"event": "click", "game": "easy-3000005-on-0-0", "px": 336, "py": 186, "result": "lose", "target": "green heart", "clicked": "green circle", "found": 4, "lives": 0, "t": 1797361091.389959}
+{"event": "new", "game": "easy-3000005-off-300-900", "preset": "easy", "seed": 3000005, "style": "default", "transition_ms": [300, 900], "t": 1797361092.5861957}
+{"event": "click", "game": "easy-3000005-off-300-900", "px": 480, "py": 366, "result": "hit", "target": "yellow triangle", "clicked": null, "found": 1, "lives": 3, "t": 1797361093.7677298}
+{"event": "click", "game": "easy-3000005-off-300-900", "px": 648, "py": 360, "result": "miss", "target": "green moon", "clicked": "yellow arrow", "found": 1, "lives": 2, "t": 1797361094.7346246}
+{"event": "click", "game": "easy-3000005-off-300-900", "px": 488, "py": 108, "result": "hit", "target": "green moon", "clicked": null, "found": 2, "lives": 2, "t": 1797361095.7344263}
+{"event": "click", "game": "easy-3000005-off-300-900", "px": 488, "py": 108, "result": "miss", "target": "orange hexagon", "clicked": null, "found": 2, "lives": 1, "t": 1797361096.7397335}
+{"event": "click", "game": "easy-3000005-off-300-900", "px": 344, "py": 396, "result": "hit", "target": "orange hexagon", "clicked": null, "found": 3, "lives": 1, "t": 1797361097.7623212}
+{"event": "click", "game": "easy-3000005-off-300-900", "px": 648, "py": 360, "result": "lose", "target": "red diamond", "clicked": "yellow arrow", "found": 3, "lives": 0, "t": 1797361098.7011423}
+{"event": "new", "game": "easy-3000005-on-300-900", "preset": "easy", "seed": 3000005, "style": "default", "transition_ms": [300, 900], "t": 1797361099.8653617}
+{"event": "click", "game": "easy-3000005-on-300-900", "px": 480, "py": 366, "result": "hit", "target": "yellow triangle", "clicked": null, "found": 1, "lives": 3, "t": 1797361101.0844946}
+{"event": "click", "game": "easy-3000005-on-300-900", "px": 488, "py": 108, "result": "hit", "target": "green moon", "clicked": null, "found": 2, "lives": 3, "t": 1797361102.4451432}
+{"event": "click", "game": "easy-3000005-on-300-900", "px": 648, "py": 360, "result": "miss", "target": "orange hexagon", "clicked": "yellow arrow", "found": 2, "lives": 2, "t": 1797361103.9286342}
+{"event": "click", "game": "easy-3000005-on-300-900", "px": 336, "py": 396, "result": "hit", "target": "orange hexagon", "clicked": null, "found": 3, "lives": 2, "t": 1797361104.9621217}
+{"event": "click", "game": "easy-3000005-on-300-900", "px": 160, "py": 324, "result": "hit", "target": "red diamond", "clicked": null, "found": 4, "lives": 2, "t": 1797361106.2569206}
+{"event": "click", "game": "easy-3000005-on-300-900", "px": 328, "py": 198, "result": "miss", "target": "green heart", "clicked": "green circle", "found": 4, "lives": 1, "t": 1797361107.5954885}
+{"event": "click", "game": "easy-3000005-on-300-900", "px": 336, "py": 186, "result": "lose", "target": "green heart", "clicked": "green circle", "found": 4, "lives": 0, "t": 1797361108.623474}
+{"event": "new", "game": "easy-3000006-off-0-0", "preset": "easy", "seed": 3000006, "style": "default", "transition_ms": [0, 0], "t": 1797361109.963242}
+{"event": "click", "game": "easy-3000006-off-0-0", "px": 184, "py": 270, "result": "hit", "target": "pink cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361111.2346075}
+{"event": "click", "game": "easy-3000006-off-0-0", "px": 624, "py": 492, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361112.2445548}
+{"event": "click", "game": "easy-3000006-off-0-0", "px": 288, "py": 456, "result": "hit", "target": "brown heart", "clicked": null, "found": 3, "lives": 3, "t": 1797361113.2565746}
+{"event": "click", "game": "easy-3000006-off-0-0", "px": 488, "py": 114, "result": "hit", "target": "orange hexagon", "clicked": null, "found": 4, "lives": 3, "t": 1797361114.312369}
+{"event": "click", "game": "easy-3000006-off-0-0", "px": 216, "py": 108, "result": "win", "target": "purple heart", "clicked": null, "found": 5, "lives": 3, "t": 1797361115.317108}
+{"event": "new", "game": "easy-3000006-on-0-0", "preset": "easy", "seed": 3000006, "style": "default", "transition_ms": [0, 0], "t": 1797361116.4846153}
+{"event": "click", "game": "easy-3000006-on-0-0", "px": 184, "py": 270, "result": "hit", "target": "pink cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361117.767511}
+{"event": "click", "game": "easy-3000006-on-0-0", "px": 624, "py": 492, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361118.7891357}
+{"event": "click", "game": "easy-3000006-on-0-0", "px": 288, "py": 456, "result": "hit", "target": "brown heart", "clicked": null, "found": 3, "lives": 3, "t": 1797361119.8343534}
+{"event": "click", "game": "easy-3000006-on-0-0", "px": 488, "py": 114, "result": "hit", "target": "orange hexagon", "clicked": null, "found": 4, "lives": 3, "t": 1797361120.8676736}
+{"event": "click", "game": "easy-3000006-on-0-0", "px": 216, "py": 108, "result": "win", "target": "purple heart", "clicked": null, "found": 5, "lives": 3, "t": 1797361121.8786557}
+{"event": "new", "game": "easy-3000006-off-300-900", "preset": "easy", "seed": 3000006, "style": "default", "transition_ms": [300, 900], "t": 1797361123.0728245}
+{"event": "click", "game": "easy-3000006-off-300-900", "px": 184, "py": 270, "result": "hit", "target": "pink cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361124.2789536}
+{"event": "click", "game": "easy-3000006-off-300-900", "px": 192, "py": 276, "result": "miss", "target": "yellow arrow", "clicked": null, "found": 1, "lives": 2, "t": 1797361125.2789798}
+{"event": "click", "game": "easy-3000006-off-300-900", "px": 624, "py": 492, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 2, "t": 1797361126.2669742}
+{"event": "click", "game": "easy-3000006-off-300-900", "px": 632, "py": 492, "result": "miss", "target": "brown heart", "clicked": null, "found": 2, "lives": 1, "t": 1797361127.2673576}
+{"event": "click", "game": "easy-3000006-off-300-900", "px": 288, "py": 456, "result": "hit", "target": "brown heart", "clicked": null, "found": 3, "lives": 1, "t": 1797361128.26697}
+{"event": "click", "game": "easy-3000006-off-300-900", "px": 280, "py": 462, "result": "lose", "target": "orange hexagon", "clicked": null, "found": 3, "lives": 0, "t": 1797361129.267484}
+{"event": "new", "game": "easy-3000006-on-300-900", "preset": "easy", "seed": 3000006, "style": "default", "transition_ms": [300, 900], "t": 1797361130.4173691}
+{"event": "click", "game": "easy-3000006-on-300-900", "px": 184, "py": 270, "result": "hit", "target": "pink cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361131.6287372}
+{"event": "click", "game": "easy-3000006-on-300-900", "px": 624, "py": 492, "result": "hit", "target": "yellow arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361133.5122688}
+{"event": "click", "game": "easy-3000006-on-300-900", "px": 288, "py": 456, "result": "hit", "target": "brown heart", "clicked": null, "found": 3, "lives": 3, "t": 1797361135.21218}
+{"event": "click", "game": "easy-3000006-on-300-900", "px": 488, "py": 114, "result": "hit", "target": "orange hexagon", "clicked": null, "found": 4, "lives": 3, "t": 1797361136.8563056}
+{"event": "click", "game": "easy-3000006-on-300-900", "px": 216, "py": 108, "result": "win", "target": "purple heart", "clicked": null, "found": 5, "lives": 3, "t": 1797361138.712289}
+{"event": "new", "game": "easy-3000007-off-0-0", "preset": "easy", "seed": 3000007, "style": "default", "transition_ms": [0, 0], "t": 1797361140.7822523}
+{"event": "click", "game": "easy-3000007-off-0-0", "px": 352, "py": 264, "result": "hit", "target": "green diamond", "clicked": null, "found": 1, "lives": 3, "t": 1797361142.0277317}
+{"event": "click", "game": "easy-3000007-off-0-0", "px": 216, "py": 360, "result": "hit", "target": "red arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361142.989238}
+{"event": "click", "game": "easy-3000007-off-0-0", "px": 256, "py": 546, "result": "hit", "target": "blue arrow", "clicked": null, "found": 3, "lives": 3, "t": 1797361143.9894316}
+{"event": "click", "game": "easy-3000007-off-0-0", "px": 160, "py": 516, "result": "hit", "target": "purple square", "clicked": null, "found": 4, "lives": 3, "t": 1797361144.950751}
+{"event": "click", "game": "easy-3000007-off-0-0", "px": 664, "py": 372, "result": "win", "target": "yellow star", "clicked": null, "found": 5, "lives": 3, "t": 1797361145.9507272}
+{"event": "new", "game": "easy-3000007-on-0-0", "preset": "easy", "seed": 3000007, "style": "default", "transition_ms": [0, 0], "t": 1797361147.1126573}
+{"event": "click", "game": "easy-3000007-on-0-0", "px": 352, "py": 264, "result": "hit", "target": "green diamond", "clicked": null, "found": 1, "lives": 3, "t": 1797361148.3732333}
+{"event": "click", "game": "easy-3000007-on-0-0", "px": 216, "py": 360, "result": "hit", "target": "red arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361149.355985}
+{"event": "click", "game": "easy-3000007-on-0-0", "px": 256, "py": 546, "result": "hit", "target": "blue arrow", "clicked": null, "found": 3, "lives": 3, "t": 1797361150.3946085}
+{"event": "click", "game": "easy-3000007-on-0-0", "px": 160, "py": 516, "result": "hit", "target": "purple square", "clicked": null, "found": 4, "lives": 3, "t": 1797361151.3723738}
+{"event": "click", "game": "easy-3000007-on-0-0", "px": 664, "py": 372, "result": "win", "target": "yellow star", "clicked": null, "found": 5, "lives": 3, "t": 1797361152.4008596}
+{"event": "new", "game": "easy-3000007-off-300-900", "preset": "easy", "seed": 3000007, "style": "default", "transition_ms": [300, 900], "t": 1797361153.5881937}
+{"event": "click", "game": "easy-3000007-off-300-900", "px": 352, "py": 264, "result": "hit", "target": "green diamond", "clicked": null, "found": 1, "lives": 3, "t": 1797361154.8118975}
+{"event": "click", "game": "easy-3000007-off-300-900", "px": 344, "py": 270, "result": "miss", "target": "red arrow", "clicked": null, "found": 1, "lives": 2, "t": 1797361155.8454072}
+{"event": "click", "game": "easy-3000007-off-300-900", "px": 216, "py": 360, "result": "hit", "target": "red arrow", "clicked": null, "found": 2, "lives": 2, "t": 1797361156.799933}
+{"event": "click", "game": "easy-3000007-off-300-900", "px": 208, "py": 360, "result": "miss", "target": "blue arrow", "clicked": null, "found": 2, "lives": 1, "t": 1797361157.789438}
+{"event": "click", "game": "easy-3000007-off-300-900", "px": 256, "py": 546, "result": "hit", "target": "blue arrow", "clicked": null, "found": 3, "lives": 1, "t": 1797361158.817118}
+{"event": "click", "game": "easy-3000007-off-300-900", "px": 248, "py": 546, "result": "lose", "target": "purple square", "clicked": null, "found": 3, "lives": 0, "t": 1797361159.8115485}
+{"event": "new", "game": "easy-3000007-on-300-900", "preset": "easy", "seed": 3000007, "style": "default", "transition_ms": [300, 900], "t": 1797361160.9670432}
+{"event": "click", "game": "easy-3000007-on-300-900", "px": 352, "py": 264, "result": "hit", "target": "green diamond", "clicked": null, "found": 1, "lives": 3, "t": 1797361162.2001956}
+{"event": "click", "game": "easy-3000007-on-300-900", "px": 216, "py": 360, "result": "hit", "target": "red arrow", "clicked": null, "found": 2, "lives": 3, "t": 1797361163.4173996}
+{"event": "click", "game": "easy-3000007-on-300-900", "px": 256, "py": 546, "result": "hit", "target": "blue arrow", "clicked": null, "found": 3, "lives": 3, "t": 1797361165.050717}
+{"event": "click", "game": "easy-3000007-on-300-900", "px": 160, "py": 516, "result": "hit", "target": "purple square", "clicked": null, "found": 4, "lives": 3, "t": 1797361166.8607867}
+{"event": "click", "game": "easy-3000007-on-300-900", "px": 664, "py": 372, "result": "win", "target": "yellow star", "clicked": null, "found": 5, "lives": 3, "t": 1797361168.45529}
+{"event": "new", "game": "easy-3000008-off-0-0", "preset": "easy", "seed": 3000008, "style": "default", "transition_ms": [0, 0], "t": 1797361170.583899}
+{"event": "click", "game": "easy-3000008-off-0-0", "px": 704, "py": 252, "result": "hit", "target": "red square", "clicked": null, "found": 1, "lives": 3, "t": 1797361171.8445451}
+{"event": "click", "game": "easy-3000008-off-0-0", "px": 216, "py": 426, "result": "hit", "target": "orange heart", "clicked": null, "found": 2, "lives": 3, "t": 1797361172.9174144}
+{"event": "click", "game": "easy-3000008-off-0-0", "px": 64, "py": 432, "result": "hit", "target": "purple triangle", "clicked": null, "found": 3, "lives": 3, "t": 1797361173.9230523}
+{"event": "click", "game": "easy-3000008-off-0-0", "px": 272, "py": 480, "result": "hit", "target": "yellow diamond", "clicked": null, "found": 4, "lives": 3, "t": 1797361174.8727472}
+{"event": "click", "game": "easy-3000008-off-0-0", "px": 152, "py": 162, "result": "win", "target": "orange triangle", "clicked": null, "found": 5, "lives": 3, "t": 1797361175.866217}
+{"event": "new", "game": "easy-3000008-on-0-0", "preset": "easy", "seed": 3000008, "style": "default", "transition_ms": [0, 0], "t": 1797361177.0199685}
+{"event": "click", "game": "easy-3000008-on-0-0", "px": 704, "py": 252, "result": "hit", "target": "red square", "clicked": null, "found": 1, "lives": 3, "t": 1797361178.2059672}
+{"event": "click", "game": "easy-3000008-on-0-0", "px": 216, "py": 426, "result": "hit", "target": "orange heart", "clicked": null, "found": 2, "lives": 3, "t": 1797361179.2385325}
+{"event": "click", "game": "easy-3000008-on-0-0", "px": 64, "py": 432, "result": "hit", "target": "purple triangle", "clicked": null, "found": 3, "lives": 3, "t": 1797361180.2778}
+{"event": "click", "game": "easy-3000008-on-0-0", "px": 272, "py": 480, "result": "hit", "target": "yellow diamond", "clicked": null, "found": 4, "lives": 3, "t": 1797361181.2446356}
+{"event": "click", "game": "easy-3000008-on-0-0", "px": 152, "py": 162, "result": "win", "target": "orange triangle", "clicked": null, "found": 5, "lives": 3, "t": 1797361182.2502625}
+{"event": "new", "game": "easy-3000008-off-300-900", "preset": "easy", "seed": 3000008, "style": "default", "transition_ms": [300, 900], "t": 1797361183.437862}
+{"event": "click", "game": "easy-3000008-off-300-900", "px": 704, "py": 252, "result": "hit", "target": "red square", "clicked": null, "found": 1, "lives": 3, "t": 1797361184.6160986}
+{"event": "click", "game": "easy-3000008-off-300-900", "px": 696, "py": 252, "result": "miss", "target": "orange heart", "clicked": null, "found": 1, "lives": 2, "t": 1797361185.6280022}
+{"event": "click", "game": "easy-3000008-off-300-900", "px": 216, "py": 426, "result": "hit", "target": "orange heart", "clicked": null, "found": 2, "lives": 2, "t": 1797361186.6276836}
+{"event": "click", "game": "easy-3000008-off-300-900", "px": 224, "py": 426, "result": "miss", "target": "purple triangle", "clicked": null, "found": 2, "lives": 1, "t": 1797361187.6390572}
+{"event": "click", "game": "easy-3000008-off-300-900", "px": 64, "py": 438, "result": "hit", "target": "purple triangle", "clicked": null, "found": 3, "lives": 1, "t": 1797361188.6618986}
+{"event": "click", "game": "easy-3000008-off-300-900", "px": 56, "py": 426, "result": "lose", "target": "yellow diamond", "clicked": null, "found": 3, "lives": 0, "t": 1797361189.6838143}
+{"event": "new", "game": "easy-3000008-on-300-900", "preset": "easy", "seed": 3000008, "style": "default", "transition_ms": [300, 900], "t": 1797361190.8447754}
+{"event": "click", "game": "easy-3000008-on-300-900", "px": 704, "py": 252, "result": "hit", "target": "red square", "clicked": null, "found": 1, "lives": 3, "t": 1797361192.1116428}
+{"event": "click", "game": "easy-3000008-on-300-900", "px": 216, "py": 426, "result": "hit", "target": "orange heart", "clicked": null, "found": 2, "lives": 3, "t": 1797361193.6667395}
+{"event": "click", "game": "easy-3000008-on-300-900", "px": 64, "py": 432, "result": "hit", "target": "purple triangle", "clicked": null, "found": 3, "lives": 3, "t": 1797361195.1280022}
+{"event": "click", "game": "easy-3000008-on-300-900", "px": 272, "py": 480, "result": "hit", "target": "yellow diamond", "clicked": null, "found": 4, "lives": 3, "t": 1797361196.939381}
+{"event": "click", "game": "easy-3000008-on-300-900", "px": 152, "py": 162, "result": "win", "target": "orange triangle", "clicked": null, "found": 5, "lives": 3, "t": 1797361198.355845}
+{"event": "new", "game": "easy-3000009-off-0-0", "preset": "easy", "seed": 3000009, "style": "default", "transition_ms": [0, 0], "t": 1797361200.131981}
+{"event": "click", "game": "easy-3000009-off-0-0", "px": 224, "py": 522, "result": "hit", "target": "blue square", "clicked": null, "found": 1, "lives": 3, "t": 1797361201.4226158}
+{"event": "click", "game": "easy-3000009-off-0-0", "px": 624, "py": 204, "result": "miss", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 2, "t": 1797361202.427782}
+{"event": "click", "game": "easy-3000009-off-0-0", "px": 624, "py": 204, "result": "miss", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 1, "t": 1797361203.4548523}
+{"event": "click", "game": "easy-3000009-off-0-0", "px": 624, "py": 204, "result": "lose", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 0, "t": 1797361204.4615772}
+{"event": "new", "game": "easy-3000009-on-0-0", "preset": "easy", "seed": 3000009, "style": "default", "transition_ms": [0, 0], "t": 1797361205.6143682}
+{"event": "click", "game": "easy-3000009-on-0-0", "px": 224, "py": 522, "result": "hit", "target": "blue square", "clicked": null, "found": 1, "lives": 3, "t": 1797361206.894155}
+{"event": "click", "game": "easy-3000009-on-0-0", "px": 624, "py": 204, "result": "miss", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 2, "t": 1797361207.9386685}
+{"event": "click", "game": "easy-3000009-on-0-0", "px": 624, "py": 204, "result": "miss", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 1, "t": 1797361208.9602947}
+{"event": "click", "game": "easy-3000009-on-0-0", "px": 624, "py": 204, "result": "lose", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 0, "t": 1797361210.0104969}
+{"event": "new", "game": "easy-3000009-off-300-900", "preset": "easy", "seed": 3000009, "style": "default", "transition_ms": [300, 900], "t": 1797361211.1885593}
+{"event": "click", "game": "easy-3000009-off-300-900", "px": 224, "py": 522, "result": "hit", "target": "blue square", "clicked": null, "found": 1, "lives": 3, "t": 1797361212.4615128}
+{"event": "click", "game": "easy-3000009-off-300-900", "px": 208, "py": 528, "result": "miss", "target": "purple arrow", "clicked": null, "found": 1, "lives": 2, "t": 1797361213.477371}
+{"event": "click", "game": "easy-3000009-off-300-900", "px": 624, "py": 204, "result": "miss", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 1, "t": 1797361214.477663}
+{"event": "click", "game": "easy-3000009-off-300-900", "px": 624, "py": 204, "result": "lose", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 0, "t": 1797361215.4719923}
+{"event": "new", "game": "easy-3000009-on-300-900", "preset": "easy", "seed": 3000009, "style": "default", "transition_ms": [300, 900], "t": 1797361216.6258924}
+{"event": "click", "game": "easy-3000009-on-300-900", "px": 224, "py": 522, "result": "hit", "target": "blue square", "clicked": null, "found": 1, "lives": 3, "t": 1797361217.8774166}
+{"event": "click", "game": "easy-3000009-on-300-900", "px": 624, "py": 204, "result": "miss", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 2, "t": 1797361219.228145}
+{"event": "click", "game": "easy-3000009-on-300-900", "px": 624, "py": 204, "result": "miss", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 1, "t": 1797361220.2447183}
+{"event": "click", "game": "easy-3000009-on-300-900", "px": 624, "py": 204, "result": "lose", "target": "purple arrow", "clicked": "yellow arrow", "found": 1, "lives": 0, "t": 1797361221.2489922}
+{"event": "new", "game": "medium-3000000-off-0-0", "preset": "medium", "seed": 3000000, "style": "default", "transition_ms": [0, 0], "t": 1797361222.638561}
+{"event": "click", "game": "medium-3000000-off-0-0", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 2, "t": 1797361223.9057965}
+{"event": "click", "game": "medium-3000000-off-0-0", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 1, "t": 1797361224.9109344}
+{"event": "click", "game": "medium-3000000-off-0-0", "px": 96, "py": 456, "result": "lose", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 0, "t": 1797361225.9166684}
+{"event": "new", "game": "medium-3000000-on-0-0", "preset": "medium", "seed": 3000000, "style": "default", "transition_ms": [0, 0], "t": 1797361227.0857482}
+{"event": "click", "game": "medium-3000000-on-0-0", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 2, "t": 1797361228.3496182}
+{"event": "click", "game": "medium-3000000-on-0-0", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 1, "t": 1797361229.3720646}
+{"event": "click", "game": "medium-3000000-on-0-0", "px": 96, "py": 456, "result": "lose", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 0, "t": 1797361230.3881552}
+{"event": "new", "game": "medium-3000000-off-300-900", "preset": "medium", "seed": 3000000, "style": "default", "transition_ms": [300, 900], "t": 1797361231.5780592}
+{"event": "click", "game": "medium-3000000-off-300-900", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 2, "t": 1797361232.8213823}
+{"event": "click", "game": "medium-3000000-off-300-900", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 1, "t": 1797361233.8385048}
+{"event": "click", "game": "medium-3000000-off-300-900", "px": 96, "py": 456, "result": "lose", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 0, "t": 1797361234.8220294}
+{"event": "new", "game": "medium-3000000-on-300-900", "preset": "medium", "seed": 3000000, "style": "default", "transition_ms": [300, 900], "t": 1797361235.9748318}
+{"event": "click", "game": "medium-3000000-on-300-900", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 2, "t": 1797361237.1823623}
+{"event": "click", "game": "medium-3000000-on-300-900", "px": 96, "py": 456, "result": "miss", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 1, "t": 1797361238.188624}
+{"event": "click", "game": "medium-3000000-on-300-900", "px": 96, "py": 456, "result": "lose", "target": "pink square", "clicked": "pink diamond", "found": 0, "lives": 0, "t": 1797361239.2110493}
+{"event": "new", "game": "medium-3000001-off-0-0", "preset": "medium", "seed": 3000001, "style": "default", "transition_ms": [0, 0], "t": 1797361240.5939507}
+{"event": "click", "game": "medium-3000001-off-0-0", "px": 96, "py": 522, "result": "miss", "target": "pink cross", "clicked": "pink square", "found": 0, "lives": 2, "t": 1797361241.9156647}
+{"event": "click", "game": "medium-3000001-off-0-0", "px": 392, "py": 72, "result": "miss", "target": "pink cross", "clicked": null, "found": 0, "lives": 1, "t": 1797361242.8994906}
+{"event": "click", "game": "medium-3000001-off-0-0", "px": 392, "py": 72, "result": "lose", "target": "pink cross", "clicked": null, "found": 0, "lives": 0, "t": 1797361244.0111105}
+{"event": "new", "game": "medium-3000001-on-0-0", "preset": "medium", "seed": 3000001, "style": "default", "transition_ms": [0, 0], "t": 1797361245.1785488}
+{"event": "click", "game": "medium-3000001-on-0-0", "px": 392, "py": 72, "result": "miss", "target": "pink cross", "clicked": null, "found": 0, "lives": 2, "t": 1797361246.2664702}
+{"event": "click", "game": "medium-3000001-on-0-0", "px": 392, "py": 72, "result": "miss", "target": "pink cross", "clicked": null, "found": 0, "lives": 1, "t": 1797361247.288888}
+{"event": "click", "game": "medium-3000001-on-0-0", "px": 392, "py": 72, "result": "lose", "target": "pink cross", "clicked": null, "found": 0, "lives": 0, "t": 1797361248.316585}
+{"event": "new", "game": "medium-3000001-off-300-900", "preset": "medium", "seed": 3000001, "style": "default", "transition_ms": [300, 900], "t": 1797361249.4837413}
+{"event": "click", "game": "medium-3000001-off-300-900", "px": 392, "py": 72, "result": "miss", "target": "pink cross", "clicked": null, "found": 0, "lives": 2, "t": 1797361250.8053281}
+{"event": "click", "game": "medium-3000001-off-300-900", "px": 392, "py": 72, "result": "miss", "target": "pink cross", "clicked": null, "found": 0, "lives": 1, "t": 1797361251.8097339}
+{"event": "click", "game": "medium-3000001-off-300-900", "px": 392, "py": 72, "result": "lose", "target": "pink cross", "clicked": null, "found": 0, "lives": 0, "t": 1797361252.816147}
+{"event": "new", "game": "medium-3000001-on-300-900", "preset": "medium", "seed": 3000001, "style": "default", "transition_ms": [300, 900], "t": 1797361253.966652}
+{"event": "click", "game": "medium-3000001-on-300-900", "px": 96, "py": 522, "result": "miss", "target": "pink cross", "clicked": "pink square", "found": 0, "lives": 2, "t": 1797361255.182946}
+{"event": "click", "game": "medium-3000001-on-300-900", "px": 392, "py": 72, "result": "miss", "target": "pink cross", "clicked": null, "found": 0, "lives": 1, "t": 1797361256.2110515}
+{"event": "click", "game": "medium-3000001-on-300-900", "px": 392, "py": 72, "result": "lose", "target": "pink cross", "clicked": null, "found": 0, "lives": 0, "t": 1797361257.2211385}
+{"event": "new", "game": "medium-3000002-off-0-0", "preset": "medium", "seed": 3000002, "style": "default", "transition_ms": [0, 0], "t": 1797361258.5685568}
+{"event": "click", "game": "medium-3000002-off-0-0", "px": 312, "py": 168, "result": "hit", "target": "brown heart", "clicked": null, "found": 1, "lives": 3, "t": 1797361259.798465}
+{"event": "click", "game": "medium-3000002-off-0-0", "px": 456, "py": 516, "result": "hit", "target": "green square", "clicked": null, "found": 2, "lives": 3, "t": 1797361260.832951}
+{"event": "click", "game": "medium-3000002-off-0-0", "px": 424, "py": 126, "result": "miss", "target": "green triangle", "clicked": "green circle", "found": 2, "lives": 2, "t": 1797361261.8444693}
+{"event": "click", "game": "medium-3000002-off-0-0", "px": 424, "py": 126, "result": "miss", "target": "green triangle", "clicked": "green circle", "found": 2, "lives": 1, "t": 1797361262.8495862}
+{"event": "click", "game": "medium-3000002-off-0-0", "px": 424, "py": 126, "result": "lose", "target": "green triangle", "clicked": "green circle", "found": 2, "lives": 0, "t": 1797361263.9495606}
+{"event": "new", "game": "medium-3000002-on-0-0", "preset": "medium", "seed": 3000002, "style": "default", "transition_ms": [0, 0], "t": 1797361265.1208687}
+{"event": "click", "game": "medium-3000002-on-0-0", "px": 768, "py": 78, "result": "miss", "target": "brown heart", "clicked": "brown diamond", "found": 0, "lives": 2, "t": 1797361266.371721}
+{"event": "click", "game": "medium-3000002-on-0-0", "px": 312, "py": 168, "result": "hit", "target": "brown heart", "clicked": null, "found": 1, "lives": 2, "t": 1797361267.3996372}
+{"event": "click", "game": "medium-3000002-on-0-0", "px": 456, "py": 516, "result": "hit", "target": "green square", "clicked": null, "found": 2, "lives": 2, "t": 1797361268.3991442}
+{"event": "click", "game": "medium-3000002-on-0-0", "px": 424, "py": 126, "result": "miss", "target": "green triangle", "clicked": "green circle", "found": 2, "lives": 1, "t": 1797361269.432808}
+{"event": "click", "game": "medium-3000002-on-0-0", "px": 640, "py": 570, "result": "hit", "target": "green triangle", "clicked": null, "found": 3, "lives": 1, "t": 1797361270.4276085}
+{"event": "click", "game": "medium-3000002-on-0-0", "px": 304, "py": 264, "result": "hit", "target": "orange circle", "clicked": null, "found": 4, "lives": 1, "t": 1797361271.432241}
+{"event": "click", "game": "medium-3000002-on-0-0", "px": 472, "py": 228, "result": "win", "target": "purple star", "clicked": null, "found": 5, "lives": 1, "t": 1797361272.4544182}
+{"event": "new", "game": "medium-3000002-off-300-900", "preset": "medium", "seed": 3000002, "style": "default", "transition_ms": [300, 900], "t": 1797361273.649462}
+{"event": "click", "game": "medium-3000002-off-300-900", "px": 768, "py": 78, "result": "miss", "target": "brown heart", "clicked": "brown diamond", "found": 0, "lives": 2, "t": 1797361274.9101613}
+{"event": "click", "game": "medium-3000002-off-300-900", "px": 312, "py": 168, "result": "hit", "target": "brown heart", "clicked": null, "found": 1, "lives": 2, "t": 1797361275.905251}
+{"event": "click", "game": "medium-3000002-off-300-900", "px": 328, "py": 174, "result": "miss", "target": "green square", "clicked": null, "found": 1, "lives": 1, "t": 1797361276.909856}
+{"event": "click", "game": "medium-3000002-off-300-900", "px": 456, "py": 516, "result": "hit", "target": "green square", "clicked": null, "found": 2, "lives": 1, "t": 1797361277.9102354}
+{"event": "click", "game": "medium-3000002-off-300-900", "px": 456, "py": 522, "result": "lose", "target": "green triangle", "clicked": null, "found": 2, "lives": 0, "t": 1797361278.904786}
+{"event": "new", "game": "medium-3000002-on-300-900", "preset": "medium", "seed": 3000002, "style": "default", "transition_ms": [300, 900], "t": 1797361280.0542917}
+{"event": "click", "game": "medium-3000002-on-300-900", "px": 312, "py": 168, "result": "hit", "target": "brown heart", "clicked": null, "found": 1, "lives": 3, "t": 1797361281.343463}
+{"event": "click", "game": "medium-3000002-on-300-900", "px": 456, "py": 516, "result": "hit", "target": "green square", "clicked": null, "found": 2, "lives": 3, "t": 1797361282.671132}
+{"event": "click", "game": "medium-3000002-on-300-900", "px": 424, "py": 126, "result": "miss", "target": "green triangle", "clicked": "green circle", "found": 2, "lives": 2, "t": 1797361284.2037873}
+{"event": "click", "game": "medium-3000002-on-300-900", "px": 640, "py": 570, "result": "hit", "target": "green triangle", "clicked": null, "found": 3, "lives": 2, "t": 1797361285.1541476}
+{"event": "click", "game": "medium-3000002-on-300-900", "px": 304, "py": 264, "result": "hit", "target": "orange circle", "clicked": null, "found": 4, "lives": 2, "t": 1797361286.9439597}
+{"event": "click", "game": "medium-3000002-on-300-900", "px": 464, "py": 228, "result": "win", "target": "purple star", "clicked": null, "found": 5, "lives": 2, "t": 1797361288.338156}
+{"event": "new", "game": "medium-3000003-off-0-0", "preset": "medium", "seed": 3000003, "style": "default", "transition_ms": [0, 0], "t": 1797361289.9739304}
+{"event": "click", "game": "medium-3000003-off-0-0", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 2, "t": 1797361291.2047756}
+{"event": "click", "game": "medium-3000003-off-0-0", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 1, "t": 1797361292.2045133}
+{"event": "click", "game": "medium-3000003-off-0-0", "px": 128, "py": 96, "result": "lose", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 0, "t": 1797361293.215887}
+{"event": "new", "game": "medium-3000003-on-0-0", "preset": "medium", "seed": 3000003, "style": "default", "transition_ms": [0, 0], "t": 1797361294.3820233}
+{"event": "click", "game": "medium-3000003-on-0-0", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 2, "t": 1797361295.587883}
+{"event": "click", "game": "medium-3000003-on-0-0", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 1, "t": 1797361296.6096416}
+{"event": "click", "game": "medium-3000003-on-0-0", "px": 128, "py": 96, "result": "lose", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 0, "t": 1797361297.609905}
+{"event": "new", "game": "medium-3000003-off-300-900", "preset": "medium", "seed": 3000003, "style": "default", "transition_ms": [300, 900], "t": 1797361298.7928016}
+{"event": "click", "game": "medium-3000003-off-300-900", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 2, "t": 1797361300.1272058}
+{"event": "click", "game": "medium-3000003-off-300-900", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 1, "t": 1797361301.1373248}
+{"event": "click", "game": "medium-3000003-off-300-900", "px": 128, "py": 96, "result": "lose", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 0, "t": 1797361302.1434658}
+{"event": "new", "game": "medium-3000003-on-300-900", "preset": "medium", "seed": 3000003, "style": "default", "transition_ms": [300, 900], "t": 1797361303.3023915}
+{"event": "click", "game": "medium-3000003-on-300-900", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 2, "t": 1797361304.6161354}
+{"event": "click", "game": "medium-3000003-on-300-900", "px": 128, "py": 96, "result": "miss", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 1, "t": 1797361305.6160066}
+{"event": "click", "game": "medium-3000003-on-300-900", "px": 128, "py": 96, "result": "lose", "target": "purple heart", "clicked": "purple circle", "found": 0, "lives": 0, "t": 1797361306.6373658}
+{"event": "new", "game": "medium-3000004-off-0-0", "preset": "medium", "seed": 3000004, "style": "default", "transition_ms": [0, 0], "t": 1797361308.0172117}
+{"event": "click", "game": "medium-3000004-off-0-0", "px": 112, "py": 330, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 2, "t": 1797361309.2716205}
+{"event": "click", "game": "medium-3000004-off-0-0", "px": 112, "py": 336, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 1, "t": 1797361310.2770524}
+{"event": "click", "game": "medium-3000004-off-0-0", "px": 112, "py": 330, "result": "lose", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 0, "t": 1797361311.2827878}
+{"event": "new", "game": "medium-3000004-on-0-0", "preset": "medium", "seed": 3000004, "style": "default", "transition_ms": [0, 0], "t": 1797361312.4492443}
+{"event": "click", "game": "medium-3000004-on-0-0", "px": 112, "py": 330, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 2, "t": 1797361313.7049541}
+{"event": "click", "game": "medium-3000004-on-0-0", "px": 112, "py": 330, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 1, "t": 1797361314.760002}
+{"event": "click", "game": "medium-3000004-on-0-0", "px": 112, "py": 330, "result": "lose", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 0, "t": 1797361315.7766433}
+{"event": "new", "game": "medium-3000004-off-300-900", "preset": "medium", "seed": 3000004, "style": "default", "transition_ms": [300, 900], "t": 1797361316.9601684}
+{"event": "click", "game": "medium-3000004-off-300-900", "px": 112, "py": 330, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 2, "t": 1797361318.1708732}
+{"event": "click", "game": "medium-3000004-off-300-900", "px": 112, "py": 336, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 1, "t": 1797361319.1988814}
+{"event": "click", "game": "medium-3000004-off-300-900", "px": 112, "py": 336, "result": "lose", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 0, "t": 1797361320.266006}
+{"event": "new", "game": "medium-3000004-on-300-900", "preset": "medium", "seed": 3000004, "style": "default", "transition_ms": [300, 900], "t": 1797361321.428114}
+{"event": "click", "game": "medium-3000004-on-300-900", "px": 112, "py": 330, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 2, "t": 1797361322.6935747}
+{"event": "click", "game": "medium-3000004-on-300-900", "px": 112, "py": 330, "result": "miss", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 1, "t": 1797361323.7101626}
+{"event": "click", "game": "medium-3000004-on-300-900", "px": 112, "py": 330, "result": "lose", "target": "pink arrow", "clicked": "pink circle", "found": 0, "lives": 0, "t": 1797361324.7321396}
+{"event": "new", "game": "medium-3000005-off-0-0", "preset": "medium", "seed": 3000005, "style": "default", "transition_ms": [0, 0], "t": 1797361326.1288521}
+{"event": "click", "game": "medium-3000005-off-0-0", "px": 480, "py": 90, "result": "hit", "target": "pink heart", "clicked": null, "found": 1, "lives": 3, "t": 1797361327.3269606}
+{"event": "click", "game": "medium-3000005-off-0-0", "px": 32, "py": 90, "result": "hit", "target": "green diamond", "clicked": null, "found": 2, "lives": 3, "t": 1797361328.3376}
+{"event": "click", "game": "medium-3000005-off-0-0", "px": 96, "py": 546, "result": "miss", "target": "green moon", "clicked": "green square", "found": 2, "lives": 2, "t": 1797361329.3437061}
+{"event": "click", "game": "medium-3000005-off-0-0", "px": 96, "py": 546, "result": "miss", "target": "green moon", "clicked": "green square", "found": 2, "lives": 1, "t": 1797361330.4049053}
+{"event": "click", "game": "medium-3000005-off-0-0", "px": 96, "py": 546, "result": "lose", "target": "green moon", "clicked": "green square", "found": 2, "lives": 0, "t": 1797361331.4158087}
+{"event": "new", "game": "medium-3000005-on-0-0", "preset": "medium", "seed": 3000005, "style": "default", "transition_ms": [0, 0], "t": 1797361332.5738785}
+{"event": "click", "game": "medium-3000005-on-0-0", "px": 480, "py": 90, "result": "hit", "target": "pink heart", "clicked": null, "found": 1, "lives": 3, "t": 1797361333.8264065}
+{"event": "click", "game": "medium-3000005-on-0-0", "px": 32, "py": 90, "result": "hit", "target": "green diamond", "clicked": null, "found": 2, "lives": 3, "t": 1797361334.8596032}
+{"event": "click", "game": "medium-3000005-on-0-0", "px": 96, "py": 546, "result": "miss", "target": "green moon", "clicked": "green square", "found": 2, "lives": 2, "t": 1797361335.8601491}
+{"event": "click", "game": "medium-3000005-on-0-0", "px": 96, "py": 546, "result": "miss", "target": "green moon", "clicked": "green square", "found": 2, "lives": 1, "t": 1797361336.8768225}
+{"event": "click", "game": "medium-3000005-on-0-0", "px": 96, "py": 546, "result": "lose", "target": "green moon", "clicked": "green square", "found": 2, "lives": 0, "t": 1797361337.8926737}
+{"event": "new", "game": "medium-3000005-off-300-900", "preset": "medium", "seed": 3000005, "style": "default", "transition_ms": [300, 900], "t": 1797361339.0759287}
+{"event": "click", "game": "medium-3000005-off-300-900", "px": 480, "py": 90, "result": "hit", "target": "pink heart", "clicked": null, "found": 1, "lives": 3, "t": 1797361340.2592273}
+{"event": "click", "game": "medium-3000005-off-300-900", "px": 480, "py": 90, "result": "miss", "target": "green diamond", "clicked": null, "found": 1, "lives": 2, "t": 1797361341.2151198}
+{"event": "click", "game": "medium-3000005-off-300-900", "px": 32, "py": 90, "result": "hit", "target": "green diamond", "clicked": null, "found": 2, "lives": 2, "t": 1797361342.2044446}
+{"event": "click", "game": "medium-3000005-off-300-900", "px": 32, "py": 96, "result": "miss", "target": "green moon", "clicked": null, "found": 2, "lives": 1, "t": 1797361343.182351}
+{"event": "click", "game": "medium-3000005-off-300-900", "px": 96, "py": 546, "result": "lose", "target": "green moon", "clicked": "green square", "found": 2, "lives": 0, "t": 1797361344.1595817}
+{"event": "new", "game": "medium-3000005-on-300-900", "preset": "medium", "seed": 3000005, "style": "default", "transition_ms": [300, 900], "t": 1797361345.310798}
+{"event": "click", "game": "medium-3000005-on-300-900", "px": 480, "py": 90, "result": "hit", "target": "pink heart", "clicked": null, "found": 1, "lives": 3, "t": 1797361346.6041512}
+{"event": "click", "game": "medium-3000005-on-300-900", "px": 32, "py": 90, "result": "hit", "target": "green diamond", "clicked": null, "found": 2, "lives": 3, "t": 1797361347.931943}
+{"event": "click", "game": "medium-3000005-on-300-900", "px": 96, "py": 546, "result": "miss", "target": "green moon", "clicked": "green square", "found": 2, "lives": 2, "t": 1797361349.464949}
+{"event": "click", "game": "medium-3000005-on-300-900", "px": 96, "py": 546, "result": "miss", "target": "green moon", "clicked": "green square", "found": 2, "lives": 1, "t": 1797361350.492839}
+{"event": "click", "game": "medium-3000005-on-300-900", "px": 96, "py": 546, "result": "lose", "target": "green moon", "clicked": "green square", "found": 2, "lives": 0, "t": 1797361351.515467}
+{"event": "new", "game": "medium-3000006-off-0-0", "preset": "medium", "seed": 3000006, "style": "default", "transition_ms": [0, 0], "t": 1797361352.8930194}
+{"event": "click", "game": "medium-3000006-off-0-0", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 2, "t": 1797361354.1930478}
+{"event": "click", "game": "medium-3000006-off-0-0", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 1, "t": 1797361355.2211032}
+{"event": "click", "game": "medium-3000006-off-0-0", "px": 112, "py": 96, "result": "lose", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 0, "t": 1797361356.2145565}
+{"event": "new", "game": "medium-3000006-on-0-0", "preset": "medium", "seed": 3000006, "style": "default", "transition_ms": [0, 0], "t": 1797361357.3671346}
+{"event": "click", "game": "medium-3000006-on-0-0", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 2, "t": 1797361358.659551}
+{"event": "click", "game": "medium-3000006-on-0-0", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 1, "t": 1797361359.6755502}
+{"event": "click", "game": "medium-3000006-on-0-0", "px": 112, "py": 96, "result": "lose", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 0, "t": 1797361360.6987078}
+{"event": "new", "game": "medium-3000006-off-300-900", "preset": "medium", "seed": 3000006, "style": "default", "transition_ms": [300, 900], "t": 1797361361.8788762}
+{"event": "click", "game": "medium-3000006-off-300-900", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 2, "t": 1797361363.1487784}
+{"event": "click", "game": "medium-3000006-off-300-900", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 1, "t": 1797361364.148861}
+{"event": "click", "game": "medium-3000006-off-300-900", "px": 112, "py": 96, "result": "lose", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 0, "t": 1797361365.1592715}
+{"event": "new", "game": "medium-3000006-on-300-900", "preset": "medium", "seed": 3000006, "style": "default", "transition_ms": [300, 900], "t": 1797361366.3075457}
+{"event": "click", "game": "medium-3000006-on-300-900", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 2, "t": 1797361367.571118}
+{"event": "click", "game": "medium-3000006-on-300-900", "px": 112, "py": 96, "result": "miss", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 1, "t": 1797361368.6087534}
+{"event": "click", "game": "medium-3000006-on-300-900", "px": 112, "py": 96, "result": "lose", "target": "purple hexagon", "clicked": "blue hexagon", "found": 0, "lives": 0, "t": 1797361369.6258285}
+{"event": "new", "game": "medium-3000007-off-0-0", "preset": "medium", "seed": 3000007, "style": "default", "transition_ms": [0, 0], "t": 1797361371.0152779}
+{"event": "click", "game": "medium-3000007-off-0-0", "px": 104, "py": 174, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361372.2707825}
+{"event": "click", "game": "medium-3000007-off-0-0", "px": 32, "py": 336, "result": "miss", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 2, "t": 1797361373.2709875}
+{"event": "click", "game": "medium-3000007-off-0-0", "px": 32, "py": 336, "result": "miss", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 1, "t": 1797361374.2765787}
+{"event": "click", "game": "medium-3000007-off-0-0", "px": 32, "py": 336, "result": "lose", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 0, "t": 1797361375.3042715}
+{"event": "new", "game": "medium-3000007-on-0-0", "preset": "medium", "seed": 3000007, "style": "default", "transition_ms": [0, 0], "t": 1797361376.4542844}
+{"event": "click", "game": "medium-3000007-on-0-0", "px": 104, "py": 174, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361377.731551}
+{"event": "click", "game": "medium-3000007-on-0-0", "px": 32, "py": 336, "result": "miss", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 2, "t": 1797361378.737409}
+{"event": "click", "game": "medium-3000007-on-0-0", "px": 32, "py": 330, "result": "miss", "target": "purple diamond", "clicked": null, "found": 1, "lives": 1, "t": 1797361379.7641227}
+{"event": "click", "game": "medium-3000007-on-0-0", "px": 40, "py": 330, "result": "lose", "target": "purple diamond", "clicked": null, "found": 1, "lives": 0, "t": 1797361380.787647}
+{"event": "new", "game": "medium-3000007-off-300-900", "preset": "medium", "seed": 3000007, "style": "default", "transition_ms": [300, 900], "t": 1797361381.9819798}
+{"event": "click", "game": "medium-3000007-off-300-900", "px": 104, "py": 174, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361383.1418242}
+{"event": "click", "game": "medium-3000007-off-300-900", "px": 104, "py": 174, "result": "miss", "target": "purple diamond", "clicked": null, "found": 1, "lives": 2, "t": 1797361384.1542418}
+{"event": "click", "game": "medium-3000007-off-300-900", "px": 32, "py": 336, "result": "miss", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 1, "t": 1797361385.1313386}
+{"event": "click", "game": "medium-3000007-off-300-900", "px": 32, "py": 336, "result": "lose", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 0, "t": 1797361386.1654468}
+{"event": "new", "game": "medium-3000007-on-300-900", "preset": "medium", "seed": 3000007, "style": "default", "transition_ms": [300, 900], "t": 1797361387.330947}
+{"event": "click", "game": "medium-3000007-on-300-900", "px": 104, "py": 174, "result": "hit", "target": "orange square", "clicked": null, "found": 1, "lives": 3, "t": 1797361388.6035852}
+{"event": "click", "game": "medium-3000007-on-300-900", "px": 32, "py": 336, "result": "miss", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 2, "t": 1797361389.9428756}
+{"event": "click", "game": "medium-3000007-on-300-900", "px": 32, "py": 330, "result": "miss", "target": "purple diamond", "clicked": null, "found": 1, "lives": 1, "t": 1797361390.9536257}
+{"event": "click", "game": "medium-3000007-on-300-900", "px": 40, "py": 336, "result": "lose", "target": "purple diamond", "clicked": "purple hexagon", "found": 1, "lives": 0, "t": 1797361391.9930136}
+{"event": "new", "game": "medium-3000008-off-0-0", "preset": "medium", "seed": 3000008, "style": "default", "transition_ms": [0, 0], "t": 1797361393.374076}
+{"event": "click", "game": "medium-3000008-off-0-0", "px": 744, "py": 102, "result": "hit", "target": "green cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361394.665243}
+{"event": "click", "game": "medium-3000008-off-0-0", "px": 192, "py": 138, "result": "hit", "target": "red star", "clicked": null, "found": 2, "lives": 3, "t": 1797361395.6761832}
+{"event": "click", "game": "medium-3000008-off-0-0", "px": 552, "py": 240, "result": "miss", "target": "red triangle", "clicked": "orange triangle", "found": 2, "lives": 2, "t": 1797361396.642437}
+{"event": "click", "game": "medium-3000008-off-0-0", "px": 552, "py": 240, "result": "miss", "target": "red triangle", "clicked": "orange triangle", "found": 2, "lives": 1, "t": 1797361397.6370785}
+{"event": "click", "game": "medium-3000008-off-0-0", "px": 552, "py": 240, "result": "lose", "target": "red triangle", "clicked": "orange triangle", "found": 2, "lives": 0, "t": 1797361398.592989}
+{"event": "new", "game": "medium-3000008-on-0-0", "preset": "medium", "seed": 3000008, "style": "default", "transition_ms": [0, 0], "t": 1797361399.7586741}
+{"event": "click", "game": "medium-3000008-on-0-0", "px": 744, "py": 102, "result": "hit", "target": "green cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361401.0361834}
+{"event": "click", "game": "medium-3000008-on-0-0", "px": 192, "py": 138, "result": "hit", "target": "red star", "clicked": null, "found": 2, "lives": 3, "t": 1797361402.048155}
+{"event": "click", "game": "medium-3000008-on-0-0", "px": 552, "py": 240, "result": "miss", "target": "red triangle", "clicked": "orange triangle", "found": 2, "lives": 2, "t": 1797361403.0318115}
+{"event": "click", "game": "medium-3000008-on-0-0", "px": 504, "py": 336, "result": "hit", "target": "red triangle", "clicked": null, "found": 3, "lives": 2, "t": 1797361404.037498}
+{"event": "click", "game": "medium-3000008-on-0-0", "px": 616, "py": 282, "result": "miss", "target": "yellow diamond", "clicked": "yellow arrow", "found": 3, "lives": 1, "t": 1797361405.0698242}
+{"event": "click", "game": "medium-3000008-on-0-0", "px": 624, "py": 282, "result": "lose", "target": "yellow diamond", "clicked": "yellow arrow", "found": 3, "lives": 0, "t": 1797361406.114905}
+{"event": "new", "game": "medium-3000008-off-300-900", "preset": "medium", "seed": 3000008, "style": "default", "transition_ms": [300, 900], "t": 1797361407.2994442}
+{"event": "click", "game": "medium-3000008-off-300-900", "px": 744, "py": 102, "result": "hit", "target": "green cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361408.5139248}
+{"event": "click", "game": "medium-3000008-off-300-900", "px": 744, "py": 102, "result": "miss", "target": "red star", "clicked": null, "found": 1, "lives": 2, "t": 1797361409.7481139}
+{"event": "click", "game": "medium-3000008-off-300-900", "px": 192, "py": 138, "result": "hit", "target": "red star", "clicked": null, "found": 2, "lives": 2, "t": 1797361410.7482874}
+{"event": "click", "game": "medium-3000008-off-300-900", "px": 192, "py": 132, "result": "miss", "target": "red triangle", "clicked": null, "found": 2, "lives": 1, "t": 1797361411.7481332}
+{"event": "click", "game": "medium-3000008-off-300-900", "px": 552, "py": 240, "result": "lose", "target": "red triangle", "clicked": "orange triangle", "found": 2, "lives": 0, "t": 1797361412.686955}
+{"event": "new", "game": "medium-3000008-on-300-900", "preset": "medium", "seed": 3000008, "style": "default", "transition_ms": [300, 900], "t": 1797361413.838456}
+{"event": "click", "game": "medium-3000008-on-300-900", "px": 744, "py": 102, "result": "hit", "target": "green cross", "clicked": null, "found": 1, "lives": 3, "t": 1797361415.0588875}
+{"event": "click", "game": "medium-3000008-on-300-900", "px": 192, "py": 138, "result": "hit", "target": "red star", "clicked": null, "found": 2, "lives": 3, "t": 1797361416.6096184}
+{"event": "click", "game": "medium-3000008-on-300-900", "px": 552, "py": 240, "result": "miss", "target": "red triangle", "clicked": "orange triangle", "found": 2, "lives": 2, "t": 1797361418.0304239}
+{"event": "click", "game": "medium-3000008-on-300-900", "px": 504, "py": 336, "result": "hit", "target": "red triangle", "clicked": null, "found": 3, "lives": 2, "t": 1797361419.0589702}
+{"event": "click", "game": "medium-3000008-on-300-900", "px": 616, "py": 282, "result": "miss", "target": "yellow diamond", "clicked": "yellow arrow", "found": 3, "lives": 1, "t": 1797361420.9368134}
+{"event": "click", "game": "medium-3000008-on-300-900", "px": 480, "py": 84, "result": "hit", "target": "yellow diamond", "clicked": null, "found": 4, "lives": 1, "t": 1797361421.9032278}
+{"event": "click", "game": "medium-3000008-on-300-900", "px": 616, "py": 396, "result": "win", "target": "purple star", "clicked": null, "found": 5, "lives": 1, "t": 1797361423.3027844}
+{"event": "new", "game": "medium-3000009-off-0-0", "preset": "medium", "seed": 3000009, "style": "default", "transition_ms": [0, 0], "t": 1797361425.1834543}
+{"event": "click", "game": "medium-3000009-off-0-0", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 2, "t": 1797361426.4482925}
+{"event": "click", "game": "medium-3000009-off-0-0", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 1, "t": 1797361427.4371805}
+{"event": "click", "game": "medium-3000009-off-0-0", "px": 696, "py": 468, "result": "lose", "target": "pink star", "clicked": null, "found": 0, "lives": 0, "t": 1797361428.4754493}
+{"event": "new", "game": "medium-3000009-on-0-0", "preset": "medium", "seed": 3000009, "style": "default", "transition_ms": [0, 0], "t": 1797361429.6384678}
+{"event": "click", "game": "medium-3000009-on-0-0", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 2, "t": 1797361431.0422604}
+{"event": "click", "game": "medium-3000009-on-0-0", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 1, "t": 1797361432.080801}
+{"event": "click", "game": "medium-3000009-on-0-0", "px": 696, "py": 468, "result": "lose", "target": "pink star", "clicked": null, "found": 0, "lives": 0, "t": 1797361433.147532}
+{"event": "new", "game": "medium-3000009-off-300-900", "preset": "medium", "seed": 3000009, "style": "default", "transition_ms": [300, 900], "t": 1797361434.3481061}
+{"event": "click", "game": "medium-3000009-off-300-900", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 2, "t": 1797361435.5036917}
+{"event": "click", "game": "medium-3000009-off-300-900", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 1, "t": 1797361436.498045}
+{"event": "click", "game": "medium-3000009-off-300-900", "px": 696, "py": 468, "result": "lose", "target": "pink star", "clicked": null, "found": 0, "lives": 0, "t": 1797361437.575836}
+{"event": "new", "game": "medium-3000009-on-300-900", "preset": "medium", "seed": 3000009, "style": "default", "transition_ms": [300, 900], "t": 1797361438.725311}
+{"event": "click", "game": "medium-3000009-on-300-900", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 2, "t": 1797361439.9376798}
+{"event": "click", "game": "medium-3000009-on-300-900", "px": 696, "py": 468, "result": "miss", "target": "pink star", "clicked": null, "found": 0, "lives": 1, "t": 1797361440.948418}
+{"event": "click", "game": "medium-3000009-on-300-900", "px": 688, "py": 468, "result": "lose", "target": "pink star", "clicked": null, "found": 0, "lives": 0, "t": 1797361441.9633873}
+{"event": "new", "game": "hard-3000000-off-0-0", "preset": "hard", "seed": 3000000, "style": "default", "transition_ms": [0, 0], "t": 1797361443.328215}
+{"event": "click", "game": "hard-3000000-off-0-0", "px": 760, "py": 438, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 2, "t": 1797361444.6138365}
+{"event": "click", "game": "hard-3000000-off-0-0", "px": 760, "py": 438, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 1, "t": 1797361445.6536489}
+{"event": "click", "game": "hard-3000000-off-0-0", "px": 760, "py": 438, "result": "lose", "target": "green circle", "clicked": null, "found": 0, "lives": 0, "t": 1797361446.6812932}
+{"event": "new", "game": "hard-3000000-on-0-0", "preset": "hard", "seed": 3000000, "style": "default", "transition_ms": [0, 0], "t": 1797361447.8458972}
+{"event": "click", "game": "hard-3000000-on-0-0", "px": 760, "py": 438, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 2, "t": 1797361449.131165}
+{"event": "click", "game": "hard-3000000-on-0-0", "px": 648, "py": 426, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 1, "t": 1797361450.2086444}
+{"event": "click", "game": "hard-3000000-on-0-0", "px": 744, "py": 426, "result": "lose", "target": "green circle", "clicked": null, "found": 0, "lives": 0, "t": 1797361451.253276}
+{"event": "new", "game": "hard-3000000-off-300-900", "preset": "hard", "seed": 3000000, "style": "default", "transition_ms": [300, 900], "t": 1797361452.4309034}
+{"event": "click", "game": "hard-3000000-off-300-900", "px": 760, "py": 438, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 2, "t": 1797361453.7417731}
+{"event": "click", "game": "hard-3000000-off-300-900", "px": 760, "py": 438, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 1, "t": 1797361454.7085204}
+{"event": "click", "game": "hard-3000000-off-300-900", "px": 760, "py": 444, "result": "hit", "target": "green circle", "clicked": null, "found": 1, "lives": 1, "t": 1797361455.714279}
+{"event": "click", "game": "hard-3000000-off-300-900", "px": 760, "py": 432, "result": "lose", "target": "red triangle", "clicked": null, "found": 1, "lives": 0, "t": 1797361456.7141893}
+{"event": "new", "game": "hard-3000000-on-300-900", "preset": "hard", "seed": 3000000, "style": "default", "transition_ms": [300, 900], "t": 1797361457.8702872}
+{"event": "click", "game": "hard-3000000-on-300-900", "px": 760, "py": 438, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 2, "t": 1797361459.0699742}
+{"event": "click", "game": "hard-3000000-on-300-900", "px": 648, "py": 426, "result": "miss", "target": "green circle", "clicked": null, "found": 0, "lives": 1, "t": 1797361460.070158}
+{"event": "click", "game": "hard-3000000-on-300-900", "px": 744, "py": 426, "result": "lose", "target": "green circle", "clicked": null, "found": 0, "lives": 0, "t": 1797361461.074416}
+{"event": "new", "game": "hard-3000001-off-0-0", "preset": "hard", "seed": 3000001, "style": "default", "transition_ms": [0, 0], "t": 1797361462.4516883}
+{"event": "click", "game": "hard-3000001-off-0-0", "px": 584, "py": 84, "result": "miss", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 2, "t": 1797361463.7531474}
+{"event": "click", "game": "hard-3000001-off-0-0", "px": 568, "py": 84, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361464.786048}
+{"event": "click", "game": "hard-3000001-off-0-0", "px": 552, "py": 522, "result": "lose", "target": "purple moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361465.786708}
+{"event": "new", "game": "hard-3000001-on-0-0", "preset": "hard", "seed": 3000001, "style": "default", "transition_ms": [0, 0], "t": 1797361466.9323187}
+{"event": "click", "game": "hard-3000001-on-0-0", "px": 584, "py": 84, "result": "miss", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 2, "t": 1797361468.1807127}
+{"event": "click", "game": "hard-3000001-on-0-0", "px": 584, "py": 84, "result": "miss", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 1, "t": 1797361469.1811862}
+{"event": "click", "game": "hard-3000001-on-0-0", "px": 584, "py": 90, "result": "lose", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 0, "t": 1797361470.1809359}
+{"event": "new", "game": "hard-3000001-off-300-900", "preset": "hard", "seed": 3000001, "style": "default", "transition_ms": [300, 900], "t": 1797361471.3686924}
+{"event": "click", "game": "hard-3000001-off-300-900", "px": 584, "py": 84, "result": "miss", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 2, "t": 1797361472.6255987}
+{"event": "click", "game": "hard-3000001-off-300-900", "px": 536, "py": 522, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361473.613818}
+{"event": "click", "game": "hard-3000001-off-300-900", "px": 536, "py": 522, "result": "lose", "target": "purple moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361474.603043}
+{"event": "new", "game": "hard-3000001-on-300-900", "preset": "hard", "seed": 3000001, "style": "default", "transition_ms": [300, 900], "t": 1797361475.765206}
+{"event": "click", "game": "hard-3000001-on-300-900", "px": 584, "py": 84, "result": "miss", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 2, "t": 1797361477.0860045}
+{"event": "click", "game": "hard-3000001-on-300-900", "px": 584, "py": 84, "result": "miss", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 1, "t": 1797361478.102559}
+{"event": "click", "game": "hard-3000001-on-300-900", "px": 584, "py": 90, "result": "lose", "target": "purple moon", "clicked": "brown triangle", "found": 0, "lives": 0, "t": 1797361479.102571}
+{"event": "new", "game": "hard-3000002-off-0-0", "preset": "hard", "seed": 3000002, "style": "default", "transition_ms": [0, 0], "t": 1797361480.4699433}
+{"event": "click", "game": "hard-3000002-off-0-0", "px": 392, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361481.7196422}
+{"event": "click", "game": "hard-3000002-off-0-0", "px": 392, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361482.7144184}
+{"event": "click", "game": "hard-3000002-off-0-0", "px": 392, "py": 504, "result": "lose", "target": "brown diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361483.708667}
+{"event": "new", "game": "hard-3000002-on-0-0", "preset": "hard", "seed": 3000002, "style": "default", "transition_ms": [0, 0], "t": 1797361484.8703897}
+{"event": "click", "game": "hard-3000002-on-0-0", "px": 392, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361486.1253161}
+{"event": "click", "game": "hard-3000002-on-0-0", "px": 376, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361487.14164}
+{"event": "click", "game": "hard-3000002-on-0-0", "px": 376, "py": 504, "result": "lose", "target": "brown diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361488.1469624}
+{"event": "new", "game": "hard-3000002-off-300-900", "preset": "hard", "seed": 3000002, "style": "default", "transition_ms": [300, 900], "t": 1797361489.324077}
+{"event": "click", "game": "hard-3000002-off-300-900", "px": 392, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361490.5139072}
+{"event": "click", "game": "hard-3000002-off-300-900", "px": 392, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361491.4976554}
+{"event": "click", "game": "hard-3000002-off-300-900", "px": 392, "py": 504, "result": "lose", "target": "brown diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361492.4852}
+{"event": "new", "game": "hard-3000002-on-300-900", "preset": "hard", "seed": 3000002, "style": "default", "transition_ms": [300, 900], "t": 1797361493.6525612}
+{"event": "click", "game": "hard-3000002-on-300-900", "px": 392, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 2, "t": 1797361494.8809087}
+{"event": "click", "game": "hard-3000002-on-300-900", "px": 376, "py": 504, "result": "miss", "target": "brown diamond", "clicked": null, "found": 0, "lives": 1, "t": 1797361495.8851488}
+{"event": "click", "game": "hard-3000002-on-300-900", "px": 376, "py": 510, "result": "lose", "target": "brown diamond", "clicked": null, "found": 0, "lives": 0, "t": 1797361496.896459}
+{"event": "new", "game": "hard-3000003-off-0-0", "preset": "hard", "seed": 3000003, "style": "default", "transition_ms": [0, 0], "t": 1797361498.2873573}
+{"event": "click", "game": "hard-3000003-off-0-0", "px": 704, "py": 144, "result": "miss", "target": "blue triangle", "clicked": null, "found": 0, "lives": 2, "t": 1797361499.5135803}
+{"event": "click", "game": "hard-3000003-off-0-0", "px": 704, "py": 144, "result": "miss", "target": "blue triangle", "clicked": null, "found": 0, "lives": 1, "t": 1797361500.4864726}
+{"event": "click", "game": "hard-3000003-off-0-0", "px": 704, "py": 144, "result": "lose", "target": "blue triangle", "clicked": null, "found": 0, "lives": 0, "t": 1797361501.4801881}
+{"event": "new", "game": "hard-3000003-on-0-0", "preset": "hard", "seed": 3000003, "style": "default", "transition_ms": [0, 0], "t": 1797361502.6337216}
+{"event": "click", "game": "hard-3000003-on-0-0", "px": 704, "py": 144, "result": "miss", "target": "blue triangle", "clicked": null, "found": 0, "lives": 2, "t": 1797361503.8807542}
+{"event": "click", "game": "hard-3000003-on-0-0", "px": 432, "py": 246, "result": "miss", "target": "blue triangle", "clicked": "orange triangle", "found": 0, "lives": 1, "t": 1797361504.8863065}
+{"event": "click", "game": "hard-3000003-on-0-0", "px": 88, "py": 108, "result": "lose", "target": "blue triangle", "clicked": "blue diamond", "found": 0, "lives": 0, "t": 1797361505.8749635}
+{"event": "new", "game": "hard-3000003-off-300-900", "preset": "hard", "seed": 3000003, "style": "default", "transition_ms": [300, 900], "t": 1797361507.0713718}
+{"event": "click", "game": "hard-3000003-off-300-900", "px": 704, "py": 144, "result": "miss", "target": "blue triangle", "clicked": null, "found": 0, "lives": 2, "t": 1797361508.3247614}
+{"event": "click", "game": "hard-3000003-off-300-900", "px": 704, "py": 144, "result": "miss", "target": "blue triangle", "clicked": null, "found": 0, "lives": 1, "t": 1797361509.3134832}
+{"event": "click", "game": "hard-3000003-off-300-900", "px": 704, "py": 144, "result": "lose", "target": "blue triangle", "clicked": null, "found": 0, "lives": 0, "t": 1797361510.3031607}
+{"event": "new", "game": "hard-3000003-on-300-900", "preset": "hard", "seed": 3000003, "style": "default", "transition_ms": [300, 900], "t": 1797361511.4562695}
+{"event": "click", "game": "hard-3000003-on-300-900", "px": 432, "py": 246, "result": "miss", "target": "blue triangle", "clicked": "orange triangle", "found": 0, "lives": 2, "t": 1797361512.7027404}
+{"event": "click", "game": "hard-3000003-on-300-900", "px": 88, "py": 108, "result": "miss", "target": "blue triangle", "clicked": "blue diamond", "found": 0, "lives": 1, "t": 1797361513.7084527}
+{"event": "click", "game": "hard-3000003-on-300-900", "px": 704, "py": 138, "result": "lose", "target": "blue triangle", "clicked": null, "found": 0, "lives": 0, "t": 1797361514.719001}
+{"event": "new", "game": "hard-3000004-off-0-0", "preset": "hard", "seed": 3000004, "style": "default", "transition_ms": [0, 0], "t": 1797361516.0888846}
+{"event": "click", "game": "hard-3000004-off-0-0", "px": 744, "py": 90, "result": "miss", "target": "orange arrow", "clicked": null, "found": 0, "lives": 2, "t": 1797361517.3861077}
+{"event": "click", "game": "hard-3000004-off-0-0", "px": 752, "py": 90, "result": "miss", "target": "orange arrow", "clicked": "blue arrow", "found": 0, "lives": 1, "t": 1797361518.3804128}
+{"event": "click", "game": "hard-3000004-off-0-0", "px": 744, "py": 90, "result": "lose", "target": "orange arrow", "clicked": null, "found": 0, "lives": 0, "t": 1797361519.3525727}
+{"event": "new", "game": "hard-3000004-on-0-0", "preset": "hard", "seed": 3000004, "style": "default", "transition_ms": [0, 0], "t": 1797361520.5062432}
+{"event": "click", "game": "hard-3000004-on-0-0", "px": 744, "py": 90, "result": "miss", "target": "orange arrow", "clicked": null, "found": 0, "lives": 2, "t": 1797361521.7132163}
+{"event": "click", "game": "hard-3000004-on-0-0", "px": 528, "py": 186, "result": "miss", "target": "orange arrow", "clicked": null, "found": 0, "lives": 1, "t": 1797361522.72973}
+{"event": "click", "game": "hard-3000004-on-0-0", "px": 576, "py": 354, "result": "hit", "target": "orange arrow", "clicked": null, "found": 1, "lives": 1, "t": 1797361523.72947}
+{"event": "click", "game": "hard-3000004-on-0-0", "px": 672, "py": 186, "result": "lose", "target": "purple hexagon", "clicked": null, "found": 1, "lives": 0, "t": 1797361524.7410743}
+{"event": "new", "game": "hard-3000004-off-300-900", "preset": "hard", "seed": 3000004, "style": "default", "transition_ms": [300, 900], "t": 1797361525.9119225}
+{"event": "click", "game": "hard-3000004-off-300-900", "px": 744, "py": 90, "result": "miss", "target": "orange arrow", "clicked": null, "found": 0, "lives": 2, "t": 1797361527.0914989}
+{"event": "click", "game": "hard-3000004-off-300-900", "px": 744, "py": 90, "result": "miss", "target": "orange arrow", "clicked": null, "found": 0, "lives": 1, "t": 1797361528.0855405}
+{"event": "click", "game": "hard-3000004-off-300-900", "px": 744, "py": 90, "result": "lose", "target": "orange arrow", "clicked": null, "found": 0, "lives": 0, "t": 1797361529.0631926}
+{"event": "new", "game": "hard-3000004-on-300-900", "preset": "hard", "seed": 3000004, "style": "default", "transition_ms": [300, 900], "t": 1797361530.231962}
+{"event": "click", "game": "hard-3000004-on-300-900", "px": 744, "py": 90, "result": "miss", "target": "orange arrow", "clicked": null, "found": 0, "lives": 2, "t": 1797361531.4851758}
+{"event": "click", "game": "hard-3000004-on-300-900", "px": 528, "py": 186, "result": "miss", "target": "orange arrow", "clicked": null, "found": 0, "lives": 1, "t": 1797361532.4806619}
+{"event": "click", "game": "hard-3000004-on-300-900", "px": 576, "py": 354, "result": "hit", "target": "orange arrow", "clicked": null, "found": 1, "lives": 1, "t": 1797361533.491492}
+{"event": "click", "game": "hard-3000004-on-300-900", "px": 672, "py": 186, "result": "lose", "target": "purple hexagon", "clicked": null, "found": 1, "lives": 0, "t": 1797361534.9793856}
+{"event": "new", "game": "hard-3000005-off-0-0", "preset": "hard", "seed": 3000005, "style": "default", "transition_ms": [0, 0], "t": 1797361536.3612096}
+{"event": "click", "game": "hard-3000005-off-0-0", "px": 560, "py": 210, "result": "hit", "target": "blue arrow", "clicked": null, "found": 1, "lives": 3, "t": 1797361537.6577663}
+{"event": "click", "game": "hard-3000005-off-0-0", "px": 488, "py": 564, "result": "hit", "target": "yellow circle", "clicked": null, "found": 2, "lives": 3, "t": 1797361538.6634285}
+{"event": "click", "game": "hard-3000005-off-0-0", "px": 352, "py": 126, "result": "miss", "target": "red hexagon", "clicked": null, "found": 2, "lives": 2, "t": 1797361539.6523645}
+{"event": "click", "game": "hard-3000005-off-0-0", "px": 352, "py": 126, "result": "miss", "target": "red hexagon", "clicked": null, "found": 2, "lives": 1, "t": 1797361540.652207}
+{"event": "click", "game": "hard-3000005-off-0-0", "px": 352, "py": 126, "result": "lose", "target": "red hexagon", "clicked": null, "found": 2, "lives": 0, "t": 1797361541.6355991}
+{"event": "new", "game": "hard-3000005-on-0-0", "preset": "hard", "seed": 3000005, "style": "default", "transition_ms": [0, 0], "t": 1797361542.812405}
+{"event": "click", "game": "hard-3000005-on-0-0", "px": 560, "py": 210, "result": "hit", "target": "blue arrow", "clicked": null, "found": 1, "lives": 3, "t": 1797361543.9798255}
+{"event": "click", "game": "hard-3000005-on-0-0", "px": 488, "py": 564, "result": "hit", "target": "yellow circle", "clicked": null, "found": 2, "lives": 3, "t": 1797361544.9803271}
+{"event": "click", "game": "hard-3000005-on-0-0", "px": 352, "py": 126, "result": "miss", "target": "red hexagon", "clicked": null, "found": 2, "lives": 2, "t": 1797361545.9690366}
+{"event": "click", "game": "hard-3000005-on-0-0", "px": 392, "py": 486, "result": "miss", "target": "red hexagon", "clicked": "orange star", "found": 2, "lives": 1, "t": 1797361546.9790652}
+{"event": "click", "game": "hard-3000005-on-0-0", "px": 320, "py": 126, "result": "lose", "target": "red hexagon", "clicked": "red arrow", "found": 2, "lives": 0, "t": 1797361547.9579227}
+{"event": "new", "game": "hard-3000005-off-300-900", "preset": "hard", "seed": 3000005, "style": "default", "transition_ms": [300, 900], "t": 1797361549.1358323}
+{"event": "click", "game": "hard-3000005-off-300-900", "px": 560, "py": 210, "result": "hit", "target": "blue arrow", "clicked": null, "found": 1, "lives": 3, "t": 1797361550.3625107}
+{"event": "click", "game": "hard-3000005-off-300-900", "px": 560, "py": 204, "result": "miss", "target": "yellow circle", "clicked": null, "found": 1, "lives": 2, "t": 1797361551.3025575}
+{"event": "click", "game": "hard-3000005-off-300-900", "px": 488, "py": 564, "result": "hit", "target": "yellow circle", "clicked": null, "found": 2, "lives": 2, "t": 1797361552.2910337}
+{"event": "click", "game": "hard-3000005-off-300-900", "px": 488, "py": 564, "result": "miss", "target": "red hexagon", "clicked": null, "found": 2, "lives": 1, "t": 1797361553.2798958}
+{"event": "click", "game": "hard-3000005-off-300-900", "px": 352, "py": 126, "result": "lose", "target": "red hexagon", "clicked": null, "found": 2, "lives": 0, "t": 1797361554.2633862}
+{"event": "new", "game": "hard-3000005-on-300-900", "preset": "hard", "seed": 3000005, "style": "default", "transition_ms": [300, 900], "t": 1797361555.4260151}
+{"event": "click", "game": "hard-3000005-on-300-900", "px": 560, "py": 210, "result": "hit", "target": "blue arrow", "clicked": null, "found": 1, "lives": 3, "t": 1797361556.6131475}
+{"event": "click", "game": "hard-3000005-on-300-900", "px": 488, "py": 564, "result": "hit", "target": "yellow circle", "clicked": null, "found": 2, "lives": 3, "t": 1797361557.9463341}
+{"event": "click", "game": "hard-3000005-on-300-900", "px": 352, "py": 126, "result": "miss", "target": "red hexagon", "clicked": null, "found": 2, "lives": 2, "t": 1797361559.5138211}
+{"event": "click", "game": "hard-3000005-on-300-900", "px": 392, "py": 486, "result": "miss", "target": "red hexagon", "clicked": "orange star", "found": 2, "lives": 1, "t": 1797361560.5079923}
+{"event": "click", "game": "hard-3000005-on-300-900", "px": 320, "py": 126, "result": "lose", "target": "red hexagon", "clicked": "red arrow", "found": 2, "lives": 0, "t": 1797361561.4795005}
+{"event": "new", "game": "hard-3000006-off-0-0", "preset": "hard", "seed": 3000006, "style": "default", "transition_ms": [0, 0], "t": 1797361562.8244307}
+{"event": "click", "game": "hard-3000006-off-0-0", "px": 728, "py": 552, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361564.067766}
+{"event": "click", "game": "hard-3000006-off-0-0", "px": 728, "py": 552, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361565.0628712}
+{"event": "click", "game": "hard-3000006-off-0-0", "px": 672, "py": 126, "result": "lose", "target": "brown moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361566.0463252}
+{"event": "new", "game": "hard-3000006-on-0-0", "preset": "hard", "seed": 3000006, "style": "default", "transition_ms": [0, 0], "t": 1797361567.1940494}
+{"event": "click", "game": "hard-3000006-on-0-0", "px": 728, "py": 552, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361568.5071867}
+{"event": "click", "game": "hard-3000006-on-0-0", "px": 672, "py": 126, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361569.5184035}
+{"event": "click", "game": "hard-3000006-on-0-0", "px": 712, "py": 552, "result": "lose", "target": "brown moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361570.529783}
+{"event": "new", "game": "hard-3000006-off-300-900", "preset": "hard", "seed": 3000006, "style": "default", "transition_ms": [300, 900], "t": 1797361571.701643}
+{"event": "click", "game": "hard-3000006-off-300-900", "px": 728, "py": 552, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361572.9680638}
+{"event": "click", "game": "hard-3000006-off-300-900", "px": 728, "py": 552, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361573.9637291}
+{"event": "click", "game": "hard-3000006-off-300-900", "px": 672, "py": 126, "result": "lose", "target": "brown moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361574.9521575}
+{"event": "new", "game": "hard-3000006-on-300-900", "preset": "hard", "seed": 3000006, "style": "default", "transition_ms": [300, 900], "t": 1797361576.120653}
+{"event": "click", "game": "hard-3000006-on-300-900", "px": 728, "py": 552, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361577.5790958}
+{"event": "click", "game": "hard-3000006-on-300-900", "px": 664, "py": 126, "result": "miss", "target": "brown moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361578.60187}
+{"event": "click", "game": "hard-3000006-on-300-900", "px": 712, "py": 558, "result": "lose", "target": "brown moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361579.612568}
+{"event": "new", "game": "hard-3000007-off-0-0", "preset": "hard", "seed": 3000007, "style": "default", "transition_ms": [0, 0], "t": 1797361580.974471}
+{"event": "click", "game": "hard-3000007-off-0-0", "px": 368, "py": 372, "result": "miss", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 2, "t": 1797361582.412745}
+{"event": "click", "game": "hard-3000007-off-0-0", "px": 368, "py": 372, "result": "miss", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 1, "t": 1797361583.4180584}
+{"event": "click", "game": "hard-3000007-off-0-0", "px": 368, "py": 372, "result": "lose", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 0, "t": 1797361584.4070559}
+{"event": "new", "game": "hard-3000007-on-0-0", "preset": "hard", "seed": 3000007, "style": "default", "transition_ms": [0, 0], "t": 1797361585.5650506}
+{"event": "click", "game": "hard-3000007-on-0-0", "px": 368, "py": 372, "result": "miss", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 2, "t": 1797361586.8465538}
+{"event": "click", "game": "hard-3000007-on-0-0", "px": 368, "py": 366, "result": "miss", "target": "pink triangle", "clicked": null, "found": 0, "lives": 1, "t": 1797361587.8797095}
+{"event": "click", "game": "hard-3000007-on-0-0", "px": 368, "py": 372, "result": "lose", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 0, "t": 1797361588.88565}
+{"event": "new", "game": "hard-3000007-off-300-900", "preset": "hard", "seed": 3000007, "style": "default", "transition_ms": [300, 900], "t": 1797361590.0556393}
+{"event": "click", "game": "hard-3000007-off-300-900", "px": 368, "py": 372, "result": "miss", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 2, "t": 1797361591.3129194}
+{"event": "click", "game": "hard-3000007-off-300-900", "px": 376, "py": 372, "result": "miss", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 1, "t": 1797361592.3009634}
+{"event": "click", "game": "hard-3000007-off-300-900", "px": 368, "py": 372, "result": "lose", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 0, "t": 1797361593.2914524}
+{"event": "new", "game": "hard-3000007-on-300-900", "preset": "hard", "seed": 3000007, "style": "default", "transition_ms": [300, 900], "t": 1797361594.460894}
+{"event": "click", "game": "hard-3000007-on-300-900", "px": 368, "py": 372, "result": "miss", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 2, "t": 1797361595.7129343}
+{"event": "click", "game": "hard-3000007-on-300-900", "px": 368, "py": 366, "result": "miss", "target": "pink triangle", "clicked": null, "found": 0, "lives": 1, "t": 1797361596.7298305}
+{"event": "click", "game": "hard-3000007-on-300-900", "px": 368, "py": 372, "result": "lose", "target": "pink triangle", "clicked": "yellow star", "found": 0, "lives": 0, "t": 1797361597.740995}
+{"event": "new", "game": "hard-3000008-off-0-0", "preset": "hard", "seed": 3000008, "style": "default", "transition_ms": [0, 0], "t": 1797361599.093569}
+{"event": "click", "game": "hard-3000008-off-0-0", "px": 112, "py": 414, "result": "miss", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 2, "t": 1797361600.335489}
+{"event": "click", "game": "hard-3000008-off-0-0", "px": 112, "py": 414, "result": "miss", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 1, "t": 1797361601.3240318}
+{"event": "click", "game": "hard-3000008-off-0-0", "px": 112, "py": 414, "result": "lose", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 0, "t": 1797361602.378928}
+{"event": "new", "game": "hard-3000008-on-0-0", "preset": "hard", "seed": 3000008, "style": "default", "transition_ms": [0, 0], "t": 1797361603.5424526}
+{"event": "click", "game": "hard-3000008-on-0-0", "px": 112, "py": 414, "result": "miss", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 2, "t": 1797361604.8015802}
+{"event": "click", "game": "hard-3000008-on-0-0", "px": 752, "py": 90, "result": "miss", "target": "red heart", "clicked": "red cross", "found": 0, "lives": 1, "t": 1797361605.8187866}
+{"event": "click", "game": "hard-3000008-on-0-0", "px": 760, "py": 90, "result": "lose", "target": "red heart", "clicked": "red cross", "found": 0, "lives": 0, "t": 1797361606.8296015}
+{"event": "new", "game": "hard-3000008-off-300-900", "preset": "hard", "seed": 3000008, "style": "default", "transition_ms": [300, 900], "t": 1797361608.0091708}
+{"event": "click", "game": "hard-3000008-off-300-900", "px": 112, "py": 414, "result": "miss", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 2, "t": 1797361609.2404552}
+{"event": "click", "game": "hard-3000008-off-300-900", "px": 112, "py": 414, "result": "miss", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 1, "t": 1797361610.2348416}
+{"event": "click", "game": "hard-3000008-off-300-900", "px": 112, "py": 414, "result": "lose", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 0, "t": 1797361611.2239006}
+{"event": "new", "game": "hard-3000008-on-300-900", "preset": "hard", "seed": 3000008, "style": "default", "transition_ms": [300, 900], "t": 1797361612.3705964}
+{"event": "click", "game": "hard-3000008-on-300-900", "px": 112, "py": 414, "result": "miss", "target": "red heart", "clicked": "red circle", "found": 0, "lives": 2, "t": 1797361613.6740005}
+{"event": "click", "game": "hard-3000008-on-300-900", "px": 752, "py": 90, "result": "miss", "target": "red heart", "clicked": "red cross", "found": 0, "lives": 1, "t": 1797361614.6848087}
+{"event": "click", "game": "hard-3000008-on-300-900", "px": 760, "py": 96, "result": "lose", "target": "red heart", "clicked": "red cross", "found": 0, "lives": 0, "t": 1797361615.7019498}
+{"event": "new", "game": "hard-3000009-off-0-0", "preset": "hard", "seed": 3000009, "style": "default", "transition_ms": [0, 0], "t": 1797361617.06965}
+{"event": "click", "game": "hard-3000009-off-0-0", "px": 648, "py": 174, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361618.301904}
+{"event": "click", "game": "hard-3000009-off-0-0", "px": 648, "py": 174, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361619.3130324}
+{"event": "click", "game": "hard-3000009-off-0-0", "px": 648, "py": 174, "result": "lose", "target": "purple moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361620.3066018}
+{"event": "new", "game": "hard-3000009-on-0-0", "preset": "hard", "seed": 3000009, "style": "default", "transition_ms": [0, 0], "t": 1797361621.4654794}
+{"event": "click", "game": "hard-3000009-on-0-0", "px": 648, "py": 174, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361622.5353065}
+{"event": "click", "game": "hard-3000009-on-0-0", "px": 640, "py": 168, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361623.4849818}
+{"event": "click", "game": "hard-3000009-on-0-0", "px": 640, "py": 168, "result": "lose", "target": "purple moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361624.457271}
+{"event": "new", "game": "hard-3000009-off-300-900", "preset": "hard", "seed": 3000009, "style": "default", "transition_ms": [300, 900], "t": 1797361625.6381705}
+{"event": "click", "game": "hard-3000009-off-300-900", "px": 648, "py": 174, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361626.8793144}
+{"event": "click", "game": "hard-3000009-off-300-900", "px": 648, "py": 174, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361627.8622622}
+{"event": "click", "game": "hard-3000009-off-300-900", "px": 648, "py": 174, "result": "lose", "target": "purple moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361628.8624873}
+{"event": "new", "game": "hard-3000009-on-300-900", "preset": "hard", "seed": 3000009, "style": "default", "transition_ms": [300, 900], "t": 1797361630.0067387}
+{"event": "click", "game": "hard-3000009-on-300-900", "px": 648, "py": 174, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 2, "t": 1797361631.2960029}
+{"event": "click", "game": "hard-3000009-on-300-900", "px": 640, "py": 168, "result": "miss", "target": "purple moon", "clicked": null, "found": 0, "lives": 1, "t": 1797361632.2623765}
+{"event": "click", "game": "hard-3000009-on-300-900", "px": 640, "py": 168, "result": "lose", "target": "purple moon", "clicked": null, "found": 0, "lives": 0, "t": 1797361633.211947}

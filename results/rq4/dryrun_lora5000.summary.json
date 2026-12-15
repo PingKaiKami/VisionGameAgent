@@ -1,0 +1,34 @@
+{
+ "verify=off transition=0-0": {
+  "games": 60,
+  "safety_aborts": 0,
+  "dry_hit_rate": 1,
+  "decision_to_click_s_median": 0.8407250499985821,
+  "model_s_median": 0.8281735000018671,
+  "capture_s_median": 0.009618100004445296
+ },
+ "verify=off transition=0-0 easy": {
+  "games": 20,
+  "safety_aborts": 0,
+  "dry_hit_rate": 1,
+  "decision_to_click_s_median": 0.8455395000019053,
+  "model_s_median": 0.8325158999978157,
+  "capture_s_median": 0.008838450001348974
+ },
+ "verify=off transition=0-0 medium": {
+  "games": 20,
+  "safety_aborts": 0,
+  "dry_hit_rate": 1,
+  "decision_to_click_s_median": 0.8400966500012146,
+  "model_s_median": 0.8273172000044724,
+  "capture_s_median": 0.01004214999920805
+ },
+ "verify=off transition=0-0 hard": {
+  "games": 20,
+  "safety_aborts": 0,
+  "dry_hit_rate": 1,
+  "decision_to_click_s_median": 0.8332787999970606,
+  "model_s_median": 0.8207616000036069,
+  "capture_s_median": 0.009497099999862257
+ }
+}

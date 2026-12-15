@@ -1,0 +1,32 @@
+{
+ "verify=on transition=0-0": {
+  "games": 6,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 30,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.12674305000473396,
+  "decision_to_click_s_median": 0.4318911499976821,
+  "model_s_median": 0.07193225000082748,
+  "capture_s_median": 0.00901825000255485
+ },
+ "verify=on transition=0-0 hard": {
+  "games": 6,
+  "safety_aborts": 0,
+  "win_rate": 1,
+  "mean_found": 5,
+  "clicks": 30,
+  "misses": 0,
+  "ignored": 0,
+  "after_over": 0,
+  "click_accuracy": 1.0,
+  "verify_s_median": 0.12674305000473396,
+  "decision_to_click_s_median": 0.4318911499976821,
+  "model_s_median": 0.07193225000082748,
+  "capture_s_median": 0.00901825000255485
+ }
+}

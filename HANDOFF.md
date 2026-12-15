@@ -21,7 +21,7 @@
 | RQ2 Token selection 消融 | 🟥 **v2 訓練已依原負責人決定停止（2026-12-15），沒有訓練結果**；4070 上的訓練資料（AMEX、ShowUI-web/desktop）與 checkpoint 已刪除。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)）。v1 見 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)，僅供參考 |
 | RQ3 找東西：零樣本 vs LoRA vs 規則 | ✅ 完成（[docs/results_rq3_findit.md](docs/results_rq3_findit.md)）：單步命中 零樣本 57.2% → LoRA 200 88.8% → 5,000 96.3%；沒訓練過的換皮畫風 LoRA 5,000 仍 94.3%，規則式從 99.7% 掉到 62.8%。勝率（中等）零樣本 4%、LoRA 5,000 98% |
 | RQ3 對照：踩地雷 | ✅ 完成（[docs/results_rq3_minesweeper.md](docs/results_rq3_minesweeper.md)）：需要推理，LoRA 5,000 單步正確只有 28.0%，勝率全部 0%；規則式 96% / 81% |
-| RQ4 真實螢幕部署＋安全層 | ⬜ 未開始 |
+| RQ4 真實螢幕部署＋安全層 | ✅ 完成（[docs/results_rq4_deploy.md](docs/results_rq4_deploy.md)）：真實視窗＋真實滑鼠，座標誤差 0 px；LoRA 5,000 勝率 93%（離線一致）；有命中動畫時沒驗證 0% → 有驗證 93%（規則式 17% → 100%）；安全演練 14/14 符合預期，0 次點到視窗外 |
 
 ### RQ1 結果（[docs/results_rq1_screenspot.md](docs/results_rq1_screenspot.md)）
 | | Mobile Text | Mobile Icon | Desktop Text | Desktop Icon | Web Text | Web Icon | Avg |
@@ -90,8 +90,11 @@ wsl -e bash /mnt/d/VisionGameAgent/scripts/wsl_setup.sh
 | `scripts/gen_minesweeper_data.py` | RQ3 資料（`data/Minesweeper`，依局切分；約 10 分鐘可重建） |
 | `scripts/eval_minesweeper.py` | RQ3 評估：`--agent showui/rule/random`、`--task step/ground/play` |
 | `scripts/train_rq3.sh` / `run_rq3.sh` | RQ3 LoRA 訓練（WSL，`GAME=FindIt TAG_PREFIX=rq3f` 切換遊戲）；`run_rq3.sh` 是踩地雷的一條龍 |
-| `tests/` | 31 個單元測試（顯存修正、UI 圖、篩選數量、LoRA 合併、踩地雷規則／解答器對暴力列舉／感知、找東西場景／對局／規則式感知） |
-| `results/` | RQ1 完整結果、RQ2 log、RQ3 逐筆結果（找東西 `rq3f_*`、踩地雷 `rq3_*`、踩地雷診斷 `rq3_diag/`） |
+| `src/showui_game/deploy/` | RQ4 部署層（改寫自 VisionChessAgent）：視窗與 DPI（`win.py`）、擷取（`capture.py`）、安全檢查（`safety.py`：前景、安全框、角落中止、使用者介入、點擊上限）、滑鼠（`input_controller.py`：預設 dry-run、分步移動） |
+| `src/showui_game/findit/window_app.py` / `hud.py` | RQ4 遊戲視窗（獨立程序，記錄收到的點擊）／從截圖讀狀態列 |
+| `scripts/rq4_findit_live.py` / `rq4_safety_drills.py` / `run_rq4.sh` | RQ4：校準、dry-run、live 對局（verify on/off × 命中動畫）、安全演練 |
+| `tests/` | 43 個單元測試（顯存修正、UI 圖、篩選數量、LoRA 合併、踩地雷規則／解答器對暴力列舉／感知、找東西場景／對局／規則式感知、RQ4 安全層與狀態列讀取） |
+| `results/` | RQ1 完整結果、RQ2 log、RQ3 逐筆結果（找東西 `rq3f_*`、踩地雷 `rq3_*`、踩地雷診斷 `rq3_diag/`）、RQ4 逐局結果與演練（`rq4/`） |
 | `docs/literature_review.md` | 選題時的文獻回顧 |
 
 ## 7. 下一步（依順序）
@@ -130,10 +133,14 @@ bash scripts/run_rq3.sh
 ```
 規則式與隨機對照：`python scripts\eval_minesweeper.py --agent rule --task play --out results\rq3_rule_play.jsonl`（`--task step` 同理）。LoRA checkpoint 在 `checkpoints/rq3_n{200,1000,5000}`（不進 git）。
 
-### 7.3 RQ4 螢幕部署
-- 沿用 `D:\VisionChessAgent` 的 capture / window / safety / input_controller。
-- 只在遊戲視窗內點擊、預設 dry-run、滑鼠移到角落即中止、點擊後重新截圖驗證。
-- 比較有／無動作後驗證的失誤次數與完成率。
+### 7.3 RQ4 螢幕部署（已完成，重跑方式）
+需要 `checkpoints/rq3f_n5000`（RQ3 產生）。執行時滑鼠由代理控制，移到螢幕任一角落即中止；只在單螢幕、100% 縮放下測過。
+```powershell
+.venv\Scripts\python.exe scripts\rq4_findit_live.py --mode calibrate --live --games 3 --out results\rq4\calibrate
+```
+```powershell
+bash scripts/run_rq4.sh
+```
 
 ## 8. 已知小問題
 - DeepSpeed 用 0.15.4；官方指定的 0.13.1 未測。
