@@ -18,3 +18,4 @@ model: checkpoints/rq2_rand_s2
 [225/1272] acc so far 0.138  elapsed 2.0min  eta 9.2min  peak 4.61GiB
 [250/1272] acc so far 0.132  elapsed 2.2min  eta 9.1min  peak 4.61GiB
 [275/1272] acc so far 0.127  elapsed 2.5min  eta 9.0min  peak 4.61GiB
+[300/1272] acc so far 0.120  elapsed 2.7min  eta 8.9min  peak 4.61GiB

@@ -1,5 +1,5 @@
-updated: 2026-12-19T22:55:45+08:00
-NVIDIA GeForce RTX 5070 Ti, 7343 MiB, 91 %, 51
+updated: 2026-12-19T22:56:09+08:00
+NVIDIA GeForce RTX 5070 Ti, 7341 MiB, 68 %, 52
 --- run log
 394 tensors, 20.0 MiB -> exports/rq2_ui_s2.safetensors
 === ui_s2 eval start 2026-12-19T20:17:46+08:00
@@ -18,8 +18,8 @@ example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 
 === rand_s2 eval start 2026-12-19T22:52:45+08:00
 --- newest training/eval log
 results/eval_rq2_rand_s2.log
-[175/1272] acc so far 0.143  elapsed 1.4min  eta 9.1min  peak 4.61GiB
 [200/1272] acc so far 0.125  elapsed 1.7min  eta 9.3min  peak 4.61GiB
 [225/1272] acc so far 0.138  elapsed 2.0min  eta 9.2min  peak 4.61GiB
 [250/1272] acc so far 0.132  elapsed 2.2min  eta 9.1min  peak 4.61GiB
 [275/1272] acc so far 0.127  elapsed 2.5min  eta 9.0min  peak 4.61GiB
+[300/1272] acc so far 0.120  elapsed 2.7min  eta 8.9min  peak 4.61GiB

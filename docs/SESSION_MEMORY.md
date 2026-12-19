@@ -13,7 +13,7 @@
 | v1 未設種子那次（300 步） | `main` | 完成：off 9.1 / ui 14.0 / rand 14.1 |
 | v1 種子 3（另一台 RTX 4070 SUPER） | `rq2-v1-seeds` | 完成：off 17.3 / ui 18.9 / rand 18.6 |
 | v1 種子 1（這台） | `temp` | 完成：off 10.2 / ui 9.4 / rand 10.7 |
-| v1 種子 2（這台） | `temp` | off 16.9 / ui 15.6 完成；rand 於 2026-12-19 22:13 訓練到 170/300 步，有無跑完看 `results/rq2_rand_s2.summary.json` |
+| v1 種子 2（這台） | `temp` | off 16.9 / ui 15.6 完成；rand 訓練完成，有無評估看 `results/rq2_rand_s2.summary.json` |
 | v1 種子 4（這台） | – | 沒有開始 |
 | v2 論文設定，種子 2（這台） | `rq2p-s2-day1` | off 跑到 5250/12500 步，checkpoint 已不在；`main` 的 HANDOFF 記錄 v2 於 12/15 停止 |
 
@@ -41,9 +41,9 @@
 - 訓練時間（分）：種子 1 off 50.0 / ui 40.6 / rand 43.1；種子 2 off 132.2 / ui 141.7。**種子 2 的時間不可用來算加速倍數**：同樣設定慢了約 3 倍。
 - 變慢的原因未確認。22:13 看到訓練程式用了 15.6GB 專用顯示記憶體，另有 15.2GB 溢到共用記憶體，GPU 只耗 65W/300W，疑似顯存溢出。種子 1 的 allocated 峰值（17.2GB）也超過 16GB，所以它的加速倍數也只能參考。
 - `.wslconfig`（memory=48GB、swap=32GB）已於 12-19 寫好，WSL 重啟後才生效；重開機後請確認檔案還在。
-- 種子 1 的三組與種子 2 的 off、ui 的 LoRA adapter 已上傳到 [Release rq2-seeds-1-2](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seeds-1-2)，SHA-256 與本機一致。起點是 Qwen2-VL-2B-Instruct（檔案 metadata 的 `model_id` 寫 ShowUI-2B，那只是模型程式的名稱）。rand_s2 不在內。
+- 種子 1 的三組與種子 2 的 off、ui 的 LoRA adapter 已上傳到 [Release rq2-seeds-1-2](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seeds-1-2)，SHA-256 與本機一致。起點是 Qwen2-VL-2B-Instruct（檔案 metadata 的 `model_id` 寫 ShowUI-2B，那只是模型程式的名稱）。rand_s2 也在內。
 
-- 2026-12-19 22:55 使用者關機，rand_s2 沒有評估結果（訓練記錄最後一行 `Epoch: [0][300/300]`）。若檔案還在也無法續跑，要整組重跑：`SEEDS="2 4" bash scripts/run_rq2_session.sh`（先設 DEADLINE）。
+- 2026-12-19 22:51 rand_s2 訓練完成（300/300），adapter 已上傳到同一個 Release。22:57 使用者關機前評估還沒跑完；若沒有 `results/rq2_rand_s2.summary.json`，**不用重新訓練**，下載 adapter 合併回 Qwen2-VL-2B-Instruct 後跑 `scripts/eval_screenspot.py` 即可（約 14 分鐘）。`results/rq2_rand_s2.jsonl` 可能只有部分結果，請勿拿來算分。
 
 ## 環境備忘
 - Windows 沒有裝 git，git 與訓練都在 WSL（root）裡跑。規格見 [rq2_seed_runs.md](rq2_seed_runs.md)。
