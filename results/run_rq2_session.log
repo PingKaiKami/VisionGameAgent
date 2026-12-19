@@ -36,3 +36,5 @@ example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 
 === rand_s1 eval start 2026-12-19T15:14:39+08:00
 === rand_s1 eval exit 0 2026-12-19T15:27:57+08:00
 Avg (of groups) 10.68   micro 11.64
+15:28:01 pushed daa0515
+=== off_s2 train start 2026-12-19T15:28:01+08:00
