@@ -51,3 +51,14 @@ example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 
 Avg (of groups) 16.89   micro 18.16
 17:54:50 pushed 0210fbc
 === ui_s2 train start 2026-12-19T17:54:50+08:00
+=== ui_s2 train exit 0 2026-12-19T20:16:36+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.63it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.15it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.76it/s]
+[2026-12-19 20:17:11,233] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_ui_s2
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000858306884765625
+394 tensors, 20.0 MiB -> exports/rq2_ui_s2.safetensors
+=== ui_s2 eval start 2026-12-19T20:17:46+08:00
+=== ui_s2 eval exit 0 2026-12-19T20:31:31+08:00
+Avg (of groups) 15.63   micro 16.90
