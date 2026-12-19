@@ -1,5 +1,5 @@
-updated: 2026-12-19T22:14:44+08:00
-NVIDIA GeForce RTX 5070 Ti, 15881 MiB, 66 %, 42
+updated: 2026-12-19T22:38:41+08:00
+NVIDIA GeForce RTX 5070 Ti, 15886 MiB, 100 %, 42
 --- run log
 17:54:50 pushed 0210fbc
 === ui_s2 train start 2026-12-19T17:54:50+08:00
@@ -18,6 +18,6 @@ Avg (of groups) 15.63   micro 16.90
 === rand_s2 train start 2026-12-19T20:31:34+08:00
 --- newest training/eval log
 results/train_rq2_rand_s2.log
-(h)  0.252 ( 0.252)	Loss 0.2113 (0.2037)	Seq Len 1880.000 (1880.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
-Epoch: [0][169/300]	Batch time (s) 29.010 (29.010)	Iter time (s)  7.252 ( 7.252)	Epoch time (h)  0.604 ( 0.604)	Remain time (h)  0.264 ( 0.264)	Loss 0.1770 (0.1740)	Seq Len 2054.000 (2054.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
-Epoch: [0][170/300]	Batch time (s) 102.554 (102.554)	Iter time (s) 25.639 (25.639)	Epoch time (h)  2.137 ( 2.137)	Remain time (h)  0.926 ( 0.926)	Loss 0.2216 (0.2001)	Seq Len 2085.000 (2085.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+e (h)  0.060 ( 0.060)	Loss 0.1741 (0.1878)	Seq Len 1475.000 (1475.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][238/300]	Batch time (s) 31.504 (31.504)	Iter time (s)  7.876 ( 7.876)	Epoch time (h)  0.656 ( 0.656)	Remain time (h)  0.136 ( 0.136)	Loss 0.0936 (0.1790)	Seq Len 2055.000 (2055.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][239/300]	Batch time (s) 40.868 (40.868)	Iter time (s) 10.217 (10.217)	Epoch time (h)  0.851 ( 0.851)	Remain time (h)  0.173 ( 0.173)	Loss 0.1602 (0.1612)	Seq Len 1584.000 (1584.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
