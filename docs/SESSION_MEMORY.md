@@ -41,7 +41,7 @@
 - 訓練時間（分）：種子 1 off 50.0 / ui 40.6 / rand 43.1；種子 2 off 132.2 / ui 141.7。**種子 2 的時間不可用來算加速倍數**：同樣設定慢了約 3 倍。
 - 變慢的原因未確認。22:13 看到訓練程式用了 15.6GB 專用顯示記憶體，另有 15.2GB 溢到共用記憶體，GPU 只耗 65W/300W，疑似顯存溢出。種子 1 的 allocated 峰值（17.2GB）也超過 16GB，所以它的加速倍數也只能參考。
 - `.wslconfig`（memory=48GB、swap=32GB）已於 12-19 寫好，WSL 重啟後才生效；重開機後請確認檔案還在。
-- LoRA adapter 在本機 `exports/`（gitignored），沒有隨 `temp` 上傳。
+- 種子 1 的三組與種子 2 的 off、ui 的 LoRA adapter 已上傳到 [Release rq2-seeds-1-2](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seeds-1-2)，SHA-256 與本機一致。起點是 Qwen2-VL-2B-Instruct（檔案 metadata 的 `model_id` 寫 ShowUI-2B，那只是模型程式的名稱）。rand_s2 不在內。
 
 ## 環境備忘
 - Windows 沒有裝 git，git 與訓練都在 WSL（root）裡跑。規格見 [rq2_seed_runs.md](rq2_seed_runs.md)。
