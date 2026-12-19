@@ -1,8 +1,6 @@
-updated: 2026-12-19T17:54:47+08:00
-NVIDIA GeForce RTX 5070 Ti, 329 MiB, 0 %, 51
+updated: 2026-12-19T18:35:06+08:00
+NVIDIA GeForce RTX 5070 Ti, 15855 MiB, 99 %, 39
 --- run log
-=== rand_s1 eval exit 0 2026-12-19T15:27:57+08:00
-Avg (of groups) 10.68   micro 11.64
 15:28:01 pushed daa0515
 === off_s2 train start 2026-12-19T15:28:01+08:00
 === off_s2 train exit 0 2026-12-19T17:40:21+08:00
@@ -16,10 +14,10 @@ example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 
 === off_s2 eval start 2026-12-19T17:41:10+08:00
 === off_s2 eval exit 0 2026-12-19T17:54:47+08:00
 Avg (of groups) 16.89   micro 18.16
+17:54:50 pushed 0210fbc
+=== ui_s2 train start 2026-12-19T17:54:50+08:00
 --- newest training/eval log
-results/eval_rq2_off_s2.log
-[1272/1272] acc so far 0.182  elapsed 12.9min  eta 0.0min  peak 4.61GiB
-
-n=1272  parse_failures=0  mean_latency=0.53s
-mobile/text 32.6 | mobile/icon 12.7 | desktop/text 14.9 | desktop/icon 8.6 | web/text 20.4 | web/icon 12.1
-Avg (of groups) 16.89   micro 18.16
+results/train_rq2_ui_s2.log
+e (h)  0.342 ( 0.342)	Loss 0.1874 (0.2051)	Seq Len 3648.000 (3648.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 33/300]	Batch time (s) 20.304 (20.304)	Iter time (s)  5.076 ( 5.076)	Epoch time (h)  0.423 ( 0.423)	Remain time (h)  0.376 ( 0.376)	Loss 0.1971 (0.2166)	Seq Len 3145.000 (3145.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 34/300]	Batch time (s) 31.503 (31.503)	Iter time (s)  7.876 ( 7.876)	Epoch time (h)  0.656 ( 0.656)	Remain time (h)  0.582 ( 0.582)	Loss 0.1884 (0.2073)	Seq Len 2471.000 (2471.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
