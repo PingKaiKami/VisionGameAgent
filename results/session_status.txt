@@ -1,8 +1,6 @@
-updated: 2026-12-19T14:30:33+08:00
-NVIDIA GeForce RTX 5070 Ti, 287 MiB, 0 %, 54
+updated: 2026-12-19T14:31:32+08:00
+NVIDIA GeForce RTX 5070 Ti, 15934 MiB, 39 %, 50
 --- run log
-=== off_s1 eval exit 0 2026-12-19T13:35:51+08:00
-Avg (of groups) 10.23   micro 11.24
 13:35:53 pushed e5a2e12
 === ui_s1 train start 2026-12-19T13:35:53+08:00
 === ui_s1 train exit 0 2026-12-19T14:16:34+08:00
@@ -16,10 +14,12 @@ example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 
 === ui_s1 eval start 2026-12-19T14:17:23+08:00
 === ui_s1 eval exit 0 2026-12-19T14:30:33+08:00
 Avg (of groups) 9.44   micro 10.38
+14:30:36 pushed 31ee9d8
+=== rand_s1 train start 2026-12-19T14:30:36+08:00
 --- newest training/eval log
-results/eval_rq2_ui_s1.log
-[1272/1272] acc so far 0.104  elapsed 12.7min  eta 0.0min  peak 4.61GiB
-
-n=1272  parse_failures=0  mean_latency=0.53s
-mobile/text 17.6 | mobile/icon 8.3 | desktop/text 7.7 | desktop/icon 0.7 | web/text 12.6 | web/icon 9.7
-Avg (of groups) 9.44   micro 10.38
+results/train_rq2_rand_s1.log
+        "contiguous_gradients": true
+    }
+}
+/root/showui-train/.venv/lib/python3.11/site-packages/torch/utils/checkpoint.py:86: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
