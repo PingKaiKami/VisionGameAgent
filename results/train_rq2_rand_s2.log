@@ -854,3 +854,98 @@ Epoch: [0][236/300]	Batch time (s)  7.185 ( 7.185)	Iter time (s)  1.796 ( 1.796)
 Epoch: [0][237/300]	Batch time (s) 13.726 (13.726)	Iter time (s)  3.431 ( 3.431)	Epoch time (h)  0.286 ( 0.286)	Remain time (h)  0.060 ( 0.060)	Loss 0.1741 (0.1878)	Seq Len 1475.000 (1475.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
 Epoch: [0][238/300]	Batch time (s) 31.504 (31.504)	Iter time (s)  7.876 ( 7.876)	Epoch time (h)  0.656 ( 0.656)	Remain time (h)  0.136 ( 0.136)	Loss 0.0936 (0.1790)	Seq Len 2055.000 (2055.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
 Epoch: [0][239/300]	Batch time (s) 40.868 (40.868)	Iter time (s) 10.217 (10.217)	Epoch time (h)  0.851 ( 0.851)	Remain time (h)  0.173 ( 0.173)	Loss 0.1602 (0.1612)	Seq Len 1584.000 (1584.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][240/300]	Batch time (s) 17.479 (17.479)	Iter time (s)  4.370 ( 4.370)	Epoch time (h)  0.364 ( 0.364)	Remain time (h)  0.073 ( 0.073)	Loss 0.2395 (0.2000)	Seq Len 1739.000 (1739.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][241/300]	Batch time (s) 29.263 (29.263)	Iter time (s)  7.316 ( 7.316)	Epoch time (h)  0.610 ( 0.610)	Remain time (h)  0.120 ( 0.120)	Loss 0.1818 (0.1848)	Seq Len 1485.000 (1485.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][242/300]	Batch time (s) 51.136 (51.136)	Iter time (s) 12.784 (12.784)	Epoch time (h)  1.065 ( 1.065)	Remain time (h)  0.206 ( 0.206)	Loss 0.1726 (0.1813)	Seq Len 1458.000 (1458.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][243/300]	Batch time (s)  2.761 ( 2.761)	Iter time (s)  0.690 ( 0.690)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.011 ( 0.011)	Loss 0.2035 (0.2000)	Seq Len 1832.000 (1832.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][244/300]	Batch time (s) 12.693 (12.693)	Iter time (s)  3.173 ( 3.173)	Epoch time (h)  0.264 ( 0.264)	Remain time (h)  0.049 ( 0.049)	Loss 0.1626 (0.1889)	Seq Len 3548.000 (3548.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][245/300]	Batch time (s)  8.404 ( 8.404)	Iter time (s)  2.101 ( 2.101)	Epoch time (h)  0.175 ( 0.175)	Remain time (h)  0.032 ( 0.032)	Loss 0.1799 (0.1730)	Seq Len 1715.000 (1715.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][246/300]	Batch time (s) 13.223 (13.223)	Iter time (s)  3.306 ( 3.306)	Epoch time (h)  0.275 ( 0.275)	Remain time (h)  0.050 ( 0.050)	Loss 0.1629 (0.1895)	Seq Len 1512.000 (1512.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][247/300]	Batch time (s) 44.454 (44.454)	Iter time (s) 11.114 (11.114)	Epoch time (h)  0.926 ( 0.926)	Remain time (h)  0.164 ( 0.164)	Loss 0.1710 (0.1799)	Seq Len 3878.000 (3878.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][248/300]	Batch time (s)  9.664 ( 9.664)	Iter time (s)  2.416 ( 2.416)	Epoch time (h)  0.201 ( 0.201)	Remain time (h)  0.035 ( 0.035)	Loss 0.2070 (0.1997)	Seq Len 2192.000 (2192.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][249/300]	Batch time (s)  5.794 ( 5.794)	Iter time (s)  1.449 ( 1.449)	Epoch time (h)  0.121 ( 0.121)	Remain time (h)  0.021 ( 0.021)	Loss 0.1663 (0.1538)	Seq Len 1464.000 (1464.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][250/300]	Batch time (s)  7.967 ( 7.967)	Iter time (s)  1.992 ( 1.992)	Epoch time (h)  0.166 ( 0.166)	Remain time (h)  0.028 ( 0.028)	Loss 0.1759 (0.1814)	Seq Len 2123.000 (2123.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][251/300]	Batch time (s)  6.131 ( 6.131)	Iter time (s)  1.533 ( 1.533)	Epoch time (h)  0.128 ( 0.128)	Remain time (h)  0.021 ( 0.021)	Loss 0.1552 (0.1943)	Seq Len 2612.000 (2612.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][252/300]	Batch time (s) 17.439 (17.439)	Iter time (s)  4.360 ( 4.360)	Epoch time (h)  0.363 ( 0.363)	Remain time (h)  0.058 ( 0.058)	Loss 0.1895 (0.1802)	Seq Len 4288.000 (4288.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][253/300]	Batch time (s)  5.697 ( 5.697)	Iter time (s)  1.424 ( 1.424)	Epoch time (h)  0.119 ( 0.119)	Remain time (h)  0.019 ( 0.019)	Loss 0.1833 (0.1700)	Seq Len 2563.000 (2563.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][254/300]	Batch time (s)  6.477 ( 6.477)	Iter time (s)  1.619 ( 1.619)	Epoch time (h)  0.135 ( 0.135)	Remain time (h)  0.021 ( 0.021)	Loss 0.1609 (0.1984)	Seq Len 1439.000 (1439.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][255/300]	Batch time (s) 18.212 (18.212)	Iter time (s)  4.553 ( 4.553)	Epoch time (h)  0.379 ( 0.379)	Remain time (h)  0.057 ( 0.057)	Loss 0.2101 (0.2108)	Seq Len 2499.000 (2499.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][256/300]	Batch time (s)  4.729 ( 4.729)	Iter time (s)  1.182 ( 1.182)	Epoch time (h)  0.099 ( 0.099)	Remain time (h)  0.014 ( 0.014)	Loss 0.1638 (0.1819)	Seq Len 1512.000 (1512.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][257/300]	Batch time (s)  9.275 ( 9.275)	Iter time (s)  2.319 ( 2.319)	Epoch time (h)  0.193 ( 0.193)	Remain time (h)  0.028 ( 0.028)	Loss 0.1787 (0.1799)	Seq Len 2337.000 (2337.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][258/300]	Batch time (s)  8.207 ( 8.207)	Iter time (s)  2.052 ( 2.052)	Epoch time (h)  0.171 ( 0.171)	Remain time (h)  0.024 ( 0.024)	Loss 0.2088 (0.1960)	Seq Len 2553.000 (2553.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][259/300]	Batch time (s)  6.572 ( 6.572)	Iter time (s)  1.643 ( 1.643)	Epoch time (h)  0.137 ( 0.137)	Remain time (h)  0.019 ( 0.019)	Loss 0.1878 (0.1762)	Seq Len 2724.000 (2724.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][260/300]	Batch time (s)  7.841 ( 7.841)	Iter time (s)  1.960 ( 1.960)	Epoch time (h)  0.163 ( 0.163)	Remain time (h)  0.022 ( 0.022)	Loss 0.1936 (0.1846)	Seq Len 3660.000 (3660.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][261/300]	Batch time (s)  5.846 ( 5.846)	Iter time (s)  1.461 ( 1.461)	Epoch time (h)  0.122 ( 0.122)	Remain time (h)  0.016 ( 0.016)	Loss 0.1719 (0.1734)	Seq Len 1492.000 (1492.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][262/300]	Batch time (s) 12.759 (12.759)	Iter time (s)  3.190 ( 3.190)	Epoch time (h)  0.266 ( 0.266)	Remain time (h)  0.034 ( 0.034)	Loss 0.1694 (0.1726)	Seq Len 1574.000 (1574.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][263/300]	Batch time (s) 72.456 (72.456)	Iter time (s) 18.114 (18.114)	Epoch time (h)  1.510 ( 1.510)	Remain time (h)  0.186 ( 0.186)	Loss 0.2238 (0.1833)	Seq Len 1464.000 (1464.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][264/300]	Batch time (s)  7.057 ( 7.057)	Iter time (s)  1.764 ( 1.764)	Epoch time (h)  0.147 ( 0.147)	Remain time (h)  0.018 ( 0.018)	Loss 0.1643 (0.1643)	Seq Len 1579.000 (1579.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][265/300]	Batch time (s)  3.985 ( 3.985)	Iter time (s)  0.996 ( 0.996)	Epoch time (h)  0.083 ( 0.083)	Remain time (h)  0.010 ( 0.010)	Loss 0.1887 (0.2028)	Seq Len 2080.000 (2080.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][266/300]	Batch time (s)  7.696 ( 7.696)	Iter time (s)  1.924 ( 1.924)	Epoch time (h)  0.160 ( 0.160)	Remain time (h)  0.018 ( 0.018)	Loss 0.1805 (0.1844)	Seq Len 1723.000 (1723.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][267/300]	Batch time (s)  8.582 ( 8.582)	Iter time (s)  2.145 ( 2.145)	Epoch time (h)  0.179 ( 0.179)	Remain time (h)  0.020 ( 0.020)	Loss 0.1721 (0.1615)	Seq Len 1591.000 (1591.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][268/300]	Batch time (s) 23.769 (23.769)	Iter time (s)  5.942 ( 5.942)	Epoch time (h)  0.495 ( 0.495)	Remain time (h)  0.053 ( 0.053)	Loss 0.1535 (0.1756)	Seq Len 1525.000 (1525.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][269/300]	Batch time (s) 13.348 (13.348)	Iter time (s)  3.337 ( 3.337)	Epoch time (h)  0.278 ( 0.278)	Remain time (h)  0.029 ( 0.029)	Loss 0.1624 (0.1555)	Seq Len 1608.000 (1608.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][270/300]	Batch time (s) 44.175 (44.175)	Iter time (s) 11.044 (11.044)	Epoch time (h)  0.920 ( 0.920)	Remain time (h)  0.092 ( 0.092)	Loss 0.1722 (0.1740)	Seq Len 2601.000 (2601.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][271/300]	Batch time (s) 56.762 (56.762)	Iter time (s) 14.190 (14.190)	Epoch time (h)  1.183 ( 1.183)	Remain time (h)  0.114 ( 0.114)	Loss 0.1805 (0.1528)	Seq Len 1479.000 (1479.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][272/300]	Batch time (s)  9.673 ( 9.673)	Iter time (s)  2.418 ( 2.418)	Epoch time (h)  0.202 ( 0.202)	Remain time (h)  0.019 ( 0.019)	Loss 0.1874 (0.1904)	Seq Len 2568.000 (2568.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][273/300]	Batch time (s) 14.532 (14.532)	Iter time (s)  3.633 ( 3.633)	Epoch time (h)  0.303 ( 0.303)	Remain time (h)  0.027 ( 0.027)	Loss 0.2083 (0.1860)	Seq Len 2113.000 (2113.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][274/300]	Batch time (s) 33.057 (33.057)	Iter time (s)  8.264 ( 8.264)	Epoch time (h)  0.689 ( 0.689)	Remain time (h)  0.060 ( 0.060)	Loss 0.2383 (0.1996)	Seq Len 2766.000 (2766.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][275/300]	Batch time (s) 42.291 (42.291)	Iter time (s) 10.573 (10.573)	Epoch time (h)  0.881 ( 0.881)	Remain time (h)  0.073 ( 0.073)	Loss 0.1840 (0.1928)	Seq Len 1720.000 (1720.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][276/300]	Batch time (s) 36.191 (36.191)	Iter time (s)  9.048 ( 9.048)	Epoch time (h)  0.754 ( 0.754)	Remain time (h)  0.060 ( 0.060)	Loss 0.1643 (0.1845)	Seq Len 2064.000 (2064.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][277/300]	Batch time (s) 31.555 (31.555)	Iter time (s)  7.889 ( 7.889)	Epoch time (h)  0.657 ( 0.657)	Remain time (h)  0.050 ( 0.050)	Loss 0.1668 (0.1705)	Seq Len 1609.000 (1609.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][278/300]	Batch time (s)  8.025 ( 8.025)	Iter time (s)  2.006 ( 2.006)	Epoch time (h)  0.167 ( 0.167)	Remain time (h)  0.012 ( 0.012)	Loss 0.1418 (0.1508)	Seq Len 1543.000 (1543.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][279/300]	Batch time (s) 14.179 (14.179)	Iter time (s)  3.545 ( 3.545)	Epoch time (h)  0.295 ( 0.295)	Remain time (h)  0.021 ( 0.021)	Loss 0.1600 (0.1697)	Seq Len 3090.000 (3090.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][280/300]	Batch time (s)  6.575 ( 6.575)	Iter time (s)  1.644 ( 1.644)	Epoch time (h)  0.137 ( 0.137)	Remain time (h)  0.009 ( 0.009)	Loss 0.1234 (0.1562)	Seq Len 1585.000 (1585.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][281/300]	Batch time (s)  7.847 ( 7.847)	Iter time (s)  1.962 ( 1.962)	Epoch time (h)  0.163 ( 0.163)	Remain time (h)  0.010 ( 0.010)	Loss 0.1882 (0.1753)	Seq Len 2050.000 (2050.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][282/300]	Batch time (s) 12.378 (12.378)	Iter time (s)  3.094 ( 3.094)	Epoch time (h)  0.258 ( 0.258)	Remain time (h)  0.015 ( 0.015)	Loss 0.1865 (0.1859)	Seq Len 3003.000 (3003.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][283/300]	Batch time (s)  8.023 ( 8.023)	Iter time (s)  2.006 ( 2.006)	Epoch time (h)  0.167 ( 0.167)	Remain time (h)  0.009 ( 0.009)	Loss 0.2206 (0.1788)	Seq Len 1754.000 (1754.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][284/300]	Batch time (s)  5.011 ( 5.011)	Iter time (s)  1.253 ( 1.253)	Epoch time (h)  0.104 ( 0.104)	Remain time (h)  0.006 ( 0.006)	Loss 0.1762 (0.1723)	Seq Len 1603.000 (1603.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][285/300]	Batch time (s) 10.454 (10.454)	Iter time (s)  2.614 ( 2.614)	Epoch time (h)  0.218 ( 0.218)	Remain time (h)  0.011 ( 0.011)	Loss 0.2055 (0.1822)	Seq Len 2403.000 (2403.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][286/300]	Batch time (s) 14.044 (14.044)	Iter time (s)  3.511 ( 3.511)	Epoch time (h)  0.293 ( 0.293)	Remain time (h)  0.014 ( 0.014)	Loss 0.1956 (0.1813)	Seq Len 4264.000 (4264.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][287/300]	Batch time (s)  8.839 ( 8.839)	Iter time (s)  2.210 ( 2.210)	Epoch time (h)  0.184 ( 0.184)	Remain time (h)  0.008 ( 0.008)	Loss 0.2019 (0.1920)	Seq Len 1688.000 (1688.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][288/300]	Batch time (s) 11.744 (11.744)	Iter time (s)  2.936 ( 2.936)	Epoch time (h)  0.245 ( 0.245)	Remain time (h)  0.010 ( 0.010)	Loss 0.1538 (0.1872)	Seq Len 1885.000 (1885.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][289/300]	Batch time (s)  7.680 ( 7.680)	Iter time (s)  1.920 ( 1.920)	Epoch time (h)  0.160 ( 0.160)	Remain time (h)  0.006 ( 0.006)	Loss 0.1884 (0.1776)	Seq Len 4320.000 (4320.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][290/300]	Batch time (s) 56.496 (56.496)	Iter time (s) 14.124 (14.124)	Epoch time (h)  1.177 ( 1.177)	Remain time (h)  0.039 ( 0.039)	Loss 0.1335 (0.1692)	Seq Len 1605.000 (1605.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][291/300]	Batch time (s) 31.987 (31.987)	Iter time (s)  7.997 ( 7.997)	Epoch time (h)  0.666 ( 0.666)	Remain time (h)  0.020 ( 0.020)	Loss 0.1953 (0.1790)	Seq Len 1738.000 (1738.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][292/300]	Batch time (s) 37.734 (37.734)	Iter time (s)  9.434 ( 9.434)	Epoch time (h)  0.786 ( 0.786)	Remain time (h)  0.021 ( 0.021)	Loss 0.1325 (0.1644)	Seq Len 1830.000 (1830.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][293/300]	Batch time (s) 29.513 (29.513)	Iter time (s)  7.378 ( 7.378)	Epoch time (h)  0.615 ( 0.615)	Remain time (h)  0.014 ( 0.014)	Loss 0.2418 (0.1974)	Seq Len 1161.000 (1161.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][294/300]	Batch time (s) 21.431 (21.431)	Iter time (s)  5.358 ( 5.358)	Epoch time (h)  0.446 ( 0.446)	Remain time (h)  0.009 ( 0.009)	Loss 0.1660 (0.1406)	Seq Len 639.000 (639.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][295/300]	Batch time (s) 10.726 (10.726)	Iter time (s)  2.681 ( 2.681)	Epoch time (h)  0.223 ( 0.223)	Remain time (h)  0.004 ( 0.004)	Loss 0.1645 (0.1717)	Seq Len 2927.000 (2927.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][296/300]	Batch time (s) 42.607 (42.607)	Iter time (s) 10.652 (10.652)	Epoch time (h)  0.888 ( 0.888)	Remain time (h)  0.012 ( 0.012)	Loss 0.2064 (0.1660)	Seq Len 1593.000 (1593.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][297/300]	Batch time (s) 30.201 (30.201)	Iter time (s)  7.550 ( 7.550)	Epoch time (h)  0.629 ( 0.629)	Remain time (h)  0.006 ( 0.006)	Loss 0.1958 (0.1774)	Seq Len 2143.000 (2143.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][298/300]	Batch time (s)  4.844 ( 4.844)	Iter time (s)  1.211 ( 1.211)	Epoch time (h)  0.101 ( 0.101)	Remain time (h)  0.001 ( 0.001)	Loss 0.2078 (0.1825)	Seq Len 1996.000 (1996.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][299/300]	Batch time (s)  4.043 ( 4.043)	Iter time (s)  1.011 ( 1.011)	Epoch time (h)  0.084 ( 0.084)	Remain time (h)  0.000 ( 0.000)	Loss 0.1802 (0.1946)	Seq Len 2214.000 (2214.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][300/300]	Batch time (s) 13.939 (13.939)	Iter time (s)  3.485 ( 3.485)	Epoch time (h)  0.290 ( 0.290)	Remain time (h)  0.000 ( 0.000)	Loss 0.1909 (0.1800)	Seq Len 1106.000 (1106.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+[2026-12-19 22:51:38,599] [INFO] [logging.py:128:log_dist] [Rank 0] [Torch] Checkpoint global_step300 is about to be saved!
+[2026-12-19 22:51:41,128] [INFO] [logging.py:128:log_dist] [Rank 0] Saving model checkpoint: /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/ckpt_model/global_step300/mp_rank_00_model_states.pt
+[2026-12-19 22:51:41,129] [INFO] [torch_checkpoint_engine.py:21:save] [Torch] Saving /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/ckpt_model/global_step300/mp_rank_00_model_states.pt...
+[2026-12-19 22:51:50,383] [INFO] [torch_checkpoint_engine.py:23:save] [Torch] Saved /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/ckpt_model/global_step300/mp_rank_00_model_states.pt.
+[2026-12-19 22:51:50,388] [INFO] [torch_checkpoint_engine.py:21:save] [Torch] Saving /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/ckpt_model/global_step300/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt...
+[2026-12-19 22:51:50,654] [INFO] [torch_checkpoint_engine.py:23:save] [Torch] Saved /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/ckpt_model/global_step300/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt.
+[2026-12-19 22:51:50,656] [INFO] [engine.py:3536:_save_zero_checkpoint] zero checkpoint saved /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/ckpt_model/global_step300/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt
+[2026-12-19 22:51:50,656] [INFO] [torch_checkpoint_engine.py:33:commit] [Torch] Checkpoint global_step300 is ready now!
+wandb: 
+wandb: Run history:
+wandb:     batch_time ▅█▃▂▃▃▄▃▃▆▂▁▂▁▄▃▁▃▃▃▄▂▁▂▃▁▁▁▁▁▁▃▁▁▂▁▂▁▁▄
+wandb: ctx_len (post) ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:          epoch ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     epoch_time ▇▃▆▆▃▂█▄▁▄▁▁▂▄▂▁▄▆▁▂▃▁▁▂▃█▄▅▂▄▁▁▁▂▁▂▆▅▁▂
+wandb:      iter_time ▂▄▃▁▆▃▁▂▃▃▂█▆▃▆▃▅▂▂▅▂▂▁▁▁▁▂▁▂▂▁▁▁▁▄▂▂▁▁▁
+wandb:           loss █▃▅▅▄▄▂▄▄▄▂▂▂▃▃▃▃▄▃▃▄▃▂▂▂▄▅▄▂▄▃▃▂▃▃▄▃▄▁▃
+wandb:  seq_len (pre) █▆▄▅██▅█▆▄▆▇▂▃▁▂▄▁▆▅▃▅▅▃▄▁▄▃▃▅▁▄▃▂▁▂▁█▃▅
+wandb: vis_len (post) ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:     batch_time 13.93881
+wandb: ctx_len (post) 0
+wandb:          epoch 0
+wandb:     epoch_time 0.29039
+wandb:      iter_time 3.4847
+wandb:           loss 0.17999
+wandb:  seq_len (pre) 1106
+wandb: vis_len (post) 0
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/wandb/offline-run-20261219_203139-wkyfxkrj
+wandb: Find logs at: /root/showui-train/runs/rq2_rand_s2/2026-12-19_20-31-39/wandb/offline-run-20261219_203139-wkyfxkrj/logs
+[launcher] stats {'status': 'ok', 'seed': 2, 'random_select': True, 'wall_seconds': 8411.0, 'max_memory_allocated_mib': 17521.0, 'max_memory_reserved_mib': 46202.0, 'train_args': ['--wandb_key=offline', '--model_id=showlab/ShowUI-2B', '--version=showlab/ShowUI-2B', '--dataset_dir=/mnt/d/VisionGameAgent/data', '--log_base_dir=/root/showui-train/runs', '--exp_id=rq2_rand_s2', '--epochs=1', '--steps_per_epoch=300', '--batch_size=1', '--grad_accumulation_steps=4', '--model_max_length=8192', '--train_ratio=1', '--train_dataset=showui-desktop', '--train_json=hf_train', '--val_dataset=screenspot', '--no_eval', '--precision=bf16', '--attn_imple=sdpa', '--workers=0', '--lora_r=8', '--lora_alpha=16', '--min_visual_tokens=256', '--max_visual_tokens=1344', '--num_turn=100', '--crop_min=0.5', '--crop_max=1.5', '--random_sample', '--record_sample', '--lr=0.0001', '--warmup_steps=5', '--uniform_prompt', '--ds_zero=zero2', '--gradient_checkpointing', '--lm_skip_layer=[1,28,1]', '--lm_skip_ratio=0.5', '--uimask_ratio=0.5']}
+[rank0]:[W1219 22:51:51.957336319 ProcessGroupNCCL.cpp:1479] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())

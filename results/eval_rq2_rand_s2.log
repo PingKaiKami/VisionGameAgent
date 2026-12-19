@@ -1,0 +1,20 @@
+1272 samples, 0 already in rq2_rand_s2.jsonl, 1272 to run
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+model: checkpoints/rq2_rand_s2
+/root/showui-train/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/root/showui-train/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/root/showui-train/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+[25/1272] acc so far 0.120  elapsed 0.2min  eta 11.4min  peak 4.60GiB
+[50/1272] acc so far 0.120  elapsed 0.4min  eta 10.2min  peak 4.60GiB
+[75/1272] acc so far 0.147  elapsed 0.6min  eta 9.6min  peak 4.60GiB
+[100/1272] acc so far 0.160  elapsed 0.8min  eta 9.0min  peak 4.60GiB
+[125/1272] acc so far 0.144  elapsed 1.0min  eta 8.9min  peak 4.60GiB
+[150/1272] acc so far 0.147  elapsed 1.2min  eta 9.0min  peak 4.60GiB
+[175/1272] acc so far 0.143  elapsed 1.4min  eta 9.1min  peak 4.61GiB
+[200/1272] acc so far 0.125  elapsed 1.7min  eta 9.3min  peak 4.61GiB
+[225/1272] acc so far 0.138  elapsed 2.0min  eta 9.2min  peak 4.61GiB
+[250/1272] acc so far 0.132  elapsed 2.2min  eta 9.1min  peak 4.61GiB
+[275/1272] acc so far 0.127  elapsed 2.5min  eta 9.0min  peak 4.61GiB

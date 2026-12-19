@@ -43,5 +43,7 @@
 - `.wslconfig`（memory=48GB、swap=32GB）已於 12-19 寫好，WSL 重啟後才生效；重開機後請確認檔案還在。
 - 種子 1 的三組與種子 2 的 off、ui 的 LoRA adapter 已上傳到 [Release rq2-seeds-1-2](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seeds-1-2)，SHA-256 與本機一致。起點是 Qwen2-VL-2B-Instruct（檔案 metadata 的 `model_id` 寫 ShowUI-2B，那只是模型程式的名稱）。rand_s2 不在內。
 
+- 2026-12-19 22:55 使用者關機，rand_s2 沒有評估結果（訓練記錄最後一行 `Epoch: [0][300/300]`）。若檔案還在也無法續跑，要整組重跑：`SEEDS="2 4" bash scripts/run_rq2_session.sh`（先設 DEADLINE）。
+
 ## 環境備忘
 - Windows 沒有裝 git，git 與訓練都在 WSL（root）裡跑。規格見 [rq2_seed_runs.md](rq2_seed_runs.md)。
