@@ -1,7 +1,6 @@
-updated: 2026-12-19T12:10:12+08:00
-NVIDIA GeForce RTX 5070 Ti, 962 MiB, 1 %, 41
+updated: 2026-12-19T12:31:26+08:00
+NVIDIA GeForce RTX 5070 Ti, 626 MiB, 1 %, 43
 --- run log
+=== off_s1 train start 2026-12-19T12:31:26+08:00
 --- newest training/eval log
-results/train_rq2_ui_s3.log
-=16', '--min_visual_tokens=256', '--max_visual_tokens=1344', '--num_turn=100', '--crop_min=0.5', '--crop_max=1.5', '--random_sample', '--record_sample', '--lr=0.0001', '--warmup_steps=5', '--uniform_prompt', '--ds_zero=zero2', '--gradient_checkpointing', '--lm_skip_layer=[1,28,1]', '--lm_skip_ratio=0.5', '--uimask_ratio=0.5']}
-[rank0]:[W1216 02:27:04.546858495 ProcessGroupNCCL.cpp:1479] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+results/train_rq2_off_s1.log
