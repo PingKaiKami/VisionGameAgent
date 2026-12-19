@@ -1,23 +1,25 @@
-updated: 2026-12-19T17:34:15+08:00
-NVIDIA GeForce RTX 5070 Ti, 15932 MiB, 99 %, 43
+updated: 2026-12-19T17:54:47+08:00
+NVIDIA GeForce RTX 5070 Ti, 329 MiB, 0 %, 51
 --- run log
-14:30:36 pushed 31ee9d8
-=== rand_s1 train start 2026-12-19T14:30:36+08:00
-=== rand_s1 train exit 0 2026-12-19T15:13:48+08:00
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.02it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.65it/s]
-[2026-12-19 15:14:05,644] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
-saved checkpoints/rq2_rand_s1
-1124 tensors, 197 lora_B, non-zero lora_B: 197/197
-visual adapters: 0
-example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.0008697509765625
-394 tensors, 20.0 MiB -> exports/rq2_rand_s1.safetensors
-=== rand_s1 eval start 2026-12-19T15:14:39+08:00
 === rand_s1 eval exit 0 2026-12-19T15:27:57+08:00
 Avg (of groups) 10.68   micro 11.64
 15:28:01 pushed daa0515
 === off_s2 train start 2026-12-19T15:28:01+08:00
+=== off_s2 train exit 0 2026-12-19T17:40:21+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.63it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.46it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.03it/s]
+[2026-12-19 17:40:41,171] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_off_s2
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.00087738037109375
+394 tensors, 20.0 MiB -> exports/rq2_off_s2.safetensors
+=== off_s2 eval start 2026-12-19T17:41:10+08:00
+=== off_s2 eval exit 0 2026-12-19T17:54:47+08:00
+Avg (of groups) 16.89   micro 18.16
 --- newest training/eval log
-results/train_rq2_off_s2.log
-e (h)  0.179 ( 0.179)	Loss 0.0941 (0.1785)	Seq Len 2055.000 (2055.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
-Epoch: [0][239/300]	Batch time (s) 13.108 (13.108)	Iter time (s)  3.277 ( 3.277)	Epoch time (h)  0.273 ( 0.273)	Remain time (h)  0.056 ( 0.056)	Loss 0.1630 (0.1583)	Seq Len 1584.000 (1584.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
-Epoch: [0][240/300]	Batch time (s) 28.176 (28.176)	Iter time (s)  7.044 ( 7.044)	Epoch time (h)  0.587 ( 0.587)	Remain time (h)  0.117 ( 0.117)	Loss 0.2374 (0.2001)	Seq Len 1739.000 (1739.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+results/eval_rq2_off_s2.log
+[1272/1272] acc so far 0.182  elapsed 12.9min  eta 0.0min  peak 4.61GiB
+
+n=1272  parse_failures=0  mean_latency=0.53s
+mobile/text 32.6 | mobile/icon 12.7 | desktop/text 14.9 | desktop/icon 8.6 | web/text 20.4 | web/icon 12.1
+Avg (of groups) 16.89   micro 18.16
