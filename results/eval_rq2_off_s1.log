@@ -42,3 +42,23 @@ model: checkpoints/rq2_off_s1
 [825/1272] acc so far 0.107  elapsed 8.1min  eta 4.4min  peak 4.61GiB
 [850/1272] acc so far 0.106  elapsed 8.3min  eta 4.1min  peak 4.61GiB
 [875/1272] acc so far 0.106  elapsed 8.6min  eta 3.9min  peak 4.61GiB
+[900/1272] acc so far 0.107  elapsed 8.8min  eta 3.7min  peak 4.61GiB
+[925/1272] acc so far 0.107  elapsed 9.1min  eta 3.4min  peak 4.61GiB
+[950/1272] acc so far 0.107  elapsed 9.4min  eta 3.2min  peak 4.61GiB
+[975/1272] acc so far 0.110  elapsed 9.7min  eta 2.9min  peak 4.61GiB
+[1000/1272] acc so far 0.109  elapsed 9.9min  eta 2.7min  peak 4.61GiB
+[1025/1272] acc so far 0.108  elapsed 10.2min  eta 2.5min  peak 4.61GiB
+[1050/1272] acc so far 0.109  elapsed 10.5min  eta 2.2min  peak 4.61GiB
+[1075/1272] acc so far 0.109  elapsed 10.8min  eta 2.0min  peak 4.61GiB
+[1100/1272] acc so far 0.106  elapsed 11.0min  eta 1.7min  peak 4.61GiB
+[1125/1272] acc so far 0.107  elapsed 11.3min  eta 1.5min  peak 4.61GiB
+[1150/1272] acc so far 0.108  elapsed 11.6min  eta 1.2min  peak 4.61GiB
+[1175/1272] acc so far 0.111  elapsed 11.9min  eta 1.0min  peak 4.61GiB
+[1200/1272] acc so far 0.113  elapsed 12.2min  eta 0.7min  peak 4.61GiB
+[1225/1272] acc so far 0.113  elapsed 12.5min  eta 0.5min  peak 4.61GiB
+[1250/1272] acc so far 0.114  elapsed 12.7min  eta 0.2min  peak 4.61GiB
+[1272/1272] acc so far 0.112  elapsed 13.0min  eta 0.0min  peak 4.61GiB
+
+n=1272  parse_failures=0  mean_latency=0.53s
+mobile/text 19.0 | mobile/icon 10.0 | desktop/text 5.7 | desktop/icon 2.1 | web/text 14.8 | web/icon 9.7
+Avg (of groups) 10.23   micro 11.24

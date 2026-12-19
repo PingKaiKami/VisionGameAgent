@@ -1,5 +1,5 @@
-updated: 2026-12-19T13:31:29+08:00
-NVIDIA GeForce RTX 5070 Ti, 7146 MiB, 89 %, 64
+updated: 2026-12-19T13:35:51+08:00
+NVIDIA GeForce RTX 5070 Ti, 202 MiB, 0 %, 54
 --- run log
 === off_s1 train start 2026-12-19T12:31:26+08:00
 === off_s1 train exit 0 2026-12-19T13:21:31+08:00
@@ -11,10 +11,12 @@ visual adapters: 0
 example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000926971435546875
 394 tensors, 20.0 MiB -> exports/rq2_off_s1.safetensors
 === off_s1 eval start 2026-12-19T13:22:26+08:00
+=== off_s1 eval exit 0 2026-12-19T13:35:51+08:00
+Avg (of groups) 10.23   micro 11.24
 --- newest training/eval log
 results/eval_rq2_off_s1.log
-[775/1272] acc so far 0.108  elapsed 7.5min  eta 4.8min  peak 4.61GiB
-[800/1272] acc so far 0.106  elapsed 7.8min  eta 4.6min  peak 4.61GiB
-[825/1272] acc so far 0.107  elapsed 8.1min  eta 4.4min  peak 4.61GiB
-[850/1272] acc so far 0.106  elapsed 8.3min  eta 4.1min  peak 4.61GiB
-[875/1272] acc so far 0.106  elapsed 8.6min  eta 3.9min  peak 4.61GiB
+[1272/1272] acc so far 0.112  elapsed 13.0min  eta 0.0min  peak 4.61GiB
+
+n=1272  parse_failures=0  mean_latency=0.53s
+mobile/text 19.0 | mobile/icon 10.0 | desktop/text 5.7 | desktop/icon 2.1 | web/text 14.8 | web/icon 9.7
+Avg (of groups) 10.23   micro 11.24
