@@ -1,25 +1,25 @@
-updated: 2026-12-19T14:31:32+08:00
-NVIDIA GeForce RTX 5070 Ti, 15934 MiB, 39 %, 50
+updated: 2026-12-19T15:27:57+08:00
+NVIDIA GeForce RTX 5070 Ti, 109 MiB, 0 %, 53
 --- run log
-13:35:53 pushed e5a2e12
-=== ui_s1 train start 2026-12-19T13:35:53+08:00
-=== ui_s1 train exit 0 2026-12-19T14:16:34+08:00
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.46it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.79it/s]
-[2026-12-19 14:16:53,713] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
-saved checkpoints/rq2_ui_s1
-1124 tensors, 197 lora_B, non-zero lora_B: 197/197
-visual adapters: 0
-example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000881195068359375
-394 tensors, 20.0 MiB -> exports/rq2_ui_s1.safetensors
-=== ui_s1 eval start 2026-12-19T14:17:23+08:00
 === ui_s1 eval exit 0 2026-12-19T14:30:33+08:00
 Avg (of groups) 9.44   micro 10.38
 14:30:36 pushed 31ee9d8
 === rand_s1 train start 2026-12-19T14:30:36+08:00
+=== rand_s1 train exit 0 2026-12-19T15:13:48+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.02it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.65it/s]
+[2026-12-19 15:14:05,644] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_rand_s1
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.0008697509765625
+394 tensors, 20.0 MiB -> exports/rq2_rand_s1.safetensors
+=== rand_s1 eval start 2026-12-19T15:14:39+08:00
+=== rand_s1 eval exit 0 2026-12-19T15:27:57+08:00
+Avg (of groups) 10.68   micro 11.64
 --- newest training/eval log
-results/train_rq2_rand_s1.log
-        "contiguous_gradients": true
-    }
-}
-/root/showui-train/.venv/lib/python3.11/site-packages/torch/utils/checkpoint.py:86: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
-  warnings.warn(
+results/eval_rq2_rand_s1.log
+[1272/1272] acc so far 0.116  elapsed 12.8min  eta 0.0min  peak 4.61GiB
+
+n=1272  parse_failures=0  mean_latency=0.52s
+mobile/text 19.4 | mobile/icon 9.6 | desktop/text 8.8 | desktop/icon 2.1 | web/text 13.5 | web/icon 10.7
+Avg (of groups) 10.68   micro 11.64
