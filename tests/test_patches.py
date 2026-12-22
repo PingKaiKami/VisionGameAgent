@@ -59,3 +59,42 @@ def test_showui_patch_matches_original(module_name, cls_name, segments):
     finally:
         cls.forward = original
     torch.testing.assert_close(actual, expected, rtol=1e-4, atol=1e-5)
+
+
+def test_labelled_loss_matches_full_loss():
+    import sys
+    sys.path.insert(0, str(SHOWUI_ROOT))
+    from model.showui import modeling_showui
+    from showui_game.patches import patch_showui_labelled_loss
+
+    cfg = modeling_showui.Qwen2VLConfig(
+        vocab_size=97, image_token_id=95, video_token_id=96, vision_start_token_id=94, hidden_size=32, intermediate_size=64, num_hidden_layers=2, num_attention_heads=4,
+        num_key_value_heads=2, max_position_embeddings=256, rope_scaling={"type": "mrope", "mrope_section": [2, 1, 1]},
+        vision_config={"depth": 1, "embed_dim": 32, "hidden_size": 32, "num_heads": 4, "in_chans": 3,
+                       "patch_size": 14, "spatial_merge_size": 2, "temporal_patch_size": 2},
+    )
+    torch.manual_seed(0)
+    model = modeling_showui.ShowUIForConditionalGeneration(cfg).float().train()
+    ids = torch.randint(0, 90, (1, 40))
+    labels = ids.clone()
+    labels[:, :25] = -100
+    labels[:, 31:33] = -100
+
+    def run():
+        model.zero_grad()
+        loss = model(input_ids=ids, labels=labels).loss
+        loss.backward()
+        return loss.detach(), [p.grad.clone() for p in model.parameters() if p.grad is not None]
+
+    expected_loss, expected_grads = run()
+    original = modeling_showui.ShowUIForConditionalGeneration.forward
+    try:
+        patch_showui_labelled_loss()
+        actual_loss, actual_grads = run()
+        assert model(input_ids=ids).logits.shape == (1, 40, 97)  # no labels: untouched
+    finally:
+        modeling_showui.ShowUIForConditionalGeneration.forward = original
+    torch.testing.assert_close(actual_loss, expected_loss)
+    assert len(actual_grads) == len(expected_grads)
+    for a, e in zip(actual_grads, expected_grads):
+        torch.testing.assert_close(a, e, rtol=1e-5, atol=1e-6)

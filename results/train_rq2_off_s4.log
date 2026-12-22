@@ -1,0 +1,951 @@
+[launcher] patched: ['model.showui.modeling_showui.VisionSdpaAttention', 'model.showui.modeling_showui.VisionAttention', 'model.qwen2_vl.modeling_qwen2_vl.VisionSdpaAttention', 'model.qwen2_vl.modeling_qwen2_vl.VisionAttention']
+[launcher] patched: ShowUIForConditionalGeneration.forward (labelled-position loss)
+[2026-12-22 13:57:15,439] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[launcher] seed 4
+[launcher] transformers 4.47.1, deepspeed 0.15.4, torch 2.7.1+cu128
+wandb: Tracking run with wandb version 0.32.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/wandb/offline-run-20261222_135717-akdulirc
+wandb: View this run in the terminal with `wandb leet`
+[34m##########################################################[0m
+[34m############ 💻 Building GUI Agents with ShowUI ##########[0m
+[34m##########################################################[0m
+Init Env for Distributed Training
+WORLD_SIZE: 1
+LOCAL_RANK: 0
+Start Job: rq2_off_s4
+[launcher] ShowUIProcessor.from_pretrained('Qwen/Qwen2-VL-2B-Instruct') -> /mnt/d/VisionGameAgent/models/Qwen2-VL-2B-Instruct
+[launcher] ShowUIForConditionalGeneration.from_pretrained('showlab/ShowUI-2B') -> /mnt/d/VisionGameAgent/models/Qwen2-VL-2B-Instruct
+WARNING:model.showui.modeling_showui:`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.58s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:20<00:00,  9.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:20<00:00, 10.48s/it]
+/root/showui-train/.venv/lib/python3.11/site-packages/peft/tuners/tuners_utils.py:543: UserWarning: Model with `tie_word_embeddings=True` and the tied_target_modules=['lm_head'] are part of the adapter. This can lead to complications, for example when merging the adapter or converting your model to formats other than safetensors. See for example https://github.com/huggingface/peft/issues/2018.
+  warnings.warn(
+Found 197 lora modules: ['model.layers.0.self_attn.q_proj', 'model.layers.0.self_attn.k_proj', 'model.layers.0.self_attn.v_proj', 'model.layers.0.self_attn.o_proj', 'model.layers.0.mlp.gate_proj', 'model.layers.0.mlp.up_proj', 'model.layers.0.mlp.down_proj', 'model.layers.1.self_attn.q_proj', 'model.layers.1.self_attn.k_proj', 'model.layers.1.self_attn.v_proj', 'model.layers.1.self_attn.o_proj', 'model.layers.1.mlp.gate_proj', 'model.layers.1.mlp.up_proj', 'model.layers.1.mlp.down_proj', 'model.layers.2.self_attn.q_proj', 'model.layers.2.self_attn.k_proj', 'model.layers.2.self_attn.v_proj', 'model.layers.2.self_attn.o_proj', 'model.layers.2.mlp.gate_proj', 'model.layers.2.mlp.up_proj', 'model.layers.2.mlp.down_proj', 'model.layers.3.self_attn.q_proj', 'model.layers.3.self_attn.k_proj', 'model.layers.3.self_attn.v_proj', 'model.layers.3.self_attn.o_proj', 'model.layers.3.mlp.gate_proj', 'model.layers.3.mlp.up_proj', 'model.layers.3.mlp.down_proj', 'model.layers.4.self_attn.q_proj', 'model.layers.4.self_attn.k_proj', 'model.layers.4.self_attn.v_proj', 'model.layers.4.self_attn.o_proj', 'model.layers.4.mlp.gate_proj', 'model.layers.4.mlp.up_proj', 'model.layers.4.mlp.down_proj', 'model.layers.5.self_attn.q_proj', 'model.layers.5.self_attn.k_proj', 'model.layers.5.self_attn.v_proj', 'model.layers.5.self_attn.o_proj', 'model.layers.5.mlp.gate_proj', 'model.layers.5.mlp.up_proj', 'model.layers.5.mlp.down_proj', 'model.layers.6.self_attn.q_proj', 'model.layers.6.self_attn.k_proj', 'model.layers.6.self_attn.v_proj', 'model.layers.6.self_attn.o_proj', 'model.layers.6.mlp.gate_proj', 'model.layers.6.mlp.up_proj', 'model.layers.6.mlp.down_proj', 'model.layers.7.self_attn.q_proj', 'model.layers.7.self_attn.k_proj', 'model.layers.7.self_attn.v_proj', 'model.layers.7.self_attn.o_proj', 'model.layers.7.mlp.gate_proj', 'model.layers.7.mlp.up_proj', 'model.layers.7.mlp.down_proj', 'model.layers.8.self_attn.q_proj', 'model.layers.8.self_attn.k_proj', 'model.layers.8.self_attn.v_proj', 'model.layers.8.self_attn.o_proj', 'model.layers.8.mlp.gate_proj', 'model.layers.8.mlp.up_proj', 'model.layers.8.mlp.down_proj', 'model.layers.9.self_attn.q_proj', 'model.layers.9.self_attn.k_proj', 'model.layers.9.self_attn.v_proj', 'model.layers.9.self_attn.o_proj', 'model.layers.9.mlp.gate_proj', 'model.layers.9.mlp.up_proj', 'model.layers.9.mlp.down_proj', 'model.layers.10.self_attn.q_proj', 'model.layers.10.self_attn.k_proj', 'model.layers.10.self_attn.v_proj', 'model.layers.10.self_attn.o_proj', 'model.layers.10.mlp.gate_proj', 'model.layers.10.mlp.up_proj', 'model.layers.10.mlp.down_proj', 'model.layers.11.self_attn.q_proj', 'model.layers.11.self_attn.k_proj', 'model.layers.11.self_attn.v_proj', 'model.layers.11.self_attn.o_proj', 'model.layers.11.mlp.gate_proj', 'model.layers.11.mlp.up_proj', 'model.layers.11.mlp.down_proj', 'model.layers.12.self_attn.q_proj', 'model.layers.12.self_attn.k_proj', 'model.layers.12.self_attn.v_proj', 'model.layers.12.self_attn.o_proj', 'model.layers.12.mlp.gate_proj', 'model.layers.12.mlp.up_proj', 'model.layers.12.mlp.down_proj', 'model.layers.13.self_attn.q_proj', 'model.layers.13.self_attn.k_proj', 'model.layers.13.self_attn.v_proj', 'model.layers.13.self_attn.o_proj', 'model.layers.13.mlp.gate_proj', 'model.layers.13.mlp.up_proj', 'model.layers.13.mlp.down_proj', 'model.layers.14.self_attn.q_proj', 'model.layers.14.self_attn.k_proj', 'model.layers.14.self_attn.v_proj', 'model.layers.14.self_attn.o_proj', 'model.layers.14.mlp.gate_proj', 'model.layers.14.mlp.up_proj', 'model.layers.14.mlp.down_proj', 'model.layers.15.self_attn.q_proj', 'model.layers.15.self_attn.k_proj', 'model.layers.15.self_attn.v_proj', 'model.layers.15.self_attn.o_proj', 'model.layers.15.mlp.gate_proj', 'model.layers.15.mlp.up_proj', 'model.layers.15.mlp.down_proj', 'model.layers.16.self_attn.q_proj', 'model.layers.16.self_attn.k_proj', 'model.layers.16.self_attn.v_proj', 'model.layers.16.self_attn.o_proj', 'model.layers.16.mlp.gate_proj', 'model.layers.16.mlp.up_proj', 'model.layers.16.mlp.down_proj', 'model.layers.17.self_attn.q_proj', 'model.layers.17.self_attn.k_proj', 'model.layers.17.self_attn.v_proj', 'model.layers.17.self_attn.o_proj', 'model.layers.17.mlp.gate_proj', 'model.layers.17.mlp.up_proj', 'model.layers.17.mlp.down_proj', 'model.layers.18.self_attn.q_proj', 'model.layers.18.self_attn.k_proj', 'model.layers.18.self_attn.v_proj', 'model.layers.18.self_attn.o_proj', 'model.layers.18.mlp.gate_proj', 'model.layers.18.mlp.up_proj', 'model.layers.18.mlp.down_proj', 'model.layers.19.self_attn.q_proj', 'model.layers.19.self_attn.k_proj', 'model.layers.19.self_attn.v_proj', 'model.layers.19.self_attn.o_proj', 'model.layers.19.mlp.gate_proj', 'model.layers.19.mlp.up_proj', 'model.layers.19.mlp.down_proj', 'model.layers.20.self_attn.q_proj', 'model.layers.20.self_attn.k_proj', 'model.layers.20.self_attn.v_proj', 'model.layers.20.self_attn.o_proj', 'model.layers.20.mlp.gate_proj', 'model.layers.20.mlp.up_proj', 'model.layers.20.mlp.down_proj', 'model.layers.21.self_attn.q_proj', 'model.layers.21.self_attn.k_proj', 'model.layers.21.self_attn.v_proj', 'model.layers.21.self_attn.o_proj', 'model.layers.21.mlp.gate_proj', 'model.layers.21.mlp.up_proj', 'model.layers.21.mlp.down_proj', 'model.layers.22.self_attn.q_proj', 'model.layers.22.self_attn.k_proj', 'model.layers.22.self_attn.v_proj', 'model.layers.22.self_attn.o_proj', 'model.layers.22.mlp.gate_proj', 'model.layers.22.mlp.up_proj', 'model.layers.22.mlp.down_proj', 'model.layers.23.self_attn.q_proj', 'model.layers.23.self_attn.k_proj', 'model.layers.23.self_attn.v_proj', 'model.layers.23.self_attn.o_proj', 'model.layers.23.mlp.gate_proj', 'model.layers.23.mlp.up_proj', 'model.layers.23.mlp.down_proj', 'model.layers.24.self_attn.q_proj', 'model.layers.24.self_attn.k_proj', 'model.layers.24.self_attn.v_proj', 'model.layers.24.self_attn.o_proj', 'model.layers.24.mlp.gate_proj', 'model.layers.24.mlp.up_proj', 'model.layers.24.mlp.down_proj', 'model.layers.25.self_attn.q_proj', 'model.layers.25.self_attn.k_proj', 'model.layers.25.self_attn.v_proj', 'model.layers.25.self_attn.o_proj', 'model.layers.25.mlp.gate_proj', 'model.layers.25.mlp.up_proj', 'model.layers.25.mlp.down_proj', 'model.layers.26.self_attn.q_proj', 'model.layers.26.self_attn.k_proj', 'model.layers.26.self_attn.v_proj', 'model.layers.26.self_attn.o_proj', 'model.layers.26.mlp.gate_proj', 'model.layers.26.mlp.up_proj', 'model.layers.26.mlp.down_proj', 'model.layers.27.self_attn.q_proj', 'model.layers.27.self_attn.k_proj', 'model.layers.27.self_attn.v_proj', 'model.layers.27.self_attn.o_proj', 'model.layers.27.mlp.gate_proj', 'model.layers.27.mlp.up_proj', 'model.layers.27.mlp.down_proj', 'lm_head']
+trainable params: 10,460,160 || all params: 2,219,445,760 || trainable%: 0.4713
+[Name] base_model.model.model.layers.0.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.0.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.0.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.0.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.0.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.0.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.0.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.0.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.0.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.0.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.0.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.0.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.0.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.1.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.1.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.1.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.1.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.1.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.1.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.1.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.1.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.1.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.1.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.1.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.1.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.1.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.1.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.2.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.2.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.2.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.2.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.2.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.2.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.2.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.2.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.2.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.2.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.2.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.2.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.2.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.2.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.3.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.3.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.3.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.3.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.3.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.3.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.3.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.3.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.3.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.3.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.3.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.3.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.3.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.3.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.4.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.4.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.4.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.4.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.4.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.4.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.4.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.4.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.4.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.4.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.4.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.4.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.4.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.4.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.5.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.5.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.5.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.5.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.5.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.5.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.5.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.5.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.5.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.5.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.5.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.5.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.5.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.5.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.6.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.6.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.6.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.6.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.6.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.6.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.6.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.6.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.6.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.6.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.6.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.6.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.6.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.6.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.7.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.7.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.7.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.7.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.7.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.7.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.7.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.7.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.7.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.7.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.7.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.7.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.7.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.7.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.8.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.8.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.8.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.8.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.8.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.8.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.8.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.8.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.8.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.8.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.8.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.8.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.8.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.8.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.9.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.9.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.9.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.9.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.9.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.9.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.9.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.9.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.9.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.9.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.9.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.9.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.9.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.9.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.10.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.10.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.10.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.10.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.10.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.10.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.10.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.10.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.10.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.10.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.10.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.10.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.10.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.10.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.11.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.11.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.11.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.11.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.11.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.11.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.11.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.11.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.11.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.11.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.11.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.11.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.11.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.11.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.12.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.12.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.12.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.12.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.12.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.12.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.12.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.12.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.12.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.12.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.12.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.12.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.12.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.12.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.13.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.13.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.13.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.13.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.13.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.13.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.13.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.13.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.13.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.13.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.13.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.13.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.13.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.13.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.14.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.14.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.14.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.14.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.14.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.14.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.14.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.14.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.14.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.14.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.14.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.14.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.14.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.14.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.15.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.15.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.15.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.15.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.15.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.15.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.15.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.15.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.15.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.15.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.15.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.15.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.15.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.15.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.16.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.16.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.16.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.16.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.16.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.16.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.16.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.16.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.16.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.16.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.16.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.16.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.16.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.16.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.17.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.17.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.17.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.17.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.17.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.17.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.17.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.17.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.17.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.17.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.17.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.17.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.17.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.17.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.18.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.18.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.18.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.18.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.18.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.18.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.18.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.18.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.18.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.18.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.18.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.18.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.18.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.18.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.19.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.19.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.19.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.19.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.19.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.19.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.19.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.19.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.19.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.19.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.19.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.19.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.19.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.19.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.20.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.20.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.20.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.20.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.20.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.20.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.20.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.20.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.20.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.20.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.20.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.20.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.20.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.20.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.21.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.21.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.21.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.21.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.21.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.21.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.21.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.21.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.21.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.21.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.21.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.21.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.21.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.21.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.22.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.22.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.22.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.22.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.22.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.22.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.22.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.22.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.22.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.22.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.22.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.22.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.22.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.22.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.23.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.23.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.23.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.23.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.23.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.23.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.23.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.23.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.23.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.23.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.23.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.23.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.23.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.23.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.24.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.24.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.24.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.24.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.24.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.24.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.24.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.24.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.24.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.24.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.24.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.24.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.24.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.24.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.25.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.25.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.25.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.25.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.25.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.25.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.25.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.25.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.25.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.25.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.25.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.25.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.25.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.25.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.26.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.26.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.26.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.26.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.26.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.26.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.26.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.26.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.26.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.26.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.26.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.26.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.26.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.26.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.27.self_attn.q_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.27.self_attn.q_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.27.self_attn.k_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.27.self_attn.k_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.27.self_attn.v_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.27.self_attn.v_proj.lora_B.default.weight  [Shape] torch.Size([256, 8])
+[Name] base_model.model.model.layers.27.self_attn.o_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.27.self_attn.o_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.model.layers.27.mlp.gate_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.27.mlp.gate_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.27.mlp.up_proj.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.model.layers.27.mlp.up_proj.lora_B.default.weight  [Shape] torch.Size([8960, 8])
+[Name] base_model.model.model.layers.27.mlp.down_proj.lora_A.default.weight  [Shape] torch.Size([8, 8960])
+[Name] base_model.model.model.layers.27.mlp.down_proj.lora_B.default.weight  [Shape] torch.Size([1536, 8])
+[Name] base_model.model.lm_head.lora_A.default.weight  [Shape] torch.Size([8, 1536])
+[Name] base_model.model.lm_head.lora_B.default.weight  [Shape] torch.Size([151936, 8])
+Dataset: showui-desktop; Split: hf_train; # samples: 101
+Loading 1 Training Datasets
+Dataset: Screenspot; Split: hf_test_full; # samples: 1272
+Loading 1 Validation Datasets
+[launcher] deepspeed config: {'train_micro_batch_size_per_gpu': 1, 'gradient_accumulation_steps': 4, 'optimizer': {'type': 'AdamW', 'params': {'lr': 0.0001, 'weight_decay': 0.0, 'betas': (0.9, 0.95), 'torch_adam': True}}, 'scheduler': {'type': 'WarmupDecayLR', 'params': {'total_num_steps': 300, 'warmup_min_lr': 0, 'warmup_max_lr': 0.0001, 'warmup_num_steps': 5, 'warmup_type': 'linear'}}, 'fp16': {'enabled': False}, 'bf16': {'enabled': True}, 'zero_optimization': {'stage': 2, 'offload_optimizer': {'device': 'none', 'pin_memory': True}, 'allgather_partitions': True, 'allgather_bucket_size': 500000000.0, 'overlap_comm': True, 'reduce_scatter': True, 'reduce_bucket_size': 500000000.0, 'contiguous_gradients': True}}
+[2026-12-22 13:57:39,550] [INFO] [logging.py:128:log_dist] [Rank -1] DeepSpeed info: version=0.15.4, git-hash=unknown, git-branch=unknown
+[2026-12-22 13:57:39,551] [INFO] [comm.py:652:init_distributed] cdb=None
+[2026-12-22 13:57:39,552] [INFO] [comm.py:683:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[2026-12-22 13:57:39,553] [INFO] [config.py:733:__init__] Config mesh_device None world_size = 1
+[2026-12-22 13:57:40,436] [INFO] [logging.py:128:log_dist] [Rank 0] DeepSpeed Flops Profiler Enabled: False
+[2026-12-22 13:57:40,438] [INFO] [logging.py:128:log_dist] [Rank 0] Using DeepSpeed Optimizer param name adamw as basic optimizer
+[2026-12-22 13:57:40,438] [INFO] [logging.py:128:log_dist] [Rank 0] Removing param_group that has no 'params' in the basic Optimizer
+[2026-12-22 13:57:40,453] [INFO] [logging.py:128:log_dist] [Rank 0] DeepSpeed Basic Optimizer = AdamW
+[2026-12-22 13:57:40,454] [INFO] [utils.py:59:is_zero_supported_optimizer] Checking ZeRO support for optimizer=AdamW type=<class 'torch.optim.adamw.AdamW'>
+[2026-12-22 13:57:40,454] [INFO] [logging.py:128:log_dist] [Rank 0] Creating torch.bfloat16 ZeRO stage 2 optimizer
+[2026-12-22 13:57:40,455] [INFO] [stage_1_and_2.py:149:__init__] Reduce bucket size 500000000
+[2026-12-22 13:57:40,455] [INFO] [stage_1_and_2.py:150:__init__] Allgather bucket size 500000000
+[2026-12-22 13:57:40,456] [INFO] [stage_1_and_2.py:151:__init__] CPU Offload: False
+[2026-12-22 13:57:40,456] [INFO] [stage_1_and_2.py:152:__init__] Round robin gradient partitioning: False
+[2026-12-22 13:57:40,688] [INFO] [utils.py:781:see_memory_usage] Before initializing optimizer states
+[2026-12-22 13:57:40,689] [INFO] [utils.py:782:see_memory_usage] MA 4.17 GB         Max_MA 4.19 GB         CA 4.51 GB         Max_CA 5 GB 
+[2026-12-22 13:57:40,690] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 2.22 GB, percent = 4.7%
+[2026-12-22 13:57:40,842] [INFO] [utils.py:781:see_memory_usage] After initializing optimizer states
+[2026-12-22 13:57:40,843] [INFO] [utils.py:782:see_memory_usage] MA 4.17 GB         Max_MA 4.21 GB         CA 4.55 GB         Max_CA 5 GB 
+[2026-12-22 13:57:40,844] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 2.22 GB, percent = 4.7%
+[2026-12-22 13:57:40,845] [INFO] [stage_1_and_2.py:544:__init__] optimizer state initialized
+[2026-12-22 13:57:40,990] [INFO] [utils.py:781:see_memory_usage] After initializing ZeRO optimizer
+[2026-12-22 13:57:40,991] [INFO] [utils.py:782:see_memory_usage] MA 4.17 GB         Max_MA 4.17 GB         CA 4.55 GB         Max_CA 5 GB 
+[2026-12-22 13:57:40,992] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 2.22 GB, percent = 4.7%
+[2026-12-22 13:57:40,995] [INFO] [logging.py:128:log_dist] [Rank 0] DeepSpeed Final Optimizer = DeepSpeedZeroOptimizer
+[2026-12-22 13:57:40,996] [WARNING] [lr_schedules.py:683:get_lr] Attempting to get learning rate from scheduler before it has started
+[2026-12-22 13:57:40,997] [INFO] [logging.py:128:log_dist] [Rank 0] DeepSpeed using configured LR scheduler = WarmupDecayLR
+[2026-12-22 13:57:40,997] [INFO] [logging.py:128:log_dist] [Rank 0] DeepSpeed LR Scheduler = <deepspeed.runtime.lr_schedules.WarmupDecayLR object at 0x7e4ba7fb89d0>
+[2026-12-22 13:57:40,998] [INFO] [logging.py:128:log_dist] [Rank 0] step=0, skipped=0, lr=[0], mom=[(0.9, 0.95)]
+[2026-12-22 13:57:41,001] [INFO] [config.py:999:print] DeepSpeedEngine configuration:
+[2026-12-22 13:57:41,001] [INFO] [config.py:1003:print]   activation_checkpointing_config  {
+    "partition_activations": false, 
+    "contiguous_memory_optimization": false, 
+    "cpu_checkpointing": false, 
+    "number_checkpoints": null, 
+    "synchronize_checkpoint_boundary": false, 
+    "profile": false
+}
+[2026-12-22 13:57:41,002] [INFO] [config.py:1003:print]   aio_config ................... {'block_size': 1048576, 'queue_depth': 8, 'thread_count': 1, 'single_submit': False, 'overlap_events': True, 'use_gds': False}
+[2026-12-22 13:57:41,002] [INFO] [config.py:1003:print]   amp_enabled .................. False
+[2026-12-22 13:57:41,003] [INFO] [config.py:1003:print]   amp_params ................... False
+[2026-12-22 13:57:41,003] [INFO] [config.py:1003:print]   autotuning_config ............ {
+    "enabled": false, 
+    "start_step": null, 
+    "end_step": null, 
+    "metric_path": null, 
+    "arg_mappings": null, 
+    "metric": "throughput", 
+    "model_info": null, 
+    "results_dir": "autotuning_results", 
+    "exps_dir": "autotuning_exps", 
+    "overwrite": true, 
+    "fast": true, 
+    "start_profile_step": 3, 
+    "end_profile_step": 5, 
+    "tuner_type": "gridsearch", 
+    "tuner_early_stopping": 5, 
+    "tuner_num_trials": 50, 
+    "model_info_path": null, 
+    "mp_size": 1, 
+    "max_train_batch_size": null, 
+    "min_train_batch_size": 1, 
+    "max_train_micro_batch_size_per_gpu": 1.024000e+03, 
+    "min_train_micro_batch_size_per_gpu": 1, 
+    "num_tuning_micro_batch_sizes": 3
+}
+[2026-12-22 13:57:41,004] [INFO] [config.py:1003:print]   bfloat16_enabled ............. True
+[2026-12-22 13:57:41,004] [INFO] [config.py:1003:print]   bfloat16_immediate_grad_update  False
+[2026-12-22 13:57:41,005] [INFO] [config.py:1003:print]   checkpoint_parallel_write_pipeline  False
+[2026-12-22 13:57:41,005] [INFO] [config.py:1003:print]   checkpoint_tag_validation_enabled  True
+[2026-12-22 13:57:41,005] [INFO] [config.py:1003:print]   checkpoint_tag_validation_fail  False
+[2026-12-22 13:57:41,006] [INFO] [config.py:1003:print]   comms_config ................. <deepspeed.comm.config.DeepSpeedCommsConfig object at 0x7e4b0060fd10>
+[2026-12-22 13:57:41,006] [INFO] [config.py:1003:print]   communication_data_type ...... None
+[2026-12-22 13:57:41,007] [INFO] [config.py:1003:print]   compression_config ........... {'weight_quantization': {'shared_parameters': {'enabled': False, 'quantizer_kernel': False, 'schedule_offset': 0, 'quantize_groups': 1, 'quantize_verbose': False, 'quantization_type': 'symmetric', 'quantize_weight_in_forward': False, 'rounding': 'nearest', 'fp16_mixed_quantize': False, 'quantize_change_ratio': 0.001}, 'different_groups': {}}, 'activation_quantization': {'shared_parameters': {'enabled': False, 'quantization_type': 'symmetric', 'range_calibration': 'dynamic', 'schedule_offset': 1000}, 'different_groups': {}}, 'sparse_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'row_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'head_pruning': {'shared_parameters': {'enabled': False, 'method': 'topk', 'schedule_offset': 1000}, 'different_groups': {}}, 'channel_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'layer_reduction': {'enabled': False}}
+[2026-12-22 13:57:41,007] [INFO] [config.py:1003:print]   curriculum_enabled_legacy .... False
+[2026-12-22 13:57:41,008] [INFO] [config.py:1003:print]   curriculum_params_legacy ..... False
+[2026-12-22 13:57:41,008] [INFO] [config.py:1003:print]   data_efficiency_config ....... {'enabled': False, 'seed': 1234, 'data_sampling': {'enabled': False, 'num_epochs': 1000, 'num_workers': 0, 'curriculum_learning': {'enabled': False}}, 'data_routing': {'enabled': False, 'random_ltd': {'enabled': False, 'layer_token_lr_schedule': {'enabled': False}}}}
+[2026-12-22 13:57:41,009] [INFO] [config.py:1003:print]   data_efficiency_enabled ...... False
+[2026-12-22 13:57:41,009] [INFO] [config.py:1003:print]   dataloader_drop_last ......... False
+[2026-12-22 13:57:41,010] [INFO] [config.py:1003:print]   disable_allgather ............ False
+[2026-12-22 13:57:41,010] [INFO] [config.py:1003:print]   dump_state ................... False
+[2026-12-22 13:57:41,010] [INFO] [config.py:1003:print]   dynamic_loss_scale_args ...... None
+[2026-12-22 13:57:41,011] [INFO] [config.py:1003:print]   eigenvalue_enabled ........... False
+[2026-12-22 13:57:41,011] [INFO] [config.py:1003:print]   eigenvalue_gas_boundary_resolution  1
+[2026-12-22 13:57:41,012] [INFO] [config.py:1003:print]   eigenvalue_layer_name ........ bert.encoder.layer
+[2026-12-22 13:57:41,012] [INFO] [config.py:1003:print]   eigenvalue_layer_num ......... 0
+[2026-12-22 13:57:41,012] [INFO] [config.py:1003:print]   eigenvalue_max_iter .......... 100
+[2026-12-22 13:57:41,013] [INFO] [config.py:1003:print]   eigenvalue_stability ......... 1e-06
+[2026-12-22 13:57:41,013] [INFO] [config.py:1003:print]   eigenvalue_tol ............... 0.01
+[2026-12-22 13:57:41,014] [INFO] [config.py:1003:print]   eigenvalue_verbose ........... False
+[2026-12-22 13:57:41,014] [INFO] [config.py:1003:print]   elasticity_enabled ........... False
+[2026-12-22 13:57:41,015] [INFO] [config.py:1003:print]   flops_profiler_config ........ {
+    "enabled": false, 
+    "recompute_fwd_factor": 0.0, 
+    "profile_step": 1, 
+    "module_depth": -1, 
+    "top_modules": 1, 
+    "detailed": true, 
+    "output_file": null
+}
+[2026-12-22 13:57:41,015] [INFO] [config.py:1003:print]   fp16_auto_cast ............... None
+[2026-12-22 13:57:41,016] [INFO] [config.py:1003:print]   fp16_enabled ................. False
+[2026-12-22 13:57:41,016] [INFO] [config.py:1003:print]   fp16_master_weights_and_gradients  False
+[2026-12-22 13:57:41,017] [INFO] [config.py:1003:print]   global_rank .................. 0
+[2026-12-22 13:57:41,017] [INFO] [config.py:1003:print]   grad_accum_dtype ............. None
+[2026-12-22 13:57:41,017] [INFO] [config.py:1003:print]   gradient_accumulation_steps .. 4
+[2026-12-22 13:57:41,018] [INFO] [config.py:1003:print]   gradient_clipping ............ 0.0
+[2026-12-22 13:57:41,018] [INFO] [config.py:1003:print]   gradient_predivide_factor .... 1.0
+[2026-12-22 13:57:41,019] [INFO] [config.py:1003:print]   graph_harvesting ............. False
+[2026-12-22 13:57:41,019] [INFO] [config.py:1003:print]   hybrid_engine ................ enabled=False max_out_tokens=512 inference_tp_size=1 release_inference_cache=False pin_parameters=True tp_gather_partition_size=8
+[2026-12-22 13:57:41,020] [INFO] [config.py:1003:print]   initial_dynamic_scale ........ 1
+[2026-12-22 13:57:41,020] [INFO] [config.py:1003:print]   load_universal_checkpoint .... False
+[2026-12-22 13:57:41,020] [INFO] [config.py:1003:print]   loss_scale ................... 1.0
+[2026-12-22 13:57:41,021] [INFO] [config.py:1003:print]   memory_breakdown ............. False
+[2026-12-22 13:57:41,021] [INFO] [config.py:1003:print]   mics_hierarchial_params_gather  False
+[2026-12-22 13:57:41,022] [INFO] [config.py:1003:print]   mics_shard_size .............. -1
+[2026-12-22 13:57:41,022] [INFO] [config.py:1003:print]   monitor_config ............... tensorboard=TensorBoardConfig(enabled=False, output_path='', job_name='DeepSpeedJobName') comet=CometConfig(enabled=False, samples_log_interval=100, project=None, workspace=None, api_key=None, experiment_name=None, experiment_key=None, online=None, mode=None) wandb=WandbConfig(enabled=False, group=None, team=None, project='deepspeed') csv_monitor=CSVConfig(enabled=False, output_path='', job_name='DeepSpeedJobName')
+[2026-12-22 13:57:41,022] [INFO] [config.py:1003:print]   nebula_config ................ {
+    "enabled": false, 
+    "persistent_storage_path": null, 
+    "persistent_time_interval": 100, 
+    "num_of_version_in_retention": 2, 
+    "enable_nebula_load": true, 
+    "load_path": null
+}
+[2026-12-22 13:57:41,023] [INFO] [config.py:1003:print]   optimizer_legacy_fusion ...... False
+[2026-12-22 13:57:41,023] [INFO] [config.py:1003:print]   optimizer_name ............... adamw
+[2026-12-22 13:57:41,024] [INFO] [config.py:1003:print]   optimizer_params ............. {'lr': 0.0001, 'weight_decay': 0.0, 'betas': (0.9, 0.95)}
+[2026-12-22 13:57:41,024] [INFO] [config.py:1003:print]   pipeline ..................... {'stages': 'auto', 'partition': 'best', 'seed_layers': False, 'activation_checkpoint_interval': 0, 'pipe_partitioned': True, 'grad_partitioned': True}
+[2026-12-22 13:57:41,025] [INFO] [config.py:1003:print]   pld_enabled .................. False
+[2026-12-22 13:57:41,025] [INFO] [config.py:1003:print]   pld_params ................... False
+[2026-12-22 13:57:41,026] [INFO] [config.py:1003:print]   prescale_gradients ........... False
+[2026-12-22 13:57:41,026] [INFO] [config.py:1003:print]   scheduler_name ............... WarmupDecayLR
+[2026-12-22 13:57:41,027] [INFO] [config.py:1003:print]   scheduler_params ............. {'total_num_steps': 300, 'warmup_min_lr': 0, 'warmup_max_lr': 0.0001, 'warmup_num_steps': 5, 'warmup_type': 'linear'}
+[2026-12-22 13:57:41,027] [INFO] [config.py:1003:print]   seq_parallel_communication_data_type  torch.float32
+[2026-12-22 13:57:41,027] [INFO] [config.py:1003:print]   sparse_attention ............. None
+[2026-12-22 13:57:41,028] [INFO] [config.py:1003:print]   sparse_gradients_enabled ..... False
+[2026-12-22 13:57:41,028] [INFO] [config.py:1003:print]   steps_per_print .............. None
+[2026-12-22 13:57:41,028] [INFO] [config.py:1003:print]   timers_config ................ enabled=True synchronized=True
+[2026-12-22 13:57:41,029] [INFO] [config.py:1003:print]   train_batch_size ............. 4
+[2026-12-22 13:57:41,029] [INFO] [config.py:1003:print]   train_micro_batch_size_per_gpu  1
+[2026-12-22 13:57:41,030] [INFO] [config.py:1003:print]   use_data_before_expert_parallel_  False
+[2026-12-22 13:57:41,030] [INFO] [config.py:1003:print]   use_node_local_storage ....... False
+[2026-12-22 13:57:41,031] [INFO] [config.py:1003:print]   wall_clock_breakdown ......... False
+[2026-12-22 13:57:41,031] [INFO] [config.py:1003:print]   weight_quantization_config ... None
+[2026-12-22 13:57:41,031] [INFO] [config.py:1003:print]   world_size ................... 1
+[2026-12-22 13:57:41,032] [INFO] [config.py:1003:print]   zero_allow_untested_optimizer  False
+[2026-12-22 13:57:41,032] [INFO] [config.py:1003:print]   zero_config .................. stage=2 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=500000000 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=500000000 overlap_comm=True load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=DeepSpeedZeroOffloadOptimizerConfig(device='none', nvme_path=None, buffer_count=4, pin_memory=True, pipeline_read=False, pipeline_write=False, fast_init=False, ratio=1.0) sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=50000000 param_persistence_threshold=100000 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=False use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True
+[2026-12-22 13:57:41,033] [INFO] [config.py:1003:print]   zero_enabled ................. True
+[2026-12-22 13:57:41,033] [INFO] [config.py:1003:print]   zero_force_ds_cpu_optimizer .. True
+[2026-12-22 13:57:41,033] [INFO] [config.py:1003:print]   zero_optimization_stage ...... 2
+[2026-12-22 13:57:41,034] [INFO] [config.py:989:print_user_config]   json = {
+    "train_micro_batch_size_per_gpu": 1, 
+    "gradient_accumulation_steps": 4, 
+    "optimizer": {
+        "type": "AdamW", 
+        "params": {
+            "lr": 0.0001, 
+            "weight_decay": 0.0, 
+            "betas": [0.9, 0.95]
+        }
+    }, 
+    "scheduler": {
+        "type": "WarmupDecayLR", 
+        "params": {
+            "total_num_steps": 300, 
+            "warmup_min_lr": 0, 
+            "warmup_max_lr": 0.0001, 
+            "warmup_num_steps": 5, 
+            "warmup_type": "linear"
+        }
+    }, 
+    "fp16": {
+        "enabled": false
+    }, 
+    "bf16": {
+        "enabled": true
+    }, 
+    "zero_optimization": {
+        "stage": 2, 
+        "offload_optimizer": {
+            "device": "none", 
+            "pin_memory": true
+        }, 
+        "allgather_partitions": true, 
+        "allgather_bucket_size": 5.000000e+08, 
+        "overlap_comm": true, 
+        "reduce_scatter": true, 
+        "reduce_bucket_size": 5.000000e+08, 
+        "contiguous_gradients": true
+    }
+}
+/root/showui-train/.venv/lib/python3.11/site-packages/torch/utils/checkpoint.py:86: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Epoch: [0][  1/300]	Batch time (s)  5.129 ( 5.129)	Iter time (s)  1.282 ( 1.282)	Epoch time (h)  0.107 ( 0.107)	Remain time (h)  0.107 ( 0.107)	Loss 0.2676 (0.2376)	Seq Len 2987.000 (2987.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  2/300]	Batch time (s)  3.082 ( 3.082)	Iter time (s)  0.771 ( 0.771)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.064 ( 0.064)	Loss 0.2336 (0.3273)	Seq Len 3128.000 (3128.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  3/300]	Batch time (s)  3.279 ( 3.279)	Iter time (s)  0.820 ( 0.820)	Epoch time (h)  0.068 ( 0.068)	Remain time (h)  0.068 ( 0.068)	Loss 0.3430 (0.2860)	Seq Len 1468.000 (1468.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  4/300]	Batch time (s)  2.649 ( 2.649)	Iter time (s)  0.662 ( 0.662)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.054 ( 0.054)	Loss 0.2041 (0.2413)	Seq Len 2356.000 (2356.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  5/300]	Batch time (s)  3.766 ( 3.766)	Iter time (s)  0.941 ( 0.941)	Epoch time (h)  0.078 ( 0.078)	Remain time (h)  0.077 ( 0.077)	Loss 0.2518 (0.2676)	Seq Len 3874.000 (3874.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  6/300]	Batch time (s)  2.193 ( 2.193)	Iter time (s)  0.548 ( 0.548)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.045 ( 0.045)	Loss 0.1987 (0.2421)	Seq Len 3278.000 (3278.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  7/300]	Batch time (s)  3.082 ( 3.082)	Iter time (s)  0.771 ( 0.771)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.063 ( 0.063)	Loss 0.3229 (0.2566)	Seq Len 4520.000 (4520.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  8/300]	Batch time (s)  3.209 ( 3.209)	Iter time (s)  0.802 ( 0.802)	Epoch time (h)  0.067 ( 0.067)	Remain time (h)  0.065 ( 0.065)	Loss 0.2649 (0.2273)	Seq Len 3241.000 (3241.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][  9/300]	Batch time (s)  2.624 ( 2.624)	Iter time (s)  0.656 ( 0.656)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.053 ( 0.053)	Loss 0.1509 (0.2064)	Seq Len 3191.000 (3191.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 10/300]	Batch time (s)  3.400 ( 3.400)	Iter time (s)  0.850 ( 0.850)	Epoch time (h)  0.071 ( 0.071)	Remain time (h)  0.068 ( 0.068)	Loss 0.1714 (0.2059)	Seq Len 1720.000 (1720.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 11/300]	Batch time (s)  3.077 ( 3.077)	Iter time (s)  0.769 ( 0.769)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.062 ( 0.062)	Loss 0.1767 (0.1887)	Seq Len 4002.000 (4002.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 12/300]	Batch time (s)  2.589 ( 2.589)	Iter time (s)  0.647 ( 0.647)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.052 ( 0.052)	Loss 0.2220 (0.1852)	Seq Len 4216.000 (4216.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 13/300]	Batch time (s)  2.743 ( 2.743)	Iter time (s)  0.686 ( 0.686)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.055 ( 0.055)	Loss 0.1783 (0.2112)	Seq Len 2284.000 (2284.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 14/300]	Batch time (s)  3.355 ( 3.355)	Iter time (s)  0.839 ( 0.839)	Epoch time (h)  0.070 ( 0.070)	Remain time (h)  0.067 ( 0.067)	Loss 0.2098 (0.2062)	Seq Len 3711.000 (3711.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 15/300]	Batch time (s)  4.109 ( 4.109)	Iter time (s)  1.027 ( 1.027)	Epoch time (h)  0.086 ( 0.086)	Remain time (h)  0.081 ( 0.081)	Loss 0.2284 (0.2201)	Seq Len 4459.000 (4459.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 16/300]	Batch time (s)  2.437 ( 2.437)	Iter time (s)  0.609 ( 0.609)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.048 ( 0.048)	Loss 0.2136 (0.2032)	Seq Len 4218.000 (4218.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 17/300]	Batch time (s)  2.831 ( 2.831)	Iter time (s)  0.708 ( 0.708)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.056 ( 0.056)	Loss 0.2202 (0.2033)	Seq Len 3121.000 (3121.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 18/300]	Batch time (s)  3.567 ( 3.567)	Iter time (s)  0.892 ( 0.892)	Epoch time (h)  0.074 ( 0.074)	Remain time (h)  0.070 ( 0.070)	Loss 0.1646 (0.2295)	Seq Len 3948.000 (3948.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 19/300]	Batch time (s)  3.388 ( 3.388)	Iter time (s)  0.847 ( 0.847)	Epoch time (h)  0.071 ( 0.071)	Remain time (h)  0.066 ( 0.066)	Loss 0.2040 (0.2237)	Seq Len 3097.000 (3097.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 20/300]	Batch time (s)  3.054 ( 3.054)	Iter time (s)  0.763 ( 0.763)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.059 ( 0.059)	Loss 0.1495 (0.1717)	Seq Len 1822.000 (1822.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 21/300]	Batch time (s)  2.513 ( 2.513)	Iter time (s)  0.628 ( 0.628)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.049 ( 0.049)	Loss 0.1942 (0.1999)	Seq Len 1826.000 (1826.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 22/300]	Batch time (s)  3.835 ( 3.835)	Iter time (s)  0.959 ( 0.959)	Epoch time (h)  0.080 ( 0.080)	Remain time (h)  0.074 ( 0.074)	Loss 0.1565 (0.1966)	Seq Len 4004.000 (4004.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 23/300]	Batch time (s)  3.632 ( 3.632)	Iter time (s)  0.908 ( 0.908)	Epoch time (h)  0.076 ( 0.076)	Remain time (h)  0.070 ( 0.070)	Loss 0.1882 (0.2116)	Seq Len 4045.000 (4045.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 24/300]	Batch time (s)  3.729 ( 3.729)	Iter time (s)  0.932 ( 0.932)	Epoch time (h)  0.078 ( 0.078)	Remain time (h)  0.071 ( 0.071)	Loss 0.2369 (0.2396)	Seq Len 3386.000 (3386.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 25/300]	Batch time (s)  3.316 ( 3.316)	Iter time (s)  0.829 ( 0.829)	Epoch time (h)  0.069 ( 0.069)	Remain time (h)  0.063 ( 0.063)	Loss 0.2160 (0.1828)	Seq Len 3565.000 (3565.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 26/300]	Batch time (s)  2.441 ( 2.441)	Iter time (s)  0.610 ( 0.610)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.046 ( 0.046)	Loss 0.1612 (0.1928)	Seq Len 2038.000 (2038.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 27/300]	Batch time (s)  3.269 ( 3.269)	Iter time (s)  0.817 ( 0.817)	Epoch time (h)  0.068 ( 0.068)	Remain time (h)  0.062 ( 0.062)	Loss 0.1995 (0.2290)	Seq Len 3764.000 (3764.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 28/300]	Batch time (s)  3.032 ( 3.032)	Iter time (s)  0.758 ( 0.758)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.057 ( 0.057)	Loss 0.3078 (0.2185)	Seq Len 2103.000 (2103.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 29/300]	Batch time (s)  3.136 ( 3.136)	Iter time (s)  0.784 ( 0.784)	Epoch time (h)  0.065 ( 0.065)	Remain time (h)  0.059 ( 0.059)	Loss 0.2535 (0.2329)	Seq Len 3083.000 (3083.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 30/300]	Batch time (s)  2.947 ( 2.947)	Iter time (s)  0.737 ( 0.737)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.055 ( 0.055)	Loss 0.1737 (0.1806)	Seq Len 3305.000 (3305.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 31/300]	Batch time (s)  3.090 ( 3.090)	Iter time (s)  0.773 ( 0.773)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.058 ( 0.058)	Loss 0.2073 (0.2019)	Seq Len 2962.000 (2962.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 32/300]	Batch time (s)  2.870 ( 2.870)	Iter time (s)  0.718 ( 0.718)	Epoch time (h)  0.060 ( 0.060)	Remain time (h)  0.053 ( 0.053)	Loss 0.1668 (0.2028)	Seq Len 2156.000 (2156.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 33/300]	Batch time (s)  3.394 ( 3.394)	Iter time (s)  0.849 ( 0.849)	Epoch time (h)  0.071 ( 0.071)	Remain time (h)  0.063 ( 0.063)	Loss 0.1816 (0.2074)	Seq Len 2242.000 (2242.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 34/300]	Batch time (s)  3.405 ( 3.405)	Iter time (s)  0.851 ( 0.851)	Epoch time (h)  0.071 ( 0.071)	Remain time (h)  0.063 ( 0.063)	Loss 0.1676 (0.2077)	Seq Len 3508.000 (3508.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 35/300]	Batch time (s)  2.913 ( 2.913)	Iter time (s)  0.728 ( 0.728)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.054 ( 0.054)	Loss 0.1319 (0.1605)	Seq Len 2010.000 (2010.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 36/300]	Batch time (s)  1.725 ( 1.725)	Iter time (s)  0.431 ( 0.431)	Epoch time (h)  0.036 ( 0.036)	Remain time (h)  0.032 ( 0.032)	Loss 0.1333 (0.2103)	Seq Len 1888.000 (1888.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 37/300]	Batch time (s)  2.646 ( 2.646)	Iter time (s)  0.661 ( 0.661)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.048 ( 0.048)	Loss 0.2092 (0.2215)	Seq Len 2528.000 (2528.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 38/300]	Batch time (s)  3.444 ( 3.444)	Iter time (s)  0.861 ( 0.861)	Epoch time (h)  0.072 ( 0.072)	Remain time (h)  0.063 ( 0.063)	Loss 0.1728 (0.2265)	Seq Len 2505.000 (2505.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 39/300]	Batch time (s)  2.550 ( 2.550)	Iter time (s)  0.638 ( 0.638)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.046 ( 0.046)	Loss 0.2110 (0.1895)	Seq Len 2213.000 (2213.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 40/300]	Batch time (s)  2.914 ( 2.914)	Iter time (s)  0.729 ( 0.729)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.053 ( 0.053)	Loss 0.1652 (0.1808)	Seq Len 2233.000 (2233.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 41/300]	Batch time (s)  3.056 ( 3.056)	Iter time (s)  0.764 ( 0.764)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.055 ( 0.055)	Loss 0.1691 (0.1925)	Seq Len 3025.000 (3025.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 42/300]	Batch time (s)  3.087 ( 3.087)	Iter time (s)  0.772 ( 0.772)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.055 ( 0.055)	Loss 0.1337 (0.1773)	Seq Len 1556.000 (1556.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 43/300]	Batch time (s)  3.896 ( 3.896)	Iter time (s)  0.974 ( 0.974)	Epoch time (h)  0.081 ( 0.081)	Remain time (h)  0.070 ( 0.070)	Loss 0.1961 (0.1990)	Seq Len 2939.000 (2939.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 44/300]	Batch time (s)  3.168 ( 3.168)	Iter time (s)  0.792 ( 0.792)	Epoch time (h)  0.066 ( 0.066)	Remain time (h)  0.056 ( 0.056)	Loss 0.1960 (0.1894)	Seq Len 2527.000 (2527.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 45/300]	Batch time (s)  3.008 ( 3.008)	Iter time (s)  0.752 ( 0.752)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.053 ( 0.053)	Loss 0.2214 (0.1967)	Seq Len 3471.000 (3471.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 46/300]	Batch time (s)  2.979 ( 2.979)	Iter time (s)  0.745 ( 0.745)	Epoch time (h)  0.062 ( 0.062)	Remain time (h)  0.053 ( 0.053)	Loss 0.1980 (0.1978)	Seq Len 3510.000 (3510.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 47/300]	Batch time (s)  2.007 ( 2.007)	Iter time (s)  0.502 ( 0.502)	Epoch time (h)  0.042 ( 0.042)	Remain time (h)  0.035 ( 0.035)	Loss 0.2099 (0.2037)	Seq Len 2911.000 (2911.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 48/300]	Batch time (s)  2.822 ( 2.822)	Iter time (s)  0.706 ( 0.706)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.049 ( 0.049)	Loss 0.1873 (0.1748)	Seq Len 2914.000 (2914.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 49/300]	Batch time (s)  2.706 ( 2.706)	Iter time (s)  0.677 ( 0.677)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.047 ( 0.047)	Loss 0.1670 (0.1754)	Seq Len 2017.000 (2017.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 50/300]	Batch time (s)  3.303 ( 3.303)	Iter time (s)  0.826 ( 0.826)	Epoch time (h)  0.069 ( 0.069)	Remain time (h)  0.057 ( 0.057)	Loss 0.1869 (0.1918)	Seq Len 1847.000 (1847.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 51/300]	Batch time (s)  3.143 ( 3.143)	Iter time (s)  0.786 ( 0.786)	Epoch time (h)  0.065 ( 0.065)	Remain time (h)  0.054 ( 0.054)	Loss 0.2322 (0.1862)	Seq Len 2981.000 (2981.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 52/300]	Batch time (s)  2.675 ( 2.675)	Iter time (s)  0.669 ( 0.669)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.046 ( 0.046)	Loss 0.1887 (0.1710)	Seq Len 4137.000 (4137.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 53/300]	Batch time (s)  3.187 ( 3.187)	Iter time (s)  0.797 ( 0.797)	Epoch time (h)  0.066 ( 0.066)	Remain time (h)  0.055 ( 0.055)	Loss 0.1740 (0.1910)	Seq Len 3388.000 (3388.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 54/300]	Batch time (s)  2.150 ( 2.150)	Iter time (s)  0.538 ( 0.538)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.037 ( 0.037)	Loss 0.1767 (0.1534)	Seq Len 2473.000 (2473.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 55/300]	Batch time (s)  2.708 ( 2.708)	Iter time (s)  0.677 ( 0.677)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.046 ( 0.046)	Loss 0.2042 (0.1885)	Seq Len 1481.000 (1481.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 56/300]	Batch time (s)  3.166 ( 3.166)	Iter time (s)  0.791 ( 0.791)	Epoch time (h)  0.066 ( 0.066)	Remain time (h)  0.054 ( 0.054)	Loss 0.1936 (0.1755)	Seq Len 3723.000 (3723.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 57/300]	Batch time (s)  2.631 ( 2.631)	Iter time (s)  0.658 ( 0.658)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.044 ( 0.044)	Loss 0.2546 (0.1882)	Seq Len 2089.000 (2089.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 58/300]	Batch time (s)  2.540 ( 2.540)	Iter time (s)  0.635 ( 0.635)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.043 ( 0.043)	Loss 0.1454 (0.1696)	Seq Len 3345.000 (3345.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 59/300]	Batch time (s)  2.507 ( 2.507)	Iter time (s)  0.627 ( 0.627)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.042 ( 0.042)	Loss 0.1692 (0.1675)	Seq Len 1558.000 (1558.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 60/300]	Batch time (s)  2.557 ( 2.557)	Iter time (s)  0.639 ( 0.639)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.043 ( 0.043)	Loss 0.1788 (0.2056)	Seq Len 1477.000 (1477.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 61/300]	Batch time (s)  2.918 ( 2.918)	Iter time (s)  0.730 ( 0.730)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.048 ( 0.048)	Loss 0.2308 (0.1793)	Seq Len 3113.000 (3113.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 62/300]	Batch time (s)  2.530 ( 2.530)	Iter time (s)  0.633 ( 0.633)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.042 ( 0.042)	Loss 0.1965 (0.1813)	Seq Len 3544.000 (3544.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 63/300]	Batch time (s)  2.942 ( 2.942)	Iter time (s)  0.735 ( 0.735)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.048 ( 0.048)	Loss 0.1869 (0.1749)	Seq Len 1604.000 (1604.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 64/300]	Batch time (s)  2.744 ( 2.744)	Iter time (s)  0.686 ( 0.686)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.045 ( 0.045)	Loss 0.2506 (0.2106)	Seq Len 1711.000 (1711.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 65/300]	Batch time (s)  3.110 ( 3.110)	Iter time (s)  0.778 ( 0.778)	Epoch time (h)  0.065 ( 0.065)	Remain time (h)  0.051 ( 0.051)	Loss 0.1759 (0.1807)	Seq Len 1431.000 (1431.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 66/300]	Batch time (s)  2.811 ( 2.811)	Iter time (s)  0.703 ( 0.703)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.046 ( 0.046)	Loss 0.2293 (0.1863)	Seq Len 2883.000 (2883.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 67/300]	Batch time (s)  2.645 ( 2.645)	Iter time (s)  0.661 ( 0.661)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.043 ( 0.043)	Loss 0.2165 (0.1834)	Seq Len 1808.000 (1808.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 68/300]	Batch time (s)  4.052 ( 4.052)	Iter time (s)  1.013 ( 1.013)	Epoch time (h)  0.084 ( 0.084)	Remain time (h)  0.065 ( 0.065)	Loss 0.1849 (0.1998)	Seq Len 3191.000 (3191.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 69/300]	Batch time (s)  2.816 ( 2.816)	Iter time (s)  0.704 ( 0.704)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.045 ( 0.045)	Loss 0.2132 (0.2155)	Seq Len 2855.000 (2855.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 70/300]	Batch time (s)  3.324 ( 3.324)	Iter time (s)  0.831 ( 0.831)	Epoch time (h)  0.069 ( 0.069)	Remain time (h)  0.053 ( 0.053)	Loss 0.1528 (0.1885)	Seq Len 1698.000 (1698.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 71/300]	Batch time (s)  3.233 ( 3.233)	Iter time (s)  0.808 ( 0.808)	Epoch time (h)  0.067 ( 0.067)	Remain time (h)  0.051 ( 0.051)	Loss 0.2066 (0.2018)	Seq Len 2122.000 (2122.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 72/300]	Batch time (s)  2.507 ( 2.507)	Iter time (s)  0.627 ( 0.627)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.040 ( 0.040)	Loss 0.2408 (0.1939)	Seq Len 2588.000 (2588.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 73/300]	Batch time (s)  3.223 ( 3.223)	Iter time (s)  0.806 ( 0.806)	Epoch time (h)  0.067 ( 0.067)	Remain time (h)  0.051 ( 0.051)	Loss 0.1966 (0.1799)	Seq Len 2229.000 (2229.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 74/300]	Batch time (s)  2.336 ( 2.336)	Iter time (s)  0.584 ( 0.584)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.037 ( 0.037)	Loss 0.2335 (0.1815)	Seq Len 2409.000 (2409.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 75/300]	Batch time (s)  3.594 ( 3.594)	Iter time (s)  0.898 ( 0.898)	Epoch time (h)  0.075 ( 0.075)	Remain time (h)  0.056 ( 0.056)	Loss 0.1683 (0.1793)	Seq Len 4335.000 (4335.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 76/300]	Batch time (s)  2.954 ( 2.954)	Iter time (s)  0.738 ( 0.738)	Epoch time (h)  0.062 ( 0.062)	Remain time (h)  0.046 ( 0.046)	Loss 0.1294 (0.1872)	Seq Len 1985.000 (1985.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 77/300]	Batch time (s)  2.965 ( 2.965)	Iter time (s)  0.741 ( 0.741)	Epoch time (h)  0.062 ( 0.062)	Remain time (h)  0.046 ( 0.046)	Loss 0.2364 (0.2062)	Seq Len 1710.000 (1710.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 78/300]	Batch time (s)  3.071 ( 3.071)	Iter time (s)  0.768 ( 0.768)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.047 ( 0.047)	Loss 0.1252 (0.1883)	Seq Len 2148.000 (2148.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 79/300]	Batch time (s)  3.119 ( 3.119)	Iter time (s)  0.780 ( 0.780)	Epoch time (h)  0.065 ( 0.065)	Remain time (h)  0.048 ( 0.048)	Loss 0.1589 (0.1886)	Seq Len 3111.000 (3111.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 80/300]	Batch time (s)  2.452 ( 2.452)	Iter time (s)  0.613 ( 0.613)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.037 ( 0.037)	Loss 0.1837 (0.1816)	Seq Len 2160.000 (2160.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 81/300]	Batch time (s)  2.223 ( 2.223)	Iter time (s)  0.556 ( 0.556)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.034 ( 0.034)	Loss 0.1843 (0.1850)	Seq Len 2373.000 (2373.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 82/300]	Batch time (s)  2.589 ( 2.589)	Iter time (s)  0.647 ( 0.647)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.039 ( 0.039)	Loss 0.1777 (0.1978)	Seq Len 3824.000 (3824.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 83/300]	Batch time (s)  3.173 ( 3.173)	Iter time (s)  0.793 ( 0.793)	Epoch time (h)  0.066 ( 0.066)	Remain time (h)  0.048 ( 0.048)	Loss 0.1502 (0.1971)	Seq Len 3237.000 (3237.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 84/300]	Batch time (s)  2.588 ( 2.588)	Iter time (s)  0.647 ( 0.647)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.039 ( 0.039)	Loss 0.1796 (0.1899)	Seq Len 1774.000 (1774.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 85/300]	Batch time (s)  3.181 ( 3.181)	Iter time (s)  0.795 ( 0.795)	Epoch time (h)  0.066 ( 0.066)	Remain time (h)  0.047 ( 0.047)	Loss 0.2133 (0.2522)	Seq Len 2581.000 (2581.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 86/300]	Batch time (s)  2.729 ( 2.729)	Iter time (s)  0.682 ( 0.682)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.041 ( 0.041)	Loss 0.1757 (0.1937)	Seq Len 3658.000 (3658.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 87/300]	Batch time (s)  2.428 ( 2.428)	Iter time (s)  0.607 ( 0.607)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.036 ( 0.036)	Loss 0.1698 (0.1906)	Seq Len 2084.000 (2084.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 88/300]	Batch time (s)  3.645 ( 3.645)	Iter time (s)  0.911 ( 0.911)	Epoch time (h)  0.076 ( 0.076)	Remain time (h)  0.054 ( 0.054)	Loss 0.2111 (0.1772)	Seq Len 4268.000 (4268.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 89/300]	Batch time (s)  3.387 ( 3.387)	Iter time (s)  0.847 ( 0.847)	Epoch time (h)  0.071 ( 0.071)	Remain time (h)  0.050 ( 0.050)	Loss 0.1947 (0.1816)	Seq Len 3444.000 (3444.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 90/300]	Batch time (s)  2.790 ( 2.790)	Iter time (s)  0.697 ( 0.697)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.041 ( 0.041)	Loss 0.1355 (0.1581)	Seq Len 2315.000 (2315.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 91/300]	Batch time (s)  1.920 ( 1.920)	Iter time (s)  0.480 ( 0.480)	Epoch time (h)  0.040 ( 0.040)	Remain time (h)  0.028 ( 0.028)	Loss 0.1705 (0.1918)	Seq Len 1899.000 (1899.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 92/300]	Batch time (s)  2.747 ( 2.747)	Iter time (s)  0.687 ( 0.687)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.040 ( 0.040)	Loss 0.1733 (0.1654)	Seq Len 2949.000 (2949.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 93/300]	Batch time (s)  2.576 ( 2.576)	Iter time (s)  0.644 ( 0.644)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.037 ( 0.037)	Loss 0.2106 (0.1997)	Seq Len 2881.000 (2881.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 94/300]	Batch time (s)  2.529 ( 2.529)	Iter time (s)  0.632 ( 0.632)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.036 ( 0.036)	Loss 0.1936 (0.1867)	Seq Len 1719.000 (1719.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 95/300]	Batch time (s)  3.128 ( 3.128)	Iter time (s)  0.782 ( 0.782)	Epoch time (h)  0.065 ( 0.065)	Remain time (h)  0.045 ( 0.045)	Loss 0.1696 (0.1719)	Seq Len 3049.000 (3049.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 96/300]	Batch time (s)  1.981 ( 1.981)	Iter time (s)  0.495 ( 0.495)	Epoch time (h)  0.041 ( 0.041)	Remain time (h)  0.028 ( 0.028)	Loss 0.2040 (0.1963)	Seq Len 1714.000 (1714.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 97/300]	Batch time (s)  3.098 ( 3.098)	Iter time (s)  0.775 ( 0.775)	Epoch time (h)  0.065 ( 0.065)	Remain time (h)  0.044 ( 0.044)	Loss 0.2001 (0.1981)	Seq Len 1377.000 (1377.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 98/300]	Batch time (s)  2.839 ( 2.839)	Iter time (s)  0.710 ( 0.710)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.040 ( 0.040)	Loss 0.1917 (0.1965)	Seq Len 3634.000 (3634.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][ 99/300]	Batch time (s)  2.764 ( 2.764)	Iter time (s)  0.691 ( 0.691)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.039 ( 0.039)	Loss 0.1782 (0.1829)	Seq Len 1941.000 (1941.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][100/300]	Batch time (s)  3.035 ( 3.035)	Iter time (s)  0.759 ( 0.759)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.042 ( 0.042)	Loss 0.1679 (0.2010)	Seq Len 3284.000 (3284.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][101/300]	Batch time (s)  2.366 ( 2.366)	Iter time (s)  0.591 ( 0.591)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.033 ( 0.033)	Loss 0.1506 (0.1821)	Seq Len 2447.000 (2447.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][102/300]	Batch time (s)  2.796 ( 2.796)	Iter time (s)  0.699 ( 0.699)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.038 ( 0.038)	Loss 0.2160 (0.2169)	Seq Len 3070.000 (3070.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][103/300]	Batch time (s)  2.686 ( 2.686)	Iter time (s)  0.671 ( 0.671)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.037 ( 0.037)	Loss 0.1832 (0.2106)	Seq Len 1482.000 (1482.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][104/300]	Batch time (s)  2.696 ( 2.696)	Iter time (s)  0.674 ( 0.674)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.037 ( 0.037)	Loss 0.0999 (0.1675)	Seq Len 2084.000 (2084.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][105/300]	Batch time (s)  2.319 ( 2.319)	Iter time (s)  0.580 ( 0.580)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.031 ( 0.031)	Loss 0.1716 (0.1901)	Seq Len 2225.000 (2225.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][106/300]	Batch time (s)  2.501 ( 2.501)	Iter time (s)  0.625 ( 0.625)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.034 ( 0.034)	Loss 0.1958 (0.2062)	Seq Len 3579.000 (3579.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][107/300]	Batch time (s)  3.019 ( 3.019)	Iter time (s)  0.755 ( 0.755)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.040 ( 0.040)	Loss 0.1342 (0.1655)	Seq Len 4127.000 (4127.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][108/300]	Batch time (s)  3.773 ( 3.773)	Iter time (s)  0.943 ( 0.943)	Epoch time (h)  0.079 ( 0.079)	Remain time (h)  0.050 ( 0.050)	Loss 0.2006 (0.1891)	Seq Len 4392.000 (4392.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][109/300]	Batch time (s)  2.795 ( 2.795)	Iter time (s)  0.699 ( 0.699)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.037 ( 0.037)	Loss 0.1842 (0.1834)	Seq Len 2125.000 (2125.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][110/300]	Batch time (s)  3.658 ( 3.658)	Iter time (s)  0.914 ( 0.914)	Epoch time (h)  0.076 ( 0.076)	Remain time (h)  0.048 ( 0.048)	Loss 0.1863 (0.1767)	Seq Len 4370.000 (4370.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][111/300]	Batch time (s)  2.805 ( 2.805)	Iter time (s)  0.701 ( 0.701)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.037 ( 0.037)	Loss 0.1511 (0.1539)	Seq Len 4175.000 (4175.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][112/300]	Batch time (s)  2.592 ( 2.592)	Iter time (s)  0.648 ( 0.648)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.034 ( 0.034)	Loss 0.1845 (0.1794)	Seq Len 2543.000 (2543.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][113/300]	Batch time (s)  2.873 ( 2.873)	Iter time (s)  0.718 ( 0.718)	Epoch time (h)  0.060 ( 0.060)	Remain time (h)  0.037 ( 0.037)	Loss 0.1987 (0.1856)	Seq Len 3597.000 (3597.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][114/300]	Batch time (s)  1.668 ( 1.668)	Iter time (s)  0.417 ( 0.417)	Epoch time (h)  0.035 ( 0.035)	Remain time (h)  0.022 ( 0.022)	Loss 0.2247 (0.1961)	Seq Len 2387.000 (2387.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][115/300]	Batch time (s)  2.760 ( 2.760)	Iter time (s)  0.690 ( 0.690)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.035 ( 0.035)	Loss 0.1792 (0.1598)	Seq Len 1826.000 (1826.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][116/300]	Batch time (s)  2.829 ( 2.829)	Iter time (s)  0.707 ( 0.707)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.036 ( 0.036)	Loss 0.0884 (0.2029)	Seq Len 2075.000 (2075.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][117/300]	Batch time (s)  3.541 ( 3.541)	Iter time (s)  0.885 ( 0.885)	Epoch time (h)  0.074 ( 0.074)	Remain time (h)  0.045 ( 0.045)	Loss 0.1856 (0.1956)	Seq Len 3896.000 (3896.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][118/300]	Batch time (s)  3.037 ( 3.037)	Iter time (s)  0.759 ( 0.759)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.038 ( 0.038)	Loss 0.1933 (0.1821)	Seq Len 1913.000 (1913.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][119/300]	Batch time (s)  3.353 ( 3.353)	Iter time (s)  0.838 ( 0.838)	Epoch time (h)  0.070 ( 0.070)	Remain time (h)  0.042 ( 0.042)	Loss 0.2267 (0.1952)	Seq Len 1936.000 (1936.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][120/300]	Batch time (s)  2.670 ( 2.670)	Iter time (s)  0.667 ( 0.667)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.033 ( 0.033)	Loss 0.1630 (0.1533)	Seq Len 1701.000 (1701.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][121/300]	Batch time (s)  2.619 ( 2.619)	Iter time (s)  0.655 ( 0.655)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.033 ( 0.033)	Loss 0.1317 (0.1908)	Seq Len 3511.000 (3511.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][122/300]	Batch time (s)  2.689 ( 2.689)	Iter time (s)  0.672 ( 0.672)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.033 ( 0.033)	Loss 0.1680 (0.1825)	Seq Len 4401.000 (4401.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][123/300]	Batch time (s)  3.200 ( 3.200)	Iter time (s)  0.800 ( 0.800)	Epoch time (h)  0.067 ( 0.067)	Remain time (h)  0.039 ( 0.039)	Loss 0.1512 (0.1728)	Seq Len 2067.000 (2067.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][124/300]	Batch time (s)  2.975 ( 2.975)	Iter time (s)  0.744 ( 0.744)	Epoch time (h)  0.062 ( 0.062)	Remain time (h)  0.036 ( 0.036)	Loss 0.1327 (0.1856)	Seq Len 3752.000 (3752.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][125/300]	Batch time (s)  2.360 ( 2.360)	Iter time (s)  0.590 ( 0.590)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.029 ( 0.029)	Loss 0.1298 (0.1335)	Seq Len 2136.000 (2136.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][126/300]	Batch time (s)  2.520 ( 2.520)	Iter time (s)  0.630 ( 0.630)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.030 ( 0.030)	Loss 0.1615 (0.1750)	Seq Len 1478.000 (1478.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][127/300]	Batch time (s)  2.814 ( 2.814)	Iter time (s)  0.703 ( 0.703)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.034 ( 0.034)	Loss 0.1619 (0.1776)	Seq Len 1922.000 (1922.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][128/300]	Batch time (s)  2.471 ( 2.471)	Iter time (s)  0.618 ( 0.618)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.030 ( 0.030)	Loss 0.1045 (0.1540)	Seq Len 2082.000 (2082.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][129/300]	Batch time (s)  2.780 ( 2.780)	Iter time (s)  0.695 ( 0.695)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.033 ( 0.033)	Loss 0.1515 (0.1560)	Seq Len 1950.000 (1950.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][130/300]	Batch time (s)  2.784 ( 2.784)	Iter time (s)  0.696 ( 0.696)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.033 ( 0.033)	Loss 0.1882 (0.1742)	Seq Len 2943.000 (2943.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][131/300]	Batch time (s)  2.199 ( 2.199)	Iter time (s)  0.550 ( 0.550)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.026 ( 0.026)	Loss 0.1967 (0.1854)	Seq Len 1697.000 (1697.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][132/300]	Batch time (s)  2.012 ( 2.012)	Iter time (s)  0.503 ( 0.503)	Epoch time (h)  0.042 ( 0.042)	Remain time (h)  0.023 ( 0.023)	Loss 0.2331 (0.1876)	Seq Len 2298.000 (2298.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][133/300]	Batch time (s)  2.317 ( 2.317)	Iter time (s)  0.579 ( 0.579)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.027 ( 0.027)	Loss 0.2370 (0.1866)	Seq Len 687.000 (687.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][134/300]	Batch time (s)  2.489 ( 2.489)	Iter time (s)  0.622 ( 0.622)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.029 ( 0.029)	Loss 0.2324 (0.2124)	Seq Len 3101.000 (3101.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][135/300]	Batch time (s)  2.453 ( 2.453)	Iter time (s)  0.613 ( 0.613)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.028 ( 0.028)	Loss 0.1135 (0.1584)	Seq Len 1815.000 (1815.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][136/300]	Batch time (s)  2.350 ( 2.350)	Iter time (s)  0.588 ( 0.588)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.027 ( 0.027)	Loss 0.3264 (0.2452)	Seq Len 1690.000 (1690.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][137/300]	Batch time (s)  1.526 ( 1.526)	Iter time (s)  0.381 ( 0.381)	Epoch time (h)  0.032 ( 0.032)	Remain time (h)  0.017 ( 0.017)	Loss 0.1881 (0.1874)	Seq Len 1472.000 (1472.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][138/300]	Batch time (s)  2.522 ( 2.522)	Iter time (s)  0.630 ( 0.630)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.028 ( 0.028)	Loss 0.1452 (0.1647)	Seq Len 2045.000 (2045.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][139/300]	Batch time (s)  2.628 ( 2.628)	Iter time (s)  0.657 ( 0.657)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.029 ( 0.029)	Loss 0.2212 (0.2123)	Seq Len 2002.000 (2002.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][140/300]	Batch time (s)  2.517 ( 2.517)	Iter time (s)  0.629 ( 0.629)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.028 ( 0.028)	Loss 0.2429 (0.1756)	Seq Len 1072.000 (1072.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][141/300]	Batch time (s)  2.888 ( 2.888)	Iter time (s)  0.722 ( 0.722)	Epoch time (h)  0.060 ( 0.060)	Remain time (h)  0.032 ( 0.032)	Loss 0.2187 (0.1954)	Seq Len 3134.000 (3134.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][142/300]	Batch time (s)  2.467 ( 2.467)	Iter time (s)  0.617 ( 0.617)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.027 ( 0.027)	Loss 0.1937 (0.1875)	Seq Len 1702.000 (1702.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][143/300]	Batch time (s)  2.847 ( 2.847)	Iter time (s)  0.712 ( 0.712)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.031 ( 0.031)	Loss 0.1682 (0.1817)	Seq Len 2355.000 (2355.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][144/300]	Batch time (s)  2.164 ( 2.164)	Iter time (s)  0.541 ( 0.541)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.023 ( 0.023)	Loss 0.1563 (0.1870)	Seq Len 1457.000 (1457.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][145/300]	Batch time (s)  2.682 ( 2.682)	Iter time (s)  0.670 ( 0.670)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.029 ( 0.029)	Loss 0.1415 (0.1725)	Seq Len 2344.000 (2344.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][146/300]	Batch time (s)  2.449 ( 2.449)	Iter time (s)  0.612 ( 0.612)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.026 ( 0.026)	Loss 0.1536 (0.1642)	Seq Len 1711.000 (1711.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][147/300]	Batch time (s)  2.636 ( 2.636)	Iter time (s)  0.659 ( 0.659)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.028 ( 0.028)	Loss 0.1417 (0.1642)	Seq Len 2299.000 (2299.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][148/300]	Batch time (s)  3.783 ( 3.783)	Iter time (s)  0.946 ( 0.946)	Epoch time (h)  0.079 ( 0.079)	Remain time (h)  0.040 ( 0.040)	Loss 0.1700 (0.1808)	Seq Len 3112.000 (3112.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][149/300]	Batch time (s)  2.517 ( 2.517)	Iter time (s)  0.629 ( 0.629)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.026 ( 0.026)	Loss 0.2023 (0.1680)	Seq Len 2283.000 (2283.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][150/300]	Batch time (s)  1.907 ( 1.907)	Iter time (s)  0.477 ( 0.477)	Epoch time (h)  0.040 ( 0.040)	Remain time (h)  0.020 ( 0.020)	Loss 0.1734 (0.2046)	Seq Len 3877.000 (3877.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][151/300]	Batch time (s)  2.367 ( 2.367)	Iter time (s)  0.592 ( 0.592)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.024 ( 0.024)	Loss 0.1953 (0.2038)	Seq Len 1502.000 (1502.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][152/300]	Batch time (s)  2.822 ( 2.822)	Iter time (s)  0.706 ( 0.706)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.029 ( 0.029)	Loss 0.1842 (0.1668)	Seq Len 4277.000 (4277.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][153/300]	Batch time (s)  3.205 ( 3.205)	Iter time (s)  0.801 ( 0.801)	Epoch time (h)  0.067 ( 0.067)	Remain time (h)  0.033 ( 0.033)	Loss 0.1782 (0.1885)	Seq Len 2082.000 (2082.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][154/300]	Batch time (s)  2.398 ( 2.398)	Iter time (s)  0.600 ( 0.600)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.024 ( 0.024)	Loss 0.1755 (0.1797)	Seq Len 1022.000 (1022.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][155/300]	Batch time (s)  3.089 ( 3.089)	Iter time (s)  0.772 ( 0.772)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.031 ( 0.031)	Loss 0.1220 (0.1845)	Seq Len 1683.000 (1683.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][156/300]	Batch time (s)  2.384 ( 2.384)	Iter time (s)  0.596 ( 0.596)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.024 ( 0.024)	Loss 0.1477 (0.1692)	Seq Len 1329.000 (1329.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][157/300]	Batch time (s)  2.663 ( 2.663)	Iter time (s)  0.666 ( 0.666)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.026 ( 0.026)	Loss 0.2181 (0.2052)	Seq Len 1143.000 (1143.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][158/300]	Batch time (s)  2.202 ( 2.202)	Iter time (s)  0.550 ( 0.550)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.022 ( 0.022)	Loss 0.1447 (0.1778)	Seq Len 2824.000 (2824.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][159/300]	Batch time (s)  3.051 ( 3.051)	Iter time (s)  0.763 ( 0.763)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.030 ( 0.030)	Loss 0.2706 (0.2003)	Seq Len 4237.000 (4237.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][160/300]	Batch time (s)  2.622 ( 2.622)	Iter time (s)  0.656 ( 0.656)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.025 ( 0.025)	Loss 0.2043 (0.1682)	Seq Len 1580.000 (1580.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][161/300]	Batch time (s)  2.380 ( 2.380)	Iter time (s)  0.595 ( 0.595)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.023 ( 0.023)	Loss 0.2544 (0.2003)	Seq Len 1476.000 (1476.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][162/300]	Batch time (s)  1.604 ( 1.604)	Iter time (s)  0.401 ( 0.401)	Epoch time (h)  0.033 ( 0.033)	Remain time (h)  0.015 ( 0.015)	Loss 0.1442 (0.1679)	Seq Len 1564.000 (1564.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][163/300]	Batch time (s)  2.723 ( 2.723)	Iter time (s)  0.681 ( 0.681)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.026 ( 0.026)	Loss 0.1714 (0.1580)	Seq Len 3653.000 (3653.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][164/300]	Batch time (s)  3.000 ( 3.000)	Iter time (s)  0.750 ( 0.750)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.028 ( 0.028)	Loss 0.2060 (0.1692)	Seq Len 3087.000 (3087.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][165/300]	Batch time (s)  3.084 ( 3.084)	Iter time (s)  0.771 ( 0.771)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.029 ( 0.029)	Loss 0.2033 (0.1685)	Seq Len 2911.000 (2911.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][166/300]	Batch time (s)  2.623 ( 2.623)	Iter time (s)  0.656 ( 0.656)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.024 ( 0.024)	Loss 0.1461 (0.1669)	Seq Len 1619.000 (1619.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][167/300]	Batch time (s)  2.567 ( 2.567)	Iter time (s)  0.642 ( 0.642)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.024 ( 0.024)	Loss 0.2294 (0.2184)	Seq Len 944.000 (944.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][168/300]	Batch time (s)  3.090 ( 3.090)	Iter time (s)  0.772 ( 0.772)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.028 ( 0.028)	Loss 0.2198 (0.1746)	Seq Len 3740.000 (3740.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][169/300]	Batch time (s)  2.748 ( 2.748)	Iter time (s)  0.687 ( 0.687)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.025 ( 0.025)	Loss 0.2208 (0.1817)	Seq Len 3384.000 (3384.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][170/300]	Batch time (s)  2.561 ( 2.561)	Iter time (s)  0.640 ( 0.640)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.023 ( 0.023)	Loss 0.2005 (0.1904)	Seq Len 2094.000 (2094.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][171/300]	Batch time (s)  2.301 ( 2.301)	Iter time (s)  0.575 ( 0.575)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.021 ( 0.021)	Loss 0.1908 (0.1612)	Seq Len 2183.000 (2183.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][172/300]	Batch time (s)  2.564 ( 2.564)	Iter time (s)  0.641 ( 0.641)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.023 ( 0.023)	Loss 0.2190 (0.2024)	Seq Len 1472.000 (1472.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][173/300]	Batch time (s)  2.140 ( 2.140)	Iter time (s)  0.535 ( 0.535)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.019 ( 0.019)	Loss 0.2164 (0.1718)	Seq Len 1833.000 (1833.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][174/300]	Batch time (s)  1.691 ( 1.691)	Iter time (s)  0.423 ( 0.423)	Epoch time (h)  0.035 ( 0.035)	Remain time (h)  0.015 ( 0.015)	Loss 0.1968 (0.1892)	Seq Len 3123.000 (3123.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][175/300]	Batch time (s)  2.767 ( 2.767)	Iter time (s)  0.692 ( 0.692)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.024 ( 0.024)	Loss 0.1618 (0.1771)	Seq Len 2357.000 (2357.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][176/300]	Batch time (s)  2.669 ( 2.669)	Iter time (s)  0.667 ( 0.667)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.023 ( 0.023)	Loss 0.1960 (0.1738)	Seq Len 2062.000 (2062.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][177/300]	Batch time (s)  2.565 ( 2.565)	Iter time (s)  0.641 ( 0.641)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.022 ( 0.022)	Loss 0.1493 (0.1654)	Seq Len 2688.000 (2688.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][178/300]	Batch time (s)  2.481 ( 2.481)	Iter time (s)  0.620 ( 0.620)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.021 ( 0.021)	Loss 0.1516 (0.1561)	Seq Len 1814.000 (1814.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][179/300]	Batch time (s)  2.752 ( 2.752)	Iter time (s)  0.688 ( 0.688)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.023 ( 0.023)	Loss 0.1906 (0.1821)	Seq Len 3118.000 (3118.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][180/300]	Batch time (s)  2.831 ( 2.831)	Iter time (s)  0.708 ( 0.708)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.024 ( 0.024)	Loss 0.2152 (0.1788)	Seq Len 1965.000 (1965.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][181/300]	Batch time (s)  2.247 ( 2.247)	Iter time (s)  0.562 ( 0.562)	Epoch time (h)  0.047 ( 0.047)	Remain time (h)  0.019 ( 0.019)	Loss 0.2152 (0.1867)	Seq Len 1713.000 (1713.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][182/300]	Batch time (s)  1.862 ( 1.862)	Iter time (s)  0.466 ( 0.466)	Epoch time (h)  0.039 ( 0.039)	Remain time (h)  0.015 ( 0.015)	Loss 0.1929 (0.1610)	Seq Len 1974.000 (1974.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][183/300]	Batch time (s)  2.923 ( 2.923)	Iter time (s)  0.731 ( 0.731)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.024 ( 0.024)	Loss 0.1862 (0.1869)	Seq Len 3777.000 (3777.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][184/300]	Batch time (s)  2.405 ( 2.405)	Iter time (s)  0.601 ( 0.601)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.019 ( 0.019)	Loss 0.1986 (0.2163)	Seq Len 2476.000 (2476.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][185/300]	Batch time (s)  2.895 ( 2.895)	Iter time (s)  0.724 ( 0.724)	Epoch time (h)  0.060 ( 0.060)	Remain time (h)  0.023 ( 0.023)	Loss 0.1537 (0.1783)	Seq Len 4179.000 (4179.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][186/300]	Batch time (s)  2.004 ( 2.004)	Iter time (s)  0.501 ( 0.501)	Epoch time (h)  0.042 ( 0.042)	Remain time (h)  0.016 ( 0.016)	Loss 0.1544 (0.1514)	Seq Len 2738.000 (2738.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][187/300]	Batch time (s)  2.401 ( 2.401)	Iter time (s)  0.600 ( 0.600)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.019 ( 0.019)	Loss 0.1857 (0.1656)	Seq Len 2644.000 (2644.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][188/300]	Batch time (s)  2.986 ( 2.986)	Iter time (s)  0.747 ( 0.747)	Epoch time (h)  0.062 ( 0.062)	Remain time (h)  0.023 ( 0.023)	Loss 0.1463 (0.1775)	Seq Len 4217.000 (4217.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][189/300]	Batch time (s)  2.745 ( 2.745)	Iter time (s)  0.686 ( 0.686)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.021 ( 0.021)	Loss 0.1560 (0.1669)	Seq Len 3252.000 (3252.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][190/300]	Batch time (s)  2.545 ( 2.545)	Iter time (s)  0.636 ( 0.636)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.019 ( 0.019)	Loss 0.1812 (0.1620)	Seq Len 1184.000 (1184.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][191/300]	Batch time (s)  2.716 ( 2.716)	Iter time (s)  0.679 ( 0.679)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.021 ( 0.021)	Loss 0.1490 (0.1662)	Seq Len 1983.000 (1983.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][192/300]	Batch time (s)  2.433 ( 2.433)	Iter time (s)  0.608 ( 0.608)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.018 ( 0.018)	Loss 0.1894 (0.1921)	Seq Len 1780.000 (1780.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][193/300]	Batch time (s)  3.595 ( 3.595)	Iter time (s)  0.899 ( 0.899)	Epoch time (h)  0.075 ( 0.075)	Remain time (h)  0.027 ( 0.027)	Loss 0.2427 (0.1979)	Seq Len 4377.000 (4377.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][194/300]	Batch time (s)  2.103 ( 2.103)	Iter time (s)  0.526 ( 0.526)	Epoch time (h)  0.044 ( 0.044)	Remain time (h)  0.015 ( 0.015)	Loss 0.1787 (0.1883)	Seq Len 1829.000 (1829.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][195/300]	Batch time (s)  2.736 ( 2.736)	Iter time (s)  0.684 ( 0.684)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.020 ( 0.020)	Loss 0.1624 (0.1672)	Seq Len 2083.000 (2083.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][196/300]	Batch time (s)  2.634 ( 2.634)	Iter time (s)  0.659 ( 0.659)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.019 ( 0.019)	Loss 0.1217 (0.1519)	Seq Len 2061.000 (2061.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][197/300]	Batch time (s)  3.249 ( 3.249)	Iter time (s)  0.812 ( 0.812)	Epoch time (h)  0.068 ( 0.068)	Remain time (h)  0.023 ( 0.023)	Loss 0.2468 (0.1918)	Seq Len 3391.000 (3391.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][198/300]	Batch time (s)  2.186 ( 2.186)	Iter time (s)  0.546 ( 0.546)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.015 ( 0.015)	Loss 0.2398 (0.2060)	Seq Len 2226.000 (2226.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][199/300]	Batch time (s)  2.364 ( 2.364)	Iter time (s)  0.591 ( 0.591)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.017 ( 0.017)	Loss 0.1534 (0.1815)	Seq Len 1383.000 (1383.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][200/300]	Batch time (s)  2.346 ( 2.346)	Iter time (s)  0.586 ( 0.586)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.016 ( 0.016)	Loss 0.1909 (0.1839)	Seq Len 1794.000 (1794.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][201/300]	Batch time (s)  2.327 ( 2.327)	Iter time (s)  0.582 ( 0.582)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.016 ( 0.016)	Loss 0.2146 (0.2068)	Seq Len 1988.000 (1988.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][202/300]	Batch time (s)  2.497 ( 2.497)	Iter time (s)  0.624 ( 0.624)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.017 ( 0.017)	Loss 0.1624 (0.1767)	Seq Len 2073.000 (2073.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][203/300]	Batch time (s)  3.745 ( 3.745)	Iter time (s)  0.936 ( 0.936)	Epoch time (h)  0.078 ( 0.078)	Remain time (h)  0.025 ( 0.025)	Loss 0.1507 (0.1592)	Seq Len 3881.000 (3881.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][204/300]	Batch time (s)  2.074 ( 2.074)	Iter time (s)  0.519 ( 0.519)	Epoch time (h)  0.043 ( 0.043)	Remain time (h)  0.014 ( 0.014)	Loss 0.1776 (0.1825)	Seq Len 2128.000 (2128.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][205/300]	Batch time (s)  2.477 ( 2.477)	Iter time (s)  0.619 ( 0.619)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.016 ( 0.016)	Loss 0.1799 (0.1886)	Seq Len 2104.000 (2104.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][206/300]	Batch time (s)  2.401 ( 2.401)	Iter time (s)  0.600 ( 0.600)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.016 ( 0.016)	Loss 0.2309 (0.2002)	Seq Len 2742.000 (2742.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][207/300]	Batch time (s)  2.841 ( 2.841)	Iter time (s)  0.710 ( 0.710)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.018 ( 0.018)	Loss 0.2124 (0.1859)	Seq Len 3895.000 (3895.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][208/300]	Batch time (s)  3.344 ( 3.344)	Iter time (s)  0.836 ( 0.836)	Epoch time (h)  0.070 ( 0.070)	Remain time (h)  0.021 ( 0.021)	Loss 0.1865 (0.1746)	Seq Len 4380.000 (4380.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][209/300]	Batch time (s)  2.577 ( 2.577)	Iter time (s)  0.644 ( 0.644)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.016 ( 0.016)	Loss 0.1729 (0.1695)	Seq Len 3500.000 (3500.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][210/300]	Batch time (s)  1.928 ( 1.928)	Iter time (s)  0.482 ( 0.482)	Epoch time (h)  0.040 ( 0.040)	Remain time (h)  0.012 ( 0.012)	Loss 0.1633 (0.1620)	Seq Len 3385.000 (3385.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][211/300]	Batch time (s)  2.692 ( 2.692)	Iter time (s)  0.673 ( 0.673)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.017 ( 0.017)	Loss 0.2012 (0.1909)	Seq Len 1540.000 (1540.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][212/300]	Batch time (s)  2.673 ( 2.673)	Iter time (s)  0.668 ( 0.668)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.016 ( 0.016)	Loss 0.1964 (0.1409)	Seq Len 2156.000 (2156.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][213/300]	Batch time (s)  2.847 ( 2.847)	Iter time (s)  0.712 ( 0.712)	Epoch time (h)  0.059 ( 0.059)	Remain time (h)  0.017 ( 0.017)	Loss 0.1458 (0.1734)	Seq Len 2114.000 (2114.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][214/300]	Batch time (s)  1.985 ( 1.985)	Iter time (s)  0.496 ( 0.496)	Epoch time (h)  0.041 ( 0.041)	Remain time (h)  0.012 ( 0.012)	Loss 0.1328 (0.1729)	Seq Len 1686.000 (1686.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][215/300]	Batch time (s)  2.585 ( 2.585)	Iter time (s)  0.646 ( 0.646)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.015 ( 0.015)	Loss 0.1872 (0.2037)	Seq Len 1460.000 (1460.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][216/300]	Batch time (s)  2.634 ( 2.634)	Iter time (s)  0.659 ( 0.659)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.015 ( 0.015)	Loss 0.1527 (0.1781)	Seq Len 1549.000 (1549.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][217/300]	Batch time (s)  2.674 ( 2.674)	Iter time (s)  0.669 ( 0.669)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.015 ( 0.015)	Loss 0.1736 (0.1542)	Seq Len 4240.000 (4240.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][218/300]	Batch time (s)  3.063 ( 3.063)	Iter time (s)  0.766 ( 0.766)	Epoch time (h)  0.064 ( 0.064)	Remain time (h)  0.017 ( 0.017)	Loss 0.1754 (0.1792)	Seq Len 2977.000 (2977.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][219/300]	Batch time (s)  2.230 ( 2.230)	Iter time (s)  0.558 ( 0.558)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.013 ( 0.013)	Loss 0.1903 (0.1850)	Seq Len 1568.000 (1568.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][220/300]	Batch time (s)  2.235 ( 2.235)	Iter time (s)  0.559 ( 0.559)	Epoch time (h)  0.047 ( 0.047)	Remain time (h)  0.012 ( 0.012)	Loss 0.2343 (0.2056)	Seq Len 2631.000 (2631.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][221/300]	Batch time (s)  2.527 ( 2.527)	Iter time (s)  0.632 ( 0.632)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.014 ( 0.014)	Loss 0.2223 (0.2076)	Seq Len 1435.000 (1435.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][222/300]	Batch time (s)  2.706 ( 2.706)	Iter time (s)  0.677 ( 0.677)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.015 ( 0.015)	Loss 0.2075 (0.1871)	Seq Len 2049.000 (2049.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][223/300]	Batch time (s)  1.616 ( 1.616)	Iter time (s)  0.404 ( 0.404)	Epoch time (h)  0.034 ( 0.034)	Remain time (h)  0.009 ( 0.009)	Loss 0.1818 (0.1752)	Seq Len 1374.000 (1374.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][224/300]	Batch time (s)  2.615 ( 2.615)	Iter time (s)  0.654 ( 0.654)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.014 ( 0.014)	Loss 0.1669 (0.1761)	Seq Len 1565.000 (1565.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][225/300]	Batch time (s)  2.602 ( 2.602)	Iter time (s)  0.651 ( 0.651)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.014 ( 0.014)	Loss 0.1583 (0.1501)	Seq Len 3065.000 (3065.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][226/300]	Batch time (s)  2.136 ( 2.136)	Iter time (s)  0.534 ( 0.534)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.011 ( 0.011)	Loss 0.1852 (0.1730)	Seq Len 1442.000 (1442.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][227/300]	Batch time (s)  2.223 ( 2.223)	Iter time (s)  0.556 ( 0.556)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.011 ( 0.011)	Loss 0.1716 (0.1500)	Seq Len 612.000 (612.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][228/300]	Batch time (s)  2.636 ( 2.636)	Iter time (s)  0.659 ( 0.659)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.013 ( 0.013)	Loss 0.1796 (0.1554)	Seq Len 2201.000 (2201.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][229/300]	Batch time (s)  1.925 ( 1.925)	Iter time (s)  0.481 ( 0.481)	Epoch time (h)  0.040 ( 0.040)	Remain time (h)  0.009 ( 0.009)	Loss 0.2030 (0.1739)	Seq Len 2311.000 (2311.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][230/300]	Batch time (s)  2.509 ( 2.509)	Iter time (s)  0.627 ( 0.627)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.012 ( 0.012)	Loss 0.1938 (0.1983)	Seq Len 1573.000 (1573.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][231/300]	Batch time (s)  2.036 ( 2.036)	Iter time (s)  0.509 ( 0.509)	Epoch time (h)  0.042 ( 0.042)	Remain time (h)  0.010 ( 0.010)	Loss 0.1422 (0.1727)	Seq Len 2238.000 (2238.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][232/300]	Batch time (s)  2.150 ( 2.150)	Iter time (s)  0.538 ( 0.538)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.010 ( 0.010)	Loss 0.1790 (0.1726)	Seq Len 2554.000 (2554.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][233/300]	Batch time (s)  2.367 ( 2.367)	Iter time (s)  0.592 ( 0.592)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.011 ( 0.011)	Loss 0.0977 (0.1899)	Seq Len 1821.000 (1821.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][234/300]	Batch time (s)  2.570 ( 2.570)	Iter time (s)  0.643 ( 0.643)	Epoch time (h)  0.054 ( 0.054)	Remain time (h)  0.012 ( 0.012)	Loss 0.1861 (0.1635)	Seq Len 4162.000 (4162.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][235/300]	Batch time (s)  2.292 ( 2.292)	Iter time (s)  0.573 ( 0.573)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.010 ( 0.010)	Loss 0.1586 (0.1840)	Seq Len 1487.000 (1487.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][236/300]	Batch time (s)  2.298 ( 2.298)	Iter time (s)  0.575 ( 0.575)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.010 ( 0.010)	Loss 0.2166 (0.1905)	Seq Len 1020.000 (1020.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][237/300]	Batch time (s)  1.643 ( 1.643)	Iter time (s)  0.411 ( 0.411)	Epoch time (h)  0.034 ( 0.034)	Remain time (h)  0.007 ( 0.007)	Loss 0.1806 (0.1799)	Seq Len 2335.000 (2335.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][238/300]	Batch time (s)  3.280 ( 3.280)	Iter time (s)  0.820 ( 0.820)	Epoch time (h)  0.068 ( 0.068)	Remain time (h)  0.014 ( 0.014)	Loss 0.1690 (0.1531)	Seq Len 3523.000 (3523.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][239/300]	Batch time (s)  1.945 ( 1.945)	Iter time (s)  0.486 ( 0.486)	Epoch time (h)  0.041 ( 0.041)	Remain time (h)  0.008 ( 0.008)	Loss 0.1590 (0.1653)	Seq Len 1936.000 (1936.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][240/300]	Batch time (s)  2.748 ( 2.748)	Iter time (s)  0.687 ( 0.687)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.011 ( 0.011)	Loss 0.2485 (0.1942)	Seq Len 1079.000 (1079.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][241/300]	Batch time (s)  1.872 ( 1.872)	Iter time (s)  0.468 ( 0.468)	Epoch time (h)  0.039 ( 0.039)	Remain time (h)  0.008 ( 0.008)	Loss 0.1602 (0.1714)	Seq Len 1459.000 (1459.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][242/300]	Batch time (s)  2.093 ( 2.093)	Iter time (s)  0.523 ( 0.523)	Epoch time (h)  0.044 ( 0.044)	Remain time (h)  0.008 ( 0.008)	Loss 0.2084 (0.1879)	Seq Len 1981.000 (1981.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][243/300]	Batch time (s)  2.704 ( 2.704)	Iter time (s)  0.676 ( 0.676)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.011 ( 0.011)	Loss 0.1573 (0.1751)	Seq Len 1458.000 (1458.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][244/300]	Batch time (s)  2.082 ( 2.082)	Iter time (s)  0.520 ( 0.520)	Epoch time (h)  0.043 ( 0.043)	Remain time (h)  0.008 ( 0.008)	Loss 0.1734 (0.1822)	Seq Len 1181.000 (1181.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][245/300]	Batch time (s)  2.955 ( 2.955)	Iter time (s)  0.739 ( 0.739)	Epoch time (h)  0.062 ( 0.062)	Remain time (h)  0.011 ( 0.011)	Loss 0.0995 (0.1985)	Seq Len 2090.000 (2090.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][246/300]	Batch time (s)  1.919 ( 1.919)	Iter time (s)  0.480 ( 0.480)	Epoch time (h)  0.040 ( 0.040)	Remain time (h)  0.007 ( 0.007)	Loss 0.2210 (0.1865)	Seq Len 944.000 (944.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][247/300]	Batch time (s)  2.203 ( 2.203)	Iter time (s)  0.551 ( 0.551)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.008 ( 0.008)	Loss 0.2053 (0.1554)	Seq Len 2314.000 (2314.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][248/300]	Batch time (s)  2.339 ( 2.339)	Iter time (s)  0.585 ( 0.585)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.008 ( 0.008)	Loss 0.1582 (0.1554)	Seq Len 1605.000 (1605.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][249/300]	Batch time (s)  2.091 ( 2.091)	Iter time (s)  0.523 ( 0.523)	Epoch time (h)  0.044 ( 0.044)	Remain time (h)  0.007 ( 0.007)	Loss 0.2105 (0.1766)	Seq Len 1491.000 (1491.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][250/300]	Batch time (s)  1.962 ( 1.962)	Iter time (s)  0.491 ( 0.491)	Epoch time (h)  0.041 ( 0.041)	Remain time (h)  0.007 ( 0.007)	Loss 0.1558 (0.1565)	Seq Len 1946.000 (1946.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][251/300]	Batch time (s)  2.452 ( 2.452)	Iter time (s)  0.613 ( 0.613)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.008 ( 0.008)	Loss 0.1708 (0.1839)	Seq Len 1489.000 (1489.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][252/300]	Batch time (s)  2.873 ( 2.873)	Iter time (s)  0.718 ( 0.718)	Epoch time (h)  0.060 ( 0.060)	Remain time (h)  0.010 ( 0.010)	Loss 0.1504 (0.1608)	Seq Len 2128.000 (2128.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][253/300]	Batch time (s)  2.513 ( 2.513)	Iter time (s)  0.628 ( 0.628)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.008 ( 0.008)	Loss 0.1901 (0.1813)	Seq Len 3836.000 (3836.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][254/300]	Batch time (s)  2.177 ( 2.177)	Iter time (s)  0.544 ( 0.544)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.007 ( 0.007)	Loss 0.1624 (0.1631)	Seq Len 1401.000 (1401.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][255/300]	Batch time (s)  2.424 ( 2.424)	Iter time (s)  0.606 ( 0.606)	Epoch time (h)  0.051 ( 0.051)	Remain time (h)  0.008 ( 0.008)	Loss 0.1831 (0.1702)	Seq Len 1468.000 (1468.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][256/300]	Batch time (s)  2.233 ( 2.233)	Iter time (s)  0.558 ( 0.558)	Epoch time (h)  0.047 ( 0.047)	Remain time (h)  0.007 ( 0.007)	Loss 0.1975 (0.2021)	Seq Len 3266.000 (3266.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][257/300]	Batch time (s)  3.164 ( 3.164)	Iter time (s)  0.791 ( 0.791)	Epoch time (h)  0.066 ( 0.066)	Remain time (h)  0.009 ( 0.009)	Loss 0.1975 (0.1771)	Seq Len 4380.000 (4380.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][258/300]	Batch time (s)  2.935 ( 2.935)	Iter time (s)  0.734 ( 0.734)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.009 ( 0.009)	Loss 0.1682 (0.1471)	Seq Len 2585.000 (2585.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][259/300]	Batch time (s)  2.282 ( 2.282)	Iter time (s)  0.571 ( 0.571)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.006 ( 0.006)	Loss 0.1761 (0.1883)	Seq Len 1472.000 (1472.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][260/300]	Batch time (s)  2.150 ( 2.150)	Iter time (s)  0.537 ( 0.537)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.006 ( 0.006)	Loss 0.1895 (0.1782)	Seq Len 1462.000 (1462.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][261/300]	Batch time (s)  1.859 ( 1.859)	Iter time (s)  0.465 ( 0.465)	Epoch time (h)  0.039 ( 0.039)	Remain time (h)  0.005 ( 0.005)	Loss 0.2025 (0.1904)	Seq Len 1882.000 (1882.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][262/300]	Batch time (s)  2.481 ( 2.481)	Iter time (s)  0.620 ( 0.620)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.007 ( 0.007)	Loss 0.1964 (0.1656)	Seq Len 4314.000 (4314.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][263/300]	Batch time (s)  1.762 ( 1.762)	Iter time (s)  0.440 ( 0.440)	Epoch time (h)  0.037 ( 0.037)	Remain time (h)  0.005 ( 0.005)	Loss 0.1522 (0.1629)	Seq Len 2241.000 (2241.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][264/300]	Batch time (s)  1.906 ( 1.906)	Iter time (s)  0.476 ( 0.476)	Epoch time (h)  0.040 ( 0.040)	Remain time (h)  0.005 ( 0.005)	Loss 0.2461 (0.1873)	Seq Len 2130.000 (2130.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][265/300]	Batch time (s)  2.121 ( 2.121)	Iter time (s)  0.530 ( 0.530)	Epoch time (h)  0.044 ( 0.044)	Remain time (h)  0.005 ( 0.005)	Loss 0.1794 (0.1741)	Seq Len 1487.000 (1487.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][266/300]	Batch time (s)  1.759 ( 1.759)	Iter time (s)  0.440 ( 0.440)	Epoch time (h)  0.037 ( 0.037)	Remain time (h)  0.004 ( 0.004)	Loss 0.1992 (0.1853)	Seq Len 2019.000 (2019.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][267/300]	Batch time (s)  2.227 ( 2.227)	Iter time (s)  0.557 ( 0.557)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.005 ( 0.005)	Loss 0.1386 (0.1616)	Seq Len 2064.000 (2064.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][268/300]	Batch time (s)  2.626 ( 2.626)	Iter time (s)  0.657 ( 0.657)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.006 ( 0.006)	Loss 0.2031 (0.1880)	Seq Len 1482.000 (1482.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][269/300]	Batch time (s)  2.143 ( 2.143)	Iter time (s)  0.536 ( 0.536)	Epoch time (h)  0.045 ( 0.045)	Remain time (h)  0.005 ( 0.005)	Loss 0.2219 (0.1859)	Seq Len 1505.000 (1505.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][270/300]	Batch time (s)  3.482 ( 3.482)	Iter time (s)  0.870 ( 0.870)	Epoch time (h)  0.073 ( 0.073)	Remain time (h)  0.007 ( 0.007)	Loss 0.1698 (0.1910)	Seq Len 4161.000 (4161.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][271/300]	Batch time (s)  2.720 ( 2.720)	Iter time (s)  0.680 ( 0.680)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.005 ( 0.005)	Loss 0.2057 (0.1862)	Seq Len 1906.000 (1906.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][272/300]	Batch time (s)  2.497 ( 2.497)	Iter time (s)  0.624 ( 0.624)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.005 ( 0.005)	Loss 0.1919 (0.1798)	Seq Len 2100.000 (2100.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][273/300]	Batch time (s)  2.731 ( 2.731)	Iter time (s)  0.683 ( 0.683)	Epoch time (h)  0.057 ( 0.057)	Remain time (h)  0.005 ( 0.005)	Loss 0.1867 (0.1987)	Seq Len 3092.000 (3092.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][274/300]	Batch time (s)  2.284 ( 2.284)	Iter time (s)  0.571 ( 0.571)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.004 ( 0.004)	Loss 0.1968 (0.1854)	Seq Len 3736.000 (3736.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][275/300]	Batch time (s)  3.045 ( 3.045)	Iter time (s)  0.761 ( 0.761)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.005 ( 0.005)	Loss 0.1843 (0.1736)	Seq Len 2751.000 (2751.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][276/300]	Batch time (s)  2.385 ( 2.385)	Iter time (s)  0.596 ( 0.596)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.004 ( 0.004)	Loss 0.1906 (0.1816)	Seq Len 534.000 (534.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][277/300]	Batch time (s)  1.779 ( 1.779)	Iter time (s)  0.445 ( 0.445)	Epoch time (h)  0.037 ( 0.037)	Remain time (h)  0.003 ( 0.003)	Loss 0.1762 (0.1792)	Seq Len 3683.000 (3683.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][278/300]	Batch time (s)  2.687 ( 2.687)	Iter time (s)  0.672 ( 0.672)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.004 ( 0.004)	Loss 0.0963 (0.1462)	Seq Len 1941.000 (1941.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][279/300]	Batch time (s)  1.901 ( 1.901)	Iter time (s)  0.475 ( 0.475)	Epoch time (h)  0.040 ( 0.040)	Remain time (h)  0.003 ( 0.003)	Loss 0.1269 (0.1776)	Seq Len 1072.000 (1072.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][280/300]	Batch time (s)  2.768 ( 2.768)	Iter time (s)  0.692 ( 0.692)	Epoch time (h)  0.058 ( 0.058)	Remain time (h)  0.004 ( 0.004)	Loss 0.1593 (0.1856)	Seq Len 1575.000 (1575.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][281/300]	Batch time (s)  2.004 ( 2.004)	Iter time (s)  0.501 ( 0.501)	Epoch time (h)  0.042 ( 0.042)	Remain time (h)  0.003 ( 0.003)	Loss 0.2184 (0.1882)	Seq Len 1720.000 (1720.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][282/300]	Batch time (s)  2.375 ( 2.375)	Iter time (s)  0.594 ( 0.594)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.003 ( 0.003)	Loss 0.2008 (0.2131)	Seq Len 3511.000 (3511.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][283/300]	Batch time (s)  2.310 ( 2.310)	Iter time (s)  0.578 ( 0.578)	Epoch time (h)  0.048 ( 0.048)	Remain time (h)  0.003 ( 0.003)	Loss 0.2069 (0.1821)	Seq Len 1254.000 (1254.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][284/300]	Batch time (s)  2.044 ( 2.044)	Iter time (s)  0.511 ( 0.511)	Epoch time (h)  0.043 ( 0.043)	Remain time (h)  0.002 ( 0.002)	Loss 0.2223 (0.1948)	Seq Len 1697.000 (1697.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][285/300]	Batch time (s)  2.652 ( 2.652)	Iter time (s)  0.663 ( 0.663)	Epoch time (h)  0.055 ( 0.055)	Remain time (h)  0.003 ( 0.003)	Loss 0.1741 (0.1900)	Seq Len 1683.000 (1683.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][286/300]	Batch time (s)  2.206 ( 2.206)	Iter time (s)  0.551 ( 0.551)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.002 ( 0.002)	Loss 0.2128 (0.1741)	Seq Len 1589.000 (1589.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][287/300]	Batch time (s)  3.001 ( 3.001)	Iter time (s)  0.750 ( 0.750)	Epoch time (h)  0.063 ( 0.063)	Remain time (h)  0.003 ( 0.003)	Loss 0.1768 (0.2026)	Seq Len 488.000 (488.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][288/300]	Batch time (s)  2.965 ( 2.965)	Iter time (s)  0.741 ( 0.741)	Epoch time (h)  0.062 ( 0.062)	Remain time (h)  0.002 ( 0.002)	Loss 0.1616 (0.1651)	Seq Len 2417.000 (2417.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][289/300]	Batch time (s)  1.815 ( 1.815)	Iter time (s)  0.454 ( 0.454)	Epoch time (h)  0.038 ( 0.038)	Remain time (h)  0.001 ( 0.001)	Loss 0.1978 (0.1686)	Seq Len 1659.000 (1659.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][290/300]	Batch time (s)  1.858 ( 1.858)	Iter time (s)  0.465 ( 0.465)	Epoch time (h)  0.039 ( 0.039)	Remain time (h)  0.001 ( 0.001)	Loss 0.1588 (0.1667)	Seq Len 2065.000 (2065.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][291/300]	Batch time (s)  2.115 ( 2.115)	Iter time (s)  0.529 ( 0.529)	Epoch time (h)  0.044 ( 0.044)	Remain time (h)  0.001 ( 0.001)	Loss 0.2018 (0.1893)	Seq Len 1287.000 (1287.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][292/300]	Batch time (s)  2.694 ( 2.694)	Iter time (s)  0.673 ( 0.673)	Epoch time (h)  0.056 ( 0.056)	Remain time (h)  0.001 ( 0.001)	Loss 0.1568 (0.1722)	Seq Len 1492.000 (1492.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][293/300]	Batch time (s)  2.516 ( 2.516)	Iter time (s)  0.629 ( 0.629)	Epoch time (h)  0.052 ( 0.052)	Remain time (h)  0.001 ( 0.001)	Loss 0.1728 (0.2010)	Seq Len 1459.000 (1459.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][294/300]	Batch time (s)  2.934 ( 2.934)	Iter time (s)  0.734 ( 0.734)	Epoch time (h)  0.061 ( 0.061)	Remain time (h)  0.001 ( 0.001)	Loss 0.2094 (0.1891)	Seq Len 4310.000 (4310.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][295/300]	Batch time (s)  2.342 ( 2.342)	Iter time (s)  0.585 ( 0.585)	Epoch time (h)  0.049 ( 0.049)	Remain time (h)  0.001 ( 0.001)	Loss 0.1749 (0.1743)	Seq Len 1017.000 (1017.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][296/300]	Batch time (s)  2.232 ( 2.232)	Iter time (s)  0.558 ( 0.558)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.001 ( 0.001)	Loss 0.1891 (0.1915)	Seq Len 2924.000 (2924.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][297/300]	Batch time (s)  2.220 ( 2.220)	Iter time (s)  0.555 ( 0.555)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.000 ( 0.000)	Loss 0.1967 (0.1806)	Seq Len 1477.000 (1477.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][298/300]	Batch time (s)  2.565 ( 2.565)	Iter time (s)  0.641 ( 0.641)	Epoch time (h)  0.053 ( 0.053)	Remain time (h)  0.000 ( 0.000)	Loss 0.1546 (0.1662)	Seq Len 1430.000 (1430.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][299/300]	Batch time (s)  2.388 ( 2.388)	Iter time (s)  0.597 ( 0.597)	Epoch time (h)  0.050 ( 0.050)	Remain time (h)  0.000 ( 0.000)	Loss 0.2121 (0.1882)	Seq Len 1824.000 (1824.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+Epoch: [0][300/300]	Batch time (s)  2.193 ( 2.193)	Iter time (s)  0.548 ( 0.548)	Epoch time (h)  0.046 ( 0.046)	Remain time (h)  0.000 ( 0.000)	Loss 0.1821 (0.1877)	Seq Len 1875.000 (1875.000)	Ctx Len  0.000 ( 0.000)	Vis Len  0.000 ( 0.000)
+[2026-12-22 14:11:00,896] [INFO] [logging.py:128:log_dist] [Rank 0] [Torch] Checkpoint global_step300 is about to be saved!
+[2026-12-22 14:11:03,467] [INFO] [logging.py:128:log_dist] [Rank 0] Saving model checkpoint: /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/ckpt_model/global_step300/mp_rank_00_model_states.pt
+[2026-12-22 14:11:03,468] [INFO] [torch_checkpoint_engine.py:21:save] [Torch] Saving /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/ckpt_model/global_step300/mp_rank_00_model_states.pt...
+[2026-12-22 14:11:09,585] [INFO] [torch_checkpoint_engine.py:23:save] [Torch] Saved /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/ckpt_model/global_step300/mp_rank_00_model_states.pt.
+[2026-12-22 14:11:09,587] [INFO] [torch_checkpoint_engine.py:21:save] [Torch] Saving /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/ckpt_model/global_step300/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt...
+[2026-12-22 14:11:09,717] [INFO] [torch_checkpoint_engine.py:23:save] [Torch] Saved /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/ckpt_model/global_step300/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt.
+[2026-12-22 14:11:09,719] [INFO] [engine.py:3536:_save_zero_checkpoint] zero checkpoint saved /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/ckpt_model/global_step300/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt
+[2026-12-22 14:11:09,720] [INFO] [torch_checkpoint_engine.py:33:commit] [Torch] Checkpoint global_step300 is ready now!
+wandb: 
+wandb: Run history:
+wandb:     batch_time ▅▄█▅▇▆▆▅▄▄▄▆▅▃▇▅▆▄▄▃▄▄▁▄▅▄▄▄▃▄▄▃▄▁▃▂▂▃▅▄
+wandb: ctx_len (post) ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:          epoch ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     epoch_time ▄▆▇▅▄▅▂▅▅▅▅▄▃▂▅▅▇▄▄▂█▁▆▅▅▄▃▄▄▅▄▄▄▅▃▆▄▃▄▄
+wandb:      iter_time ▅██▆▆▄▅▅▅▆▄▅▃▅▅▄▁▄▅▅▅▆▄▆▆▄▃▅▅▄▃▄█▂▃▄▄▄▃▅
+wandb:           loss ▇▇█▇▅▆▅▃▄▄▃▆▅▇▅▆▅▄▅▄▃▇▅▄▇▄▁▃▅▄▂▄▁▅▂▅▅▅▇▄
+wandb:  seq_len (pre) ▄█▅▆▃▆▅▃▄▃▄▃▄█▃▃▅▂▃▅█▂▂▂▆█▃▃▆▂▂▁▄▃▃▂▅▇▂▃
+wandb: vis_len (post) ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:     batch_time 2.19332
+wandb: ctx_len (post) 0
+wandb:          epoch 0
+wandb:     epoch_time 0.04569
+wandb:      iter_time 0.54833
+wandb:           loss 0.18775
+wandb:  seq_len (pre) 1875
+wandb: vis_len (post) 0
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/wandb/offline-run-20261222_135717-akdulirc
+wandb: Find logs at: /root/showui-train/runs/rq2_off_s4/2026-12-22_13-57-17/wandb/offline-run-20261222_135717-akdulirc/logs
+[launcher] stats {'status': 'ok', 'seed': 4, 'random_select': False, 'wall_seconds': 832.6, 'max_memory_allocated_mib': 9016.8, 'max_memory_reserved_mib': 16278.0, 'train_args': ['--wandb_key=offline', '--model_id=showlab/ShowUI-2B', '--version=showlab/ShowUI-2B', '--dataset_dir=/mnt/d/VisionGameAgent/data', '--log_base_dir=/root/showui-train/runs', '--exp_id=rq2_off_s4', '--epochs=1', '--steps_per_epoch=300', '--batch_size=1', '--grad_accumulation_steps=4', '--model_max_length=8192', '--train_ratio=1', '--train_dataset=showui-desktop', '--train_json=hf_train', '--val_dataset=screenspot', '--no_eval', '--precision=bf16', '--attn_imple=sdpa', '--workers=0', '--lora_r=8', '--lora_alpha=16', '--min_visual_tokens=256', '--max_visual_tokens=1344', '--num_turn=100', '--crop_min=0.5', '--crop_max=1.5', '--random_sample', '--record_sample', '--lr=0.0001', '--warmup_steps=5', '--uniform_prompt', '--ds_zero=zero2', '--gradient_checkpointing', '--lm_skip_layer=[1,28,0]', '--lm_skip_ratio=0']}
+[rank0]:[W1222 14:11:10.719917248 ProcessGroupNCCL.cpp:1479] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())

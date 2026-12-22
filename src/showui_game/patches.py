@@ -78,3 +78,49 @@ def patch_showui_vision_attention() -> list[str]:
             getattr(module, cls_name).forward = forward
             patched.append(f"{name}.{cls_name}")
     return patched
+
+
+def patch_showui_labelled_loss() -> None:
+    """Compute ShowUI's LM head and cross-entropy only at labelled positions during training.
+
+    ShowUIForConditionalGeneration.forward runs lm_head over every token, upcasts the logits to float32 and
+    makes a shifted copy before CrossEntropyLoss. With multi-turn grounding samples (num_turn=100, up to
+    ~6K tokens) and a 152K vocabulary that is ~10GB for one sample, although only the answer tokens carry
+    labels. CrossEntropyLoss(ignore_index=-100, mean) gives ignored positions zero loss and zero gradient,
+    so evaluating the head only where shift_labels != -100 yields the same loss and the same gradients.
+    Inference and calls without labels are unchanged. ShowUI's repo root must be on sys.path.
+    """
+    from torch.nn import CrossEntropyLoss
+    from model.showui import modeling_showui
+
+    cls = modeling_showui.ShowUIForConditionalGeneration
+    if getattr(cls.forward, "_labelled_loss", False):
+        return
+    original = cls.forward
+
+    def forward(self, *args, labels=None, **kwargs):
+        if labels is None:
+            return original(self, *args, **kwargs)
+        head = self.lm_head
+        captured = {}
+
+        def capture(hidden_states, *_a, **_k):
+            captured["h"] = hidden_states
+            return hidden_states.new_zeros(hidden_states.shape[:-1] + (1,))  # placeholder logits
+
+        head.forward = capture
+        try:
+            out = original(self, *args, labels=None, **kwargs)
+        finally:
+            del head.forward  # back to the class's (or PEFT's) forward
+        hidden = captured["h"][..., :-1, :]
+        shift_labels = labels[..., 1:].to(hidden.device)
+        keep = shift_labels != -100
+        logits = head(hidden[keep]).float()
+        loss = CrossEntropyLoss()(logits, shift_labels[keep])
+        out["loss"] = loss
+        out["logits"] = None
+        return out
+
+    forward._labelled_loss = True
+    cls.forward = forward

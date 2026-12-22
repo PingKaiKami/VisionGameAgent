@@ -13,9 +13,30 @@
 | v1 未設種子那次（300 步） | `main` | 完成：off 9.1 / ui 14.0 / rand 14.1 |
 | v1 種子 3（另一台 RTX 4070 SUPER） | `rq2-v1-seeds` | 完成：off 17.3 / ui 18.9 / rand 18.6 |
 | v1 種子 1（這台） | `temp` | 完成：off 10.2 / ui 9.4 / rand 10.7 |
-| v1 種子 2（這台） | `temp` | off 16.9 / ui 15.6 完成；rand 訓練完成，有無評估看 `results/rq2_rand_s2.summary.json` |
-| v1 種子 4（這台） | – | 沒有開始 |
+| v1 種子 2（這台） | `temp` | 完成：off 16.9 / ui 15.6 / rand 17.6 |
+| v1 種子 4（這台） | `temp` | 完成（2026-12-22）：off 15.3 / ui 15.8 / rand 16.1 |
 | v2 論文設定，種子 2（這台） | `rq2p-s2-day1` | off 跑到 5250/12500 步，checkpoint 已不在；`main` 的 HANDOFF 記錄 v2 於 12/15 停止 |
+
+## 2026-12-22（v1 全部跑完，5 次重複）
+ScreenSpot 各組平均（%），訓練前 11.36：
+
+| 種子 | off | ui | rand |
+|---|---|---|---|
+| 未設種子 | 9.12 | 14.01 | 14.11 |
+| 1 | 10.23 | 9.44 | 10.68 |
+| 2 | 16.89 | 15.63 | 17.63 |
+| 3（RTX 4070 SUPER） | 17.33 | 18.91 | 18.55 |
+| 4 | 15.31 | 15.77 | 16.07 |
+| 平均 ± SD（n=5） | 13.78 ± 3.84 | 14.75 ± 3.46 | 15.41 ± 3.14 |
+
+- 同種子相減：ui − off 0.98 ± 2.45（三正兩負）；rand − off 1.63 ± 1.90（五正）；ui − rand -0.66 ± 0.95（一正四負）。看不出 UI 引導優於不篩選或隨機。
+- rand_s2：用 Release 的 adapter（SHA-256 相符）以 `scripts/merge_adapter.py` 合併後重跑完整評估，1,272 筆、0 解析失敗。
+- 種子 4 加了 `patch_showui_labelled_loss`（LM head 與 loss 只算有標註的位置，數學相同）。allocated 峰值 17.2–17.5GB → 9.0GB，不再溢到共用記憶體；每組訓練 14–15 分鐘。
+- **種子 4 沒有加速**：每步平均 off 2.67s / ui 2.76s / rand 2.77s，allocated 峰值三組都是約 9,016 MiB。種子 1–3 與未設種子那次有顯存溢出，它們的加速倍數不可靠。
+- `scripts/run_rq2_session.sh` 加 `NO_SYNC=1` 可關掉每組跑完的自動 commit／push。
+- 種子 4 的 LoRA adapter 只在本機 `exports/rq2_{off,ui,rand}_s4.safetensors`，尚未上傳到 Release。
+
+以下是較早的紀錄，數字以上表為準。
 
 ## 2026-12-19
 - 範圍：使用者估 60 GPU 小時，但到 23:00 只有約 11 小時。v2 每組約 10 小時，跑不完，所以選 v1 種子 1、2，有時間再跑 4。

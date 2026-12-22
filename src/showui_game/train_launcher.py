@@ -54,9 +54,13 @@ def main(argv: list[str] | None = None) -> None:
     sys.path[:0] = [str(SHOWUI_ROOT), str(ROOT / "src")]
 
     # 1. memory fix
-    from showui_game.patches import patch_qwen2vl_vision_sdpa, patch_showui_vision_attention
+    from showui_game.patches import (patch_qwen2vl_vision_sdpa, patch_showui_labelled_loss,
+                                     patch_showui_vision_attention)
     patch_qwen2vl_vision_sdpa()
     print("[launcher] patched:", patch_showui_vision_attention(), flush=True)
+    # 1b. LM head + cross-entropy only at labelled positions (same loss and gradients, ~10GB less on long samples)
+    patch_showui_labelled_loss()
+    print("[launcher] patched: ShowUIForConditionalGeneration.forward (labelled-position loss)", flush=True)
 
     # 2. local weights for model and processor
     import transformers

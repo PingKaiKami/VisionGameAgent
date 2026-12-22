@@ -7,15 +7,58 @@ model: checkpoints/rq2_rand_s2
   warnings.warn(
 /root/showui-train/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
   warnings.warn(
-[25/1272] acc so far 0.120  elapsed 0.2min  eta 11.4min  peak 4.60GiB
-[50/1272] acc so far 0.120  elapsed 0.4min  eta 10.2min  peak 4.60GiB
-[75/1272] acc so far 0.147  elapsed 0.6min  eta 9.6min  peak 4.60GiB
-[100/1272] acc so far 0.160  elapsed 0.8min  eta 9.0min  peak 4.60GiB
-[125/1272] acc so far 0.144  elapsed 1.0min  eta 8.9min  peak 4.60GiB
-[150/1272] acc so far 0.147  elapsed 1.2min  eta 9.0min  peak 4.60GiB
-[175/1272] acc so far 0.143  elapsed 1.4min  eta 9.1min  peak 4.61GiB
-[200/1272] acc so far 0.125  elapsed 1.7min  eta 9.3min  peak 4.61GiB
-[225/1272] acc so far 0.138  elapsed 2.0min  eta 9.2min  peak 4.61GiB
-[250/1272] acc so far 0.132  elapsed 2.2min  eta 9.1min  peak 4.61GiB
-[275/1272] acc so far 0.127  elapsed 2.5min  eta 9.0min  peak 4.61GiB
-[300/1272] acc so far 0.120  elapsed 2.7min  eta 8.9min  peak 4.61GiB
+[25/1272] acc so far 0.120  elapsed 0.2min  eta 9.4min  peak 4.60GiB
+[50/1272] acc so far 0.120  elapsed 0.4min  eta 8.7min  peak 4.60GiB
+[75/1272] acc so far 0.147  elapsed 0.5min  eta 8.3min  peak 4.60GiB
+[100/1272] acc so far 0.160  elapsed 0.7min  eta 7.9min  peak 4.60GiB
+[125/1272] acc so far 0.144  elapsed 0.9min  eta 7.9min  peak 4.60GiB
+[150/1272] acc so far 0.147  elapsed 1.1min  eta 7.9min  peak 4.60GiB
+[175/1272] acc so far 0.143  elapsed 1.3min  eta 8.0min  peak 4.61GiB
+[200/1272] acc so far 0.125  elapsed 1.5min  eta 8.3min  peak 4.61GiB
+[225/1272] acc so far 0.138  elapsed 1.8min  eta 8.2min  peak 4.61GiB
+[250/1272] acc so far 0.132  elapsed 2.0min  eta 8.2min  peak 4.61GiB
+[275/1272] acc so far 0.127  elapsed 2.3min  eta 8.2min  peak 4.61GiB
+[300/1272] acc so far 0.120  elapsed 2.5min  eta 8.1min  peak 4.61GiB
+[325/1272] acc so far 0.120  elapsed 2.7min  eta 7.9min  peak 4.61GiB
+[350/1272] acc so far 0.114  elapsed 3.0min  eta 8.0min  peak 4.61GiB
+[375/1272] acc so far 0.120  elapsed 3.3min  eta 7.9min  peak 4.61GiB
+[400/1272] acc so far 0.135  elapsed 3.6min  eta 7.7min  peak 4.61GiB
+[425/1272] acc so far 0.153  elapsed 3.8min  eta 7.6min  peak 4.61GiB
+[450/1272] acc so far 0.160  elapsed 4.1min  eta 7.4min  peak 4.61GiB
+[475/1272] acc so far 0.164  elapsed 4.3min  eta 7.2min  peak 4.61GiB
+[500/1272] acc so far 0.176  elapsed 4.5min  eta 7.0min  peak 4.61GiB
+[525/1272] acc so far 0.179  elapsed 4.8min  eta 6.8min  peak 4.61GiB
+[550/1272] acc so far 0.185  elapsed 5.0min  eta 6.6min  peak 4.61GiB
+[575/1272] acc so far 0.190  elapsed 5.3min  eta 6.4min  peak 4.61GiB
+[600/1272] acc so far 0.192  elapsed 5.5min  eta 6.2min  peak 4.61GiB
+[625/1272] acc so far 0.187  elapsed 5.8min  eta 6.0min  peak 4.61GiB
+[650/1272] acc so far 0.191  elapsed 6.0min  eta 5.7min  peak 4.61GiB
+[675/1272] acc so far 0.196  elapsed 6.2min  eta 5.5min  peak 4.61GiB
+[700/1272] acc so far 0.194  elapsed 6.5min  eta 5.3min  peak 4.61GiB
+[725/1272] acc so far 0.189  elapsed 6.7min  eta 5.1min  peak 4.61GiB
+[750/1272] acc so far 0.199  elapsed 7.0min  eta 4.8min  peak 4.61GiB
+[775/1272] acc so far 0.195  elapsed 7.2min  eta 4.6min  peak 4.61GiB
+[800/1272] acc so far 0.193  elapsed 7.4min  eta 4.4min  peak 4.61GiB
+[825/1272] acc so far 0.201  elapsed 7.7min  eta 4.2min  peak 4.61GiB
+[850/1272] acc so far 0.200  elapsed 7.9min  eta 3.9min  peak 4.61GiB
+[875/1272] acc so far 0.198  elapsed 8.2min  eta 3.7min  peak 4.61GiB
+[900/1272] acc so far 0.200  elapsed 8.4min  eta 3.5min  peak 4.61GiB
+[925/1272] acc so far 0.198  elapsed 8.7min  eta 3.3min  peak 4.61GiB
+[950/1272] acc so far 0.197  elapsed 8.9min  eta 3.0min  peak 4.61GiB
+[975/1272] acc so far 0.201  elapsed 9.2min  eta 2.8min  peak 4.61GiB
+[1000/1272] acc so far 0.198  elapsed 9.4min  eta 2.6min  peak 4.61GiB
+[1025/1272] acc so far 0.197  elapsed 9.7min  eta 2.3min  peak 4.61GiB
+[1050/1272] acc so far 0.196  elapsed 9.9min  eta 2.1min  peak 4.61GiB
+[1075/1272] acc so far 0.193  elapsed 10.2min  eta 1.9min  peak 4.61GiB
+[1100/1272] acc so far 0.190  elapsed 10.4min  eta 1.6min  peak 4.61GiB
+[1125/1272] acc so far 0.188  elapsed 10.7min  eta 1.4min  peak 4.61GiB
+[1150/1272] acc so far 0.190  elapsed 11.0min  eta 1.2min  peak 4.61GiB
+[1175/1272] acc so far 0.191  elapsed 11.2min  eta 0.9min  peak 4.61GiB
+[1200/1272] acc so far 0.193  elapsed 11.5min  eta 0.7min  peak 4.61GiB
+[1225/1272] acc so far 0.191  elapsed 11.7min  eta 0.4min  peak 4.61GiB
+[1250/1272] acc so far 0.190  elapsed 12.0min  eta 0.2min  peak 4.61GiB
+[1272/1272] acc so far 0.192  elapsed 12.2min  eta 0.0min  peak 4.61GiB
+
+n=1272  parse_failures=0  mean_latency=0.50s
+mobile/text 35.5 | mobile/icon 14.0 | desktop/text 14.4 | desktop/icon 7.9 | web/text 24.8 | web/icon 9.2
+Avg (of groups) 17.63   micro 19.18

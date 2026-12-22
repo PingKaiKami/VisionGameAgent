@@ -1,25 +1,7 @@
-updated: 2026-12-19T22:56:09+08:00
-NVIDIA GeForce RTX 5070 Ti, 7341 MiB, 68 %, 52
---- run log
-394 tensors, 20.0 MiB -> exports/rq2_ui_s2.safetensors
-=== ui_s2 eval start 2026-12-19T20:17:46+08:00
-=== ui_s2 eval exit 0 2026-12-19T20:31:31+08:00
-Avg (of groups) 15.63   micro 16.90
-20:31:34 pushed 09fd4fb
-=== rand_s2 train start 2026-12-19T20:31:34+08:00
-=== rand_s2 train exit 0 2026-12-19T22:51:52+08:00
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.38it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.72it/s]
-[2026-12-19 22:52:12,960] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
-saved checkpoints/rq2_rand_s2
-1124 tensors, 197 lora_B, non-zero lora_B: 197/197
-visual adapters: 0
-example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.00078582763671875
-394 tensors, 20.0 MiB -> exports/rq2_rand_s2.safetensors
-=== rand_s2 eval start 2026-12-19T22:52:45+08:00
---- newest training/eval log
-results/eval_rq2_rand_s2.log
-[200/1272] acc so far 0.125  elapsed 1.7min  eta 9.3min  peak 4.61GiB
-[225/1272] acc so far 0.138  elapsed 2.0min  eta 9.2min  peak 4.61GiB
-[250/1272] acc so far 0.132  elapsed 2.2min  eta 9.1min  peak 4.61GiB
-[275/1272] acc so far 0.127  elapsed 2.5min  eta 9.0min  peak 4.61GiB
-[300/1272] acc so far 0.120  elapsed 2.7min  eta 8.9min  peak 4.61GiB
+updated: 2026-12-22T15:20:14+08:00
+RQ2 v1 finished: seeds 1-4 trained and evaluated, nothing running.
+--- run log (last lines)
+=== rand_s4 eval start 2026-12-22T15:07:40+08:00
+=== rand_s4 eval exit 0 2026-12-22T15:20:14+08:00
+Avg (of groups) 16.07   micro 17.61
+=== session finished 2026-12-22T15:20:14+08:00
