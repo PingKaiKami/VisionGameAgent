@@ -1,0 +1,112 @@
+=== off_s1 train start 2026-12-19T12:31:26+08:00
+=== off_s1 train exit 0 2026-12-19T13:21:31+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.62it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.52it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.08it/s]
+[2026-12-19 13:21:51,133] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_off_s1
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000926971435546875
+394 tensors, 20.0 MiB -> exports/rq2_off_s1.safetensors
+=== off_s1 eval start 2026-12-19T13:22:26+08:00
+=== off_s1 eval exit 0 2026-12-19T13:35:51+08:00
+Avg (of groups) 10.23   micro 11.24
+13:35:53 pushed e5a2e12
+=== ui_s1 train start 2026-12-19T13:35:53+08:00
+=== ui_s1 train exit 0 2026-12-19T14:16:34+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.46it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.79it/s]
+[2026-12-19 14:16:53,713] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_ui_s1
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000881195068359375
+394 tensors, 20.0 MiB -> exports/rq2_ui_s1.safetensors
+=== ui_s1 eval start 2026-12-19T14:17:23+08:00
+=== ui_s1 eval exit 0 2026-12-19T14:30:33+08:00
+Avg (of groups) 9.44   micro 10.38
+14:30:36 pushed 31ee9d8
+=== rand_s1 train start 2026-12-19T14:30:36+08:00
+=== rand_s1 train exit 0 2026-12-19T15:13:48+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.02it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.65it/s]
+[2026-12-19 15:14:05,644] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_rand_s1
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.0008697509765625
+394 tensors, 20.0 MiB -> exports/rq2_rand_s1.safetensors
+=== rand_s1 eval start 2026-12-19T15:14:39+08:00
+=== rand_s1 eval exit 0 2026-12-19T15:27:57+08:00
+Avg (of groups) 10.68   micro 11.64
+15:28:01 pushed daa0515
+=== off_s2 train start 2026-12-19T15:28:01+08:00
+=== off_s2 train exit 0 2026-12-19T17:40:21+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.63it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.46it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.03it/s]
+[2026-12-19 17:40:41,171] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_off_s2
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.00087738037109375
+394 tensors, 20.0 MiB -> exports/rq2_off_s2.safetensors
+=== off_s2 eval start 2026-12-19T17:41:10+08:00
+=== off_s2 eval exit 0 2026-12-19T17:54:47+08:00
+Avg (of groups) 16.89   micro 18.16
+17:54:50 pushed 0210fbc
+=== ui_s2 train start 2026-12-19T17:54:50+08:00
+=== ui_s2 train exit 0 2026-12-19T20:16:36+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.63it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.15it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.76it/s]
+[2026-12-19 20:17:11,233] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_ui_s2
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000858306884765625
+394 tensors, 20.0 MiB -> exports/rq2_ui_s2.safetensors
+=== ui_s2 eval start 2026-12-19T20:17:46+08:00
+=== ui_s2 eval exit 0 2026-12-19T20:31:31+08:00
+Avg (of groups) 15.63   micro 16.90
+20:31:34 pushed 09fd4fb
+=== rand_s2 train start 2026-12-19T20:31:34+08:00
+=== rand_s2 train exit 0 2026-12-19T22:51:52+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.38it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.72it/s]
+[2026-12-19 22:52:12,960] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_rand_s2
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.00078582763671875
+394 tensors, 20.0 MiB -> exports/rq2_rand_s2.safetensors
+=== rand_s2 eval start 2026-12-19T22:52:45+08:00
+=== off_s4 train start 2026-12-22T13:57:12+08:00
+=== off_s4 train exit 0 2026-12-22T14:11:11+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [-00:00<00:00, -3.61it/s]
+[2026-12-22 14:11:30,615] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_off_s4
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000911712646484375
+394 tensors, 20.0 MiB -> exports/rq2_off_s4.safetensors
+=== off_s4 eval start 2026-12-22T14:12:04+08:00
+=== off_s4 eval exit 0 2026-12-22T14:24:26+08:00
+Avg (of groups) 15.31   micro 16.98
+=== ui_s4 train start 2026-12-22T14:24:26+08:00
+=== ui_s4 train exit 0 2026-12-22T14:38:55+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.77it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.39it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.04it/s]
+[2026-12-22 14:39:13,095] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_ui_s4
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000885009765625
+394 tensors, 20.0 MiB -> exports/rq2_ui_s4.safetensors
+=== ui_s4 eval start 2026-12-22T14:39:44+08:00
+=== ui_s4 eval exit 0 2026-12-22T14:52:08+08:00
+Avg (of groups) 15.77   micro 17.37
+=== rand_s4 train start 2026-12-22T14:52:08+08:00
+=== rand_s4 train exit 0 2026-12-22T15:06:49+08:00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.42it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.19it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.77it/s]
+[2026-12-22 15:07:11,079] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_rand_s4
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000843048095703125
+394 tensors, 20.0 MiB -> exports/rq2_rand_s4.safetensors
+=== rand_s4 eval start 2026-12-22T15:07:40+08:00
+=== rand_s4 eval exit 0 2026-12-22T15:20:14+08:00
+Avg (of groups) 16.07   micro 17.61
+=== session finished 2026-12-22T15:20:14+08:00

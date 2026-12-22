@@ -41,6 +41,10 @@ def main(argv: list[str] | None = None) -> None:
                         help="CSV with one row per micro-step: wall time, peak allocated memory, sequence length")
     parser.add_argument("--seed", type=int, default=None,
                         help="seed python/numpy/torch RNGs (train.py sets none: data sampling, crops, LoRA init)")
+    parser.add_argument("--seed_once", action="store_true",
+                        help="seed only at start, no per-epoch re-seeding (how the RQ2 v1 seeds 1-4 were trained)")
+    parser.add_argument("--stats_json", type=Path, default=None,
+                        help="write peak torch.cuda.max_memory_allocated/reserved and wall time here at exit")
     parser.add_argument("--stop_at", type=float, default=0,
                         help="unix time; do not start a new epoch after it (checkpoint of the last epoch is kept)")
     parser.add_argument("--keep_last_ckpt", action="store_true",
@@ -132,6 +136,7 @@ def main(argv: list[str] | None = None) -> None:
         dist.barrier = barrier
 
     from deepspeed.runtime.engine import DeepSpeedEngine
+    run_peak = {"alloc": 0}  # --step_log resets torch's peak counter every micro-step; keep the run's maximum
 
     # 6. per-micro-step measurements (nvidia-smi only sees the caching allocator's reservation, which fills
     # the card for every arm; max_memory_allocated is what the model actually needed)
@@ -170,6 +175,7 @@ def main(argv: list[str] | None = None) -> None:
                       f"{torch.cuda.max_memory_allocated() / 2**20:.0f},{state['seq']},{state['vis']},{state['kept']}\n")
             log.flush()
             state["t"] = now
+            run_peak["alloc"] = max(run_peak["alloc"], torch.cuda.max_memory_allocated())
             torch.cuda.reset_peak_memory_stats()
             return out
 
@@ -212,7 +218,7 @@ def main(argv: list[str] | None = None) -> None:
             print(f"[launcher] stop_at reached before epoch {epoch}; exiting (resume with --resume)", flush=True)
             sys.stdout.flush()
             os._exit(0)
-        if opts.seed is not None:
+        if opts.seed is not None and not opts.seed_once:
             s = opts.seed * 100003 + epoch
             random.seed(s)
             np.random.seed(s % 2**32)
@@ -220,7 +226,24 @@ def main(argv: list[str] | None = None) -> None:
         return original_train_epoch(train_loader, model_engine, epoch, *args, **kwargs)
 
     train.train = train_epoch
-    train.main(train_args)
+    torch.cuda.reset_peak_memory_stats()
+    start, status = time.time(), "error"
+    try:
+        train.main(train_args)
+        status = "ok"
+    finally:
+        # 9. run summary: training VRAM as PyTorch sees it (see 6), wall time and the exact arguments
+        peak = max(run_peak["alloc"], torch.cuda.max_memory_allocated())
+        stats = {"status": status, "seed": opts.seed, "random_select": opts.random_select,
+                 "wall_seconds": round(time.time() - start, 1),
+                 "max_memory_allocated_mib": round(peak / 2**20, 1),
+                 "max_memory_reserved_mib": round(torch.cuda.max_memory_reserved() / 2**20, 1),
+                 "train_args": train_args}
+        print("[launcher] stats", stats, flush=True)
+        if opts.stats_json is not None:
+            import json
+            opts.stats_json.parent.mkdir(parents=True, exist_ok=True)
+            opts.stats_json.write_text(json.dumps(stats, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

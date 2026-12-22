@@ -1,0 +1,45 @@
+=== train start 2026-12-15T23:19:59+08:00
+=== off_s3 start 2026-12-15T23:19:59+08:00
+=== off_s3 exit 0 2026-12-16T00:48:59+08:00
+=== ui_s3 start 2026-12-16T00:48:59+08:00
+=== ui_s3 exit 0 2026-12-16T02:27:08+08:00
+=== rand_s3 start 2026-12-16T02:27:08+08:00
+=== rand_s3 exit 0 2026-12-16T04:02:14+08:00
+=== merge start 2026-12-16T04:02:14+08:00
+=== merge off_s3 from /home/user/showui-train/runs/rq2_off_s3/2026-12-15_23-20-09/
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+checkpoint: /home/user/showui-train/runs/rq2_off_s3/2026-12-15_23-20-09/ckpt_model/global_step300/mp_rank_00_model_states.pt
+merged 197 LoRA layers (scale 2.0)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.03it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.44it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.11it/s]
+[2026-12-16 04:02:45,651] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_off_s3
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000972747802734375
+=== merge ui_s3 from /home/user/showui-train/runs/rq2_ui_s3/2026-12-16_00-49-10/
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+checkpoint: /home/user/showui-train/runs/rq2_ui_s3/2026-12-16_00-49-10/ckpt_model/global_step300/mp_rank_00_model_states.pt
+merged 197 LoRA layers (scale 2.0)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.96it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.58it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.23it/s]
+[2026-12-16 04:03:40,157] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_ui_s3
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.000934600830078125
+=== merge rand_s3 from /home/user/showui-train/runs/rq2_rand_s3/2026-12-16_02-27-19/
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+checkpoint: /home/user/showui-train/runs/rq2_rand_s3/2026-12-16_02-27-19/ckpt_model/global_step300/mp_rank_00_model_states.pt
+merged 197 LoRA layers (scale 2.0)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.82it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.34it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.01it/s]
+[2026-12-16 04:04:33,080] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+saved checkpoints/rq2_rand_s3
+1124 tensors, 197 lora_B, non-zero lora_B: 197/197
+visual adapters: 0
+example: base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight 0.0008087158203125
+=== eval off_s3 start 2026-12-16T04:04:58+08:00
+=== eval off_s3 exit 0 2026-12-16T04:21:38+08:00
+=== eval ui_s3 start 2026-12-16T04:21:38+08:00
+=== eval ui_s3 exit 0 2026-12-16T04:37:49+08:00
+=== eval rand_s3 start 2026-12-16T04:37:49+08:00
+=== eval rand_s3 exit 0 2026-12-16T04:54:11+08:00
+=== all done 2026-12-16T04:54:11+08:00

@@ -1,0 +1,7 @@
+updated: 2026-12-22T15:20:14+08:00
+RQ2 v1 finished: seeds 1-4 trained and evaluated, nothing running.
+--- run log (last lines)
+=== rand_s4 eval start 2026-12-22T15:07:40+08:00
+=== rand_s4 eval exit 0 2026-12-22T15:20:14+08:00
+Avg (of groups) 16.07   micro 17.61
+=== session finished 2026-12-22T15:20:14+08:00

@@ -7,3 +7,4 @@ ShowUI（arXiv 2411.17465）重現，並延伸到只看螢幕、用滑鼠操作�
 - 環境建置：[docs/setup.md](docs/setup.md)
 - RQ1 結果：[docs/results_rq1_screenspot.md](docs/results_rq1_screenspot.md)
 - RQ2 目前情況（進行中）：[docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)
+- RQ2 重複種子規格與第二台機器執行步驟：[docs/rq2_seed_runs.md](docs/rq2_seed_runs.md)
