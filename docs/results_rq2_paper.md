@@ -1,6 +1,6 @@
 # RQ2 v2：照論文設定的 token selection 消融
 
-> 開始：2026-12-09。v1（300 步、只有桌面資料、LoRA r8）見 [results_rq2_token_selection.md](results_rq2_token_selection.md)；v1 設定與論文差太多，結論以本檔為準。
+> 開始：2026-12-09。v1（300 步、只有桌面資料、LoRA r8）見 [results_rq2_token_selection.md](results_rq2_token_selection.md)。v2 的訓練已停止、沒有結果，所以訓練後的準確率比較看 v1；本檔可用的是第 2 節的推論時篩選結果。
 > 執行說明：[rq2_paper_runbook.md](rq2_paper_runbook.md)。
 
 ## 1. 設定（對照論文 arXiv 2411.17465v1）
@@ -35,11 +35,11 @@ ScreenSpot 1,272 筆，比例 0.5，交錯 14 層，`scripts/eval_screenspot.py 
 - 逐筆結果：`results/rq2_testtime_showui2b_{ui,rand}.jsonl`。
 
 ## 3. 訓練消融（已停止，沒有結果）
-2026-12-15 依原負責人決定停止 RQ2 訓練。種子 1 的 `off` 組在 4070 上跑到約 12,460 / 25,000 個 micro-step（第 24 / 50 個 epoch，約一半）（`results/rq2p_s1_off_steps.csv`），沒有完成，也沒有評估；之後 checkpoint 與訓練資料已刪除。`ui`、`rand` 與種子 2 都沒有跑。
+2026-12-15 依原負責人決定停止 RQ2 訓練。種子 1 的 `off` 組在 4070 上跑到約 12,460 / 25,000 個 micro-step（第 24 / 50 個 epoch，約一半）（`results/rq2p_s1_off_steps.csv`），沒有完成，也沒有評估；之後 checkpoint 與訓練資料已刪除。種子 2 的 `off` 組在 5070 Ti 上跑到 5,250 / 12,500 個優化步（2026-12-15，紀錄在 `rq2p-s2-day1` 分支），同樣沒有完成，checkpoint 已不在。兩個種子的 `ui`、`rand` 都沒有跑。
 
 | 組別 | 種子 1（4070） | 種子 2（5070 Ti） |
 |---|---|---|
-| off | 未完成（停止於約一半） | 未跑 |
+| off | 未完成（停止於約一半） | 未完成（停在 5,250 / 12,500 步） |
 | ui | 未跑 | 未跑 |
 | rand | 未跑 | 未跑 |
 

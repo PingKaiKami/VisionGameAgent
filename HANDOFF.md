@@ -18,7 +18,7 @@
 | 研究問題 | 狀態 |
 |---|---|
 | RQ1 ScreenSpot 零樣本重現 | ✅ 完成：Avg 74.6（論文 75.1） |
-| RQ2 Token selection 消融 | 🟥 **v2 訓練已依原負責人決定停止（2026-12-15），沒有訓練結果**；4070 上的訓練資料（AMEX、ShowUI-web/desktop）與 checkpoint 已刪除。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)）。v1 見 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)，僅供參考 |
+| RQ2 Token selection 消融 | 🟨 **進行中（2026-12-22 更新）：v1 小規模訓練（300 步）的重複種子快跑完**，在 `temp` 分支。種子 1–3 已訓練，種子 4 在 RTX 5070 Ti 上訓練中；目前看不出 UI 引導比不篩選或隨機好（[docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md)）。推論時篩選已完成：不篩 74.6 / UI 67.3 / 隨機 65.8（[docs/results_rq2_paper.md](docs/results_rq2_paper.md)）。v2 論文設定的訓練已依原負責人決定停止（2026-12-15），沒有結果 |
 | RQ3 找東西：零樣本 vs LoRA vs 規則 | ✅ 完成（[docs/results_rq3_findit.md](docs/results_rq3_findit.md)）：單步命中 零樣本 57.2% → LoRA 200 88.8% → 5,000 96.3%；沒訓練過的換皮畫風 LoRA 5,000 仍 94.3%，規則式從 99.7% 掉到 62.8%。勝率（中等）零樣本 4%、LoRA 5,000 98% |
 | RQ3 對照：踩地雷 | ✅ 完成（[docs/results_rq3_minesweeper.md](docs/results_rq3_minesweeper.md)）：需要推理，LoRA 5,000 單步正確只有 28.0%，勝率全部 0%；規則式 96% / 81% |
 | RQ4 真實螢幕部署＋安全層 | ✅ 完成（[docs/results_rq4_deploy.md](docs/results_rq4_deploy.md)）：真實視窗＋真實滑鼠，座標誤差 0 px；LoRA 5,000 勝率 93%（離線一致）；有命中動畫時沒驗證 0% → 有驗證 93%（規則式 17% → 100%）；安全演練 14/14 符合預期，0 次點到視窗外 |
@@ -98,21 +98,33 @@ wsl -e bash /mnt/d/VisionGameAgent/scripts/wsl_setup.sh
 | `docs/literature_review.md` | 選題時的文獻回顧 |
 
 ## 7. 下一步（依順序）
-### 7.1 RQ2 正式小規模訓練（已停止；以下為舊 v1 指令，僅供參考）
+### 7.1 RQ2（進行中，2026-12-22）
+RQ2 分成兩種訓練，在不同分支：
+
+| | v1 小規模（300 步） | v2 論文設定（12,500 步） |
+|---|---|---|
+| 分支 | [`temp`](https://github.com/PingKaiKami/VisionGameAgent/tree/temp)（種子 3 來自 `rq2-v1-seeds`） | `main`（種子 1）、[`rq2p-s2-day1`](https://github.com/PingKaiKami/VisionGameAgent/tree/rq2p-s2-day1)（種子 2） |
+| 狀態 | 種子 1–3 已訓練；種子 4 訓練中 | 2026-12-15 停止，沒有結果，checkpoint 已不在 |
+
+剩下的工作：
+1. 跑完種子 4（off / ui / rand），更新 [docs/results_rq2_token_selection.md](docs/results_rq2_token_selection.md) 的統計。
+2. 用種子 4 重算加速倍數與訓練顯存（種子 4 有顯存修正，沒有溢出）。
+3. 把 `temp` 合併進 `main`；`src/showui_game/train_launcher.py` 會有衝突，兩邊的修改都要保留（`main` 的 loss 修正、步數紀錄與接續；`temp` 的 `--stats_json`）。
+4. 上傳種子 4 的 LoRA adapter 到 GitHub Release。
+
+重跑方式（在 `temp` 分支；已有評估結果的組別會自動跳過）：
 ```powershell
-wsl -e bash -lc "cd /mnt/d/VisionGameAgent && EPOCHS=1 STEPS=300 ACCUM=4 bash scripts/train_rq2.sh off"
+wsl -e bash -c 'cd /mnt/d/VisionGameAgent && NO_SYNC=1 SEEDS=4 DEADLINE=22:30 bash scripts/run_rq2_session.sh'
 ```
-對 `ui`、`rand` 各跑一次（每組約 2.5–3 小時），然後：
-```powershell
-wsl -e bash /mnt/d/VisionGameAgent/scripts/wsl_py.sh scripts/merge_lora.py <run_dir> checkpoints/rq2_off
-```
-```powershell
-.venv\Scripts\python.exe scripts\eval_screenspot.py --model-dir checkpoints\rq2_off --out results\rq2_off.jsonl
-```
-- run 存在 WSL 的 `~/showui-train/runs/rq2_<arm>/<時間戳>/`。
-- 也要評估 step 0 基準：`models/Qwen2-VL-2B-Instruct` 零樣本。
-- 要記錄：準確率、每步時間、顯存峰值、平均 visual token 數；論文宣稱約 33% token 減少、約 1.4 倍加速。
-- 訓練時 GPU 會接近滿載（峰值約 11.9/12.3GB），請先請原負責人關掉其他 GPU 程式。
+- `NO_SYNC=1` 只存在本機；不加的話，每組跑完會自動 commit 並推到 `temp`。這個開關與種子 4 用的顯存修正目前還沒推上 `temp`。
+- `train.py` 只在 300 步跑完時存檔，中斷的那一組要重跑。
+- **5070 Ti 請先設定 WSL 記憶體**：預設上限只有 31GB，v2 訓練曾因此被系統中止。在 `C:\Users\<user>\.wslconfig` 寫入以下內容，再執行 `wsl --shutdown`：
+  ```ini
+  [wsl2]
+  memory=48GB
+  swap=32GB
+  ```
+- 已訓練的 LoRA adapter 在 [Release rq2-seeds-1-2](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seeds-1-2) 與 [rq2-seed3](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seed3)，不必重新訓練。
 
 ### 7.2 RQ3（已完成，重跑方式）
 找東西：
