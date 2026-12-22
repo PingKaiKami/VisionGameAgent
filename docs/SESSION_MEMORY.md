@@ -34,7 +34,7 @@ ScreenSpot 各組平均（%），訓練前 11.36：
 - 種子 4 加了 `patch_showui_labelled_loss`（LM head 與 loss 只算有標註的位置，數學相同）。allocated 峰值 17.2–17.5GB → 9.0GB，不再溢到共用記憶體；每組訓練 14–15 分鐘。
 - **種子 4 沒有加速**：每步平均 off 2.67s / ui 2.76s / rand 2.77s，allocated 峰值三組都是約 9,016 MiB。種子 1–3 與未設種子那次有顯存溢出，它們的加速倍數不可靠。
 - `scripts/run_rq2_session.sh` 加 `NO_SYNC=1` 可關掉每組跑完的自動 commit／push。
-- 種子 4 的 LoRA adapter 只在本機 `exports/rq2_{off,ui,rand}_s4.safetensors`，尚未上傳到 Release。
+- 種子 4 的 LoRA adapter 已上傳到 Release [rq2-seed4](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seed4)。
 
 以下是較早的紀錄，數字以上表為準。
 

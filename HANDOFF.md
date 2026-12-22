@@ -104,7 +104,7 @@ wsl -e bash /mnt/d/VisionGameAgent/scripts/wsl_setup.sh
 | 位置 | `main`（2026-12-22 由 `temp` 合併） | `main`（種子 1）、[`rq2p-s2-day1`](https://github.com/PingKaiKami/VisionGameAgent/tree/rq2p-s2-day1)（種子 2） |
 | 狀態 | 未設種子＋種子 1–4，三組都已訓練並評估 | 2026-12-15 停止，沒有結果，checkpoint 已不在 |
 
-剩下的工作：上傳種子 4 的 LoRA adapter 到 GitHub Release（目前只在 5070 Ti 本機的 `exports/`）。其他種子的在 [Release rq2-seeds-1-2](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seeds-1-2) 與 [rq2-seed3](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seed3)。
+LoRA adapter 都在 GitHub Release：[rq2-seeds-1-2](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seeds-1-2)、[rq2-seed3](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seed3)、[rq2-seed4](https://github.com/PingKaiKami/VisionGameAgent/releases/tag/rq2-seed4)（未設種子那次沒有上傳）。用 `scripts/merge_adapter.py` 合併回 Qwen2-VL-2B-Instruct 即可評估。
 
 重跑方式（已有評估結果的組別會自動跳過；要重跑就換新的種子編號）：
 ```powershell
